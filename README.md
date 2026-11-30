@@ -871,7 +871,7 @@ Papers can have multiple topics. [Search and combine topics](https://boom5426.gi
 
 - **[X-Pert]** `[Perturbation]` `[Multimodal]` Unified Multimodal Learning Enables Generalized Cellular Response Prediction to Diverse Perturbations (**bioRxiv 2026**) [[preprint](https://www.biorxiv.org/content/10.1101/2025.11.13.688367v2)] [[code](https://github.com/Chen-Li-17/X-Pert)] ![GitHub stars](https://img.shields.io/github/stars/Chen-Li-17/X-Pert.svg?logo=github&label=Stars) [[ask deepwiki](https://deepwiki.com/Chen-Li-17/X-Pert)]
 
-- **[MVCBench]** `[Benchmark]` `[Perturbation]` `[Multimodal]` `[Morphology]` MVCBench: A Multimodal Benchmark for Drug-induced Virtual Cell Phenotypes (**bioRxiv 2026**) [[preprint](https://www.biorxiv.org/content/10.64898/2026.04.22.720110v1)] [[code](https://github.com/QSong-github/MVCBench)] ![GitHub stars](https://img.shields.io/github/stars/QSong-github/MVCBench.svg?logo=github&label=Stars) [[ask deepwiki](https://deepwiki.com/QSong-github/MVCBench)]
+- **[MVCBench]** `[Benchmark]` `[Perturbation]` `[Multimodal]` `[Morphology]` MVCBench: A Multimodal Benchmark for Drug-induced Virtual Cell Phenotypes (**Nature Communications 2026**) [[paper](https://doi.org/10.1038/s41467-026-80303-3)] [[preprint](https://www.biorxiv.org/content/10.64898/2026.04.22.720110v1)] [[code](https://github.com/QSong-github/MVCBench)] ![GitHub stars](https://img.shields.io/github/stars/QSong-github/MVCBench.svg?logo=github&label=Stars) [[ask deepwiki](https://deepwiki.com/QSong-github/MVCBench)]
 
 - **[HarmonyCell]** `[Agent]` `[Perturbation]` `[Tool]` HarmonyCell: Automating Single-Cell Perturbation Modeling under Semantic and Distribution Shifts (**bioRxiv 2026**) [[preprint](https://arxiv.org/abs/2603.01396)]
 

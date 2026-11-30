@@ -20410,16 +20410,16 @@
       "label": "MVCBench",
       "title": "MVCBench: A Multimodal Benchmark for Drug-induced Virtual Cell Phenotypes",
       "year": 2026,
-      "venue": "bioRxiv",
-      "status": "preprint",
+      "venue": "Nature Communications",
+      "status": "published",
       "tags": [
         "Benchmark",
         "Perturbation",
         "Multimodal",
         "Morphology"
       ],
-      "doi": "10.64898/2026.04.22.720110",
-      "paper_url": null,
+      "doi": "10.1038/s41467-026-80303-3",
+      "paper_url": "https://doi.org/10.1038/s41467-026-80303-3",
       "preprint_url": "https://www.biorxiv.org/content/10.64898/2026.04.22.720110v1",
       "code_url": "https://github.com/QSong-github/MVCBench",
       "links": [
@@ -20429,7 +20429,7 @@
         }
       ],
       "added_at": null,
-      "updated_at": "2026-09-28",
+      "updated_at": "2026-11-30",
       "code_status": "repository_linked",
       "code_sources": [
         "https://github.com/QSong-github/MVCBench"
