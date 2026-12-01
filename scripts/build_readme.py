@@ -21,7 +21,6 @@ CH_END = "<!-- GENERATED:LIVE-CHALLENGES:END -->"
 CN_README = ROOT / "README_CN.md"
 CN_START = "<!-- GENERATED:RECENT-PAPERS-CN:START -->"
 CN_END = "<!-- GENERATED:RECENT-PAPERS-CN:END -->"
-RECENT_VISIBLE = 10
 MONTHS = ("January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December")
 
@@ -66,18 +65,6 @@ def render_entry(paper: dict) -> str:
     for item in paper.get("links", []):
         links.append(f"[[{item['label']}]({item['url']})]")
     return " ".join(parts + links)
-
-
-def recent_papers(papers: list[dict]) -> list[dict]:
-    indexed = list(enumerate(papers))
-    indexed.sort(
-        key=lambda pair: (
-            pair[1].get("added_at") or "",
-            -pair[0],
-        ),
-        reverse=True,
-    )
-    return [paper for _, paper in indexed[:RECENT_VISIBLE]]
 
 
 def render(papers: list[dict]) -> str:
@@ -130,6 +117,8 @@ def render_recent_cn(papers: list[dict]) -> str:
                 resources = f"[{code_label}]({code})"
             elif p.get("code_status") == "release_pending":
                 resources = "代码待公开"
+            elif p.get("code_status") == "data_only":
+                resources = "数据资源（无代码）"
             else:
                 resources = "未核实公开代码"
             for extra in p.get("links", []):
@@ -190,17 +179,30 @@ def updated_readme(current: str, generated: str) -> str:
     return replace_block(current, START, END, generated, "Research Papers")
 
 
+def render_readmes(current: str, chinese: str) -> tuple[str, str]:
+    """Both README files with every generated block refreshed from data/."""
+    papers = load_papers()
+    target = updated_readme(current, render(papers))
+    target = replace_block(target, CH_START, CH_END, render_challenges(load_challenges()), "Live Challenges")
+    cn_target = replace_block(chinese, CN_START, CN_END, render_recent_cn(papers), "Chinese recent papers")
+    return target, cn_target
+
+
+def write_readmes() -> None:
+    """Regenerate README.md and README_CN.md in place."""
+    target, cn_target = render_readmes(README.read_text(encoding="utf-8"), CN_README.read_text(encoding="utf-8"))
+    README.write_text(target, encoding="utf-8")
+    CN_README.write_text(cn_target, encoding="utf-8")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     current = README.read_text(encoding="utf-8")
     chinese = CN_README.read_text(encoding="utf-8")
-    papers = load_papers()
     challenges = load_challenges()
-    target = updated_readme(current, render(papers))
-    target = replace_block(target, CH_START, CH_END, render_challenges(challenges), "Live Challenges")
-    cn_target = replace_block(chinese, CN_START, CN_END, render_recent_cn(papers), "Chinese recent papers")
+    target, cn_target = render_readmes(current, chinese)
     prefix = "::warning::" if os.environ.get("GITHUB_ACTIONS") == "true" else "WARN: "
     for note in challenge_warnings(challenges, date.today()):
         print(prefix + "Live challenges: " + note)

@@ -147,11 +147,7 @@ def summary_markdown(candidates: list[discovery.Candidate]) -> str:
 
 
 def regenerate_views() -> None:
-    current = build_readme.README.read_text(encoding="utf-8")
-    target = build_readme.updated_readme(
-        current, build_readme.render(build_readme.load_papers())
-    )
-    build_readme.README.write_text(target, encoding="utf-8")
+    build_readme.write_readmes()  # README.md and the README_CN.md latest-paper index
     build_catalog.main()
     build_landscape.main()
     build_exports.main()

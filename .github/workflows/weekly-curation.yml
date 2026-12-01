@@ -53,7 +53,7 @@ jobs:
       - name: Check for changes
         id: changes
         run: |
-          if git diff --quiet data/papers.json docs/facets.md README.md docs/catalog.html docs/index.html index.html landscape.html docs/landscape.html exports; then
+          if git diff --quiet data/papers.json docs/facets.md README.md README_CN.md docs/catalog.html docs/index.html index.html landscape.html docs/landscape.html exports; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -70,6 +70,7 @@ jobs:
             data/papers.json
             docs/facets.md
             README.md
+            README_CN.md
             docs/catalog.html
             docs/index.html
             index.html

@@ -50,6 +50,7 @@ jobs:
             data/papers.json
             docs/facets.md
             README.md
+            README_CN.md
             docs/catalog.html
             docs/index.html
             index.html

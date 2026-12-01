@@ -33,6 +33,7 @@ from typing import Callable
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "papers.json"
 VENUE_POLICY = ROOT / "config" / "venue_policy.json"
+REVIEWED_HINTS = ROOT / "config" / "watcher_reviewed.json"
 SUMMARY = ROOT / "publication_update_summary.md"
 REPORT = ROOT / "publication_watch.json"
 CROSSREF = "https://api.crossref.org/works"
@@ -80,6 +81,7 @@ class Watch:
     hints: list[tuple[dict, dict]]
     scanned: int
     failed: int
+    suppressed: int = 0  # hints a maintainer already rejected (config/watcher_reviewed.json)
 
 
 def norm(text: str) -> str:
@@ -314,9 +316,19 @@ def candidates_for(paper: dict, ctx: Context | None = None) -> list[dict]:
     return crossref_title_matches(paper) or hints
 
 
+def reviewed_hints(path: Path = REVIEWED_HINTS) -> set[tuple[str, str]]:
+    """(catalog id, hint URL) pairs a maintainer rejected; their hints are not reported again."""
+    if not path.exists():
+        return set()
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    return {(row["id"], row["url"]) for row in payload["rejected_hints"]}
+
+
 def collect_proposals(papers: list[dict], max_updates: int,
-                      lookup: Callable[[dict], list[dict]] | None = None) -> Watch:
+                      lookup: Callable[[dict], list[dict]] | None = None,
+                      rejected: set[tuple[str, str]] | None = None) -> Watch:
     lookup = lookup or candidates_for
+    rejected = reviewed_hints() if rejected is None else rejected
     allowed, report_suffix = allowed_venues()
     watch = Watch([], [], [], 0, 0)
     for paper in papers:
@@ -333,7 +345,9 @@ def collect_proposals(papers: list[dict], max_updates: int,
             continue
         top = hits[0]
         if top.get("hint"):
-            watch.hints += [(paper, hit) for hit in hits]
+            kept = [hit for hit in hits if (paper["id"], hit.get("url")) not in rejected]
+            watch.suppressed += len(hits) - len(kept)
+            watch.hints += [(paper, hit) for hit in kept]
         elif top["venue"] in allowed or top["venue"].endswith(report_suffix):
             watch.proposals.append((paper, top))
         else:
@@ -415,7 +429,8 @@ def main() -> int:
         f"- Lookup failures: {watch.failed}",
         f"- Upgrades selected: {len(watch.proposals)} (per-run cap {args.max_updates})",
         f"- Published outside the venue allowlist: {len(watch.outside)}",
-        f"- Review-only hints: {len(watch.hints)}",
+        f"- Review-only hints: {len(watch.hints)} ({watch.suppressed} already reviewed and suppressed, "
+        "see config/watcher_reviewed.json)",
         f"- Accepted-list titles: {', '.join(f'{k} {n}' for k, n in sorted(sizes.items())) or 'none'}",
         "",
     ] + [f"> WARNING: {p}" for p in problems] + ([""] if problems else [])
@@ -435,7 +450,8 @@ def main() -> int:
             lines += describe(paper, hit)
 
     args.summary.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    report = {"date": today.isoformat(), "scanned": watch.scanned, "failed": watch.failed, "problems": problems,
+    report = {"date": today.isoformat(), "scanned": watch.scanned, "failed": watch.failed,
+              "suppressed_hints": watch.suppressed, "problems": problems,
               "accepted_list_sizes": dict(sorted(sizes.items())),
               **{name: [{"id": p["id"], "label": p.get("label"), **hit} for p, hit in rows]
                  for name, rows in (("proposals", watch.proposals), ("outside", watch.outside), ("hints", watch.hints))}}

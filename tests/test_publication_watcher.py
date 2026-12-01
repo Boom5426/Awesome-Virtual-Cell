@@ -64,6 +64,23 @@ class PublicationWatcherTests(unittest.TestCase):
         self.assertEqual([], watch.proposals)
         self.assertEqual(["h"], [p["id"] for p, _ in watch.hints])
 
+    def test_reviewed_hints_are_suppressed_but_upgrades_never_are(self):
+        papers = [{"id": "h", "status": "preprint", "title": "h"},
+                  {"id": "u", "status": "preprint", "title": "u"}]
+        lookup = lambda p: [hit(p, venue="ICML") | {"hint": True}] if p["id"] == "h" else [hit(p)]
+        rejected = {("h", "https://doi.org/10.1234/h"), ("u", "https://doi.org/10.1234/u")}
+        watch = watcher.collect_proposals(papers, max_updates=10, lookup=lookup, rejected=rejected)
+        self.assertEqual([], watch.hints)
+        self.assertEqual(1, watch.suppressed)
+        self.assertEqual(["u"], [p["id"] for p, _ in watch.proposals])
+
+    def test_reviewed_hints_file_names_existing_catalog_records(self):
+        import json
+        ids = {p["id"] for p in json.loads(watcher.DATA.read_text(encoding="utf-8"))["papers"]}
+        pairs = watcher.reviewed_hints()
+        self.assertTrue(pairs)
+        self.assertEqual(set(), {pid for pid, _ in pairs} - ids)
+
     def test_proceedings_titles_are_normalized_to_short_venues(self):
         self.assertEqual("KDD", watcher.normalize_venue(
             "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2"))

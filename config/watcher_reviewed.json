@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "description": "Review-only hints from scripts/publication_watcher.py that a maintainer checked and rejected. A hint is dropped when both the catalog id and the hint URL match an entry here, so a reviewed near-miss stops reappearing in the weekly summary and digest. Upgrades (title similarity of at least 0.90 or an asserted DOI link) are never suppressed. Remove an entry to see its hint again.",
+  "rejected_hints": [
+    {
+      "id": "spagfm",
+      "url": "https://icml.cc/virtual/2025/poster/45384",
+      "reviewed_at": "2026-12-01",
+      "reason": "The ICML 2025 paper is SToFM, a different spatial transcriptomics foundation model."
+    },
+    {
+      "id": "nexust",
+      "url": "https://icml.cc/virtual/2025/poster/45384",
+      "reviewed_at": "2026-12-01",
+      "reason": "The ICML 2025 paper is SToFM, a different spatial transcriptomics foundation model."
+    },
+    {
+      "id": "cell-jepa",
+      "url": "https://neurips.cc/virtual/2026/poster/150703",
+      "reviewed_at": "2026-12-01",
+      "reason": "The NeurIPS 2026 paper learns hierarchical representations of single-cell multi-omics; Cell-JEPA is a JEPA model for transcriptomics."
+    }
+  ]
+}

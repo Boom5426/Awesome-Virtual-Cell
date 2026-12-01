@@ -28,7 +28,7 @@ Hits are sorted into three groups:
 
 - **Upgrades**: the venue is in the allowlist. Applied with `--apply`, at most `--max-updates` per run (default 10), highest similarity first.
 - **Published outside the allowlist**: never applied. The maintainer decides whether to remove the record or to add the venue to the policy.
-- **Review-only hints**: an arXiv `journal_ref` string, or a conference title between 0.75 and 0.90 similarity. Never applied.
+- **Review-only hints**: an arXiv `journal_ref` string, or a conference title between 0.75 and 0.90 similarity. Never applied. Once a maintainer has checked a hint and found a different paper, add its catalog id and hint URL to `config/watcher_reviewed.json`; the hint then stops reappearing in the summary and the digest. Upgrades are never suppressed.
 
 A failed source is reported as a warning and the other sources still run. The run writes `publication_update_summary.md` (also shown on the Actions run page) and `publication_watch.json`, which the digest reads. The summary lists how many titles each conference list held, so a truncated list is visible.
 
