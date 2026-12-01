@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <a href="README.zh-CN.md"><img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-1BA39C?style=flat-square&amp;logo=googletranslate&amp;logoColor=white" alt="语言：简体中文"></a>
+  <a href="README_CN.md"><img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-1BA39C?style=flat-square&amp;logo=googletranslate&amp;logoColor=white" alt="语言：简体中文"></a>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome" /></a>
   <a href="https://github.com/Boom5426/Awesome-Virtual-Cell/stargazers"><img src="https://img.shields.io/github/stars/Boom5426/Awesome-Virtual-Cell?style=flat-square&logo=github&label=Stars" /></a>
   <a href="https://github.com/Boom5426/Awesome-Virtual-Cell/commits/main"><img src="https://img.shields.io/github/last-commit/Boom5426/Awesome-Virtual-Cell?style=flat-square&logo=github&label=Updated" /></a>
@@ -39,12 +39,12 @@ Start with the **bold entry** in your track, then compare the other examples. Th
 | Goal | Recommended entry points |
 | --- | --- |
 | 🧬 **Understand the field** | **[Cell perspective](https://doi.org/10.1016/j.cell.2024.11.015)** · [Grow AI Virtual Cells](https://www.nature.com/articles/s41422-025-01101-y) · [Nature perspective](https://www.nature.com/articles/s41586-025-08710-y) |
-| 🧫 **Predict perturbations** | **[GEARS](https://www.nature.com/articles/s41587-023-01905-6)** · [STATE](https://doi.org/10.1016/j.cell.2026.07.052) · [PIE](https://doi.org/10.64898/2026.10.02.756297) · [MAP](https://doi.org/10.1038/s42256-026-01286-w) · [CellFlow](https://doi.org/10.1101/2025.04.11.648220) |
+| 🧫 **Predict perturbations** | **[GEARS](https://www.nature.com/articles/s41587-023-01905-6)** · [STATE](https://doi.org/10.1016/j.cell.2026.07.052) · [PIE](https://doi.org/10.64898/2026.10.02.756297) · [MAP](https://doi.org/10.1038/s42256-026-01286-w) · [CellFlow](https://doi.org/10.1101/2025.04.11.648220) · [GENESIS (preprint)](https://doi.org/10.64898/2026.10.30.763081) |
 | 🧠 **Cellular foundation models** | **[Geneformer](https://doi.org/10.1038/s41586-023-06139-9)** · [scGPT](https://doi.org/10.1038/s41592-024-02201-0) · [scFoundation](https://doi.org/10.1038/s41592-024-02305-7) · [UCE](https://doi.org/10.1038/s41586-026-10689-z) · [TranscriptFormer](https://doi.org/10.1126/science.aec8514) |
-| 🌐 **World models & cell-state transitions** | **[A world model of the virtual cell](https://doi.org/10.1016/j.cell.2026.08.042)** · [CellOS](https://doi.org/10.64898/2026.06.18.733163) · [Chreode](https://arxiv.org/abs/2605.28111) |
-| 🖼️ **Multimodal & spatial** | **[Nicheformer](https://doi.org/10.1038/s41592-025-02814-z)** · [VirTues](https://doi.org/10.1038/s41586-026-10884-y) · [DePass](https://doi.org/10.1038/s41556-026-02067-8) · [UniPert-G2CP](https://doi.org/10.1016/j.cell.2026.06.005) |
-| 🎯 **Intervention design** | **[PDGrapher](https://doi.org/10.1038/s41551-025-01481-x)** · [DrugReflector](https://doi.org/10.1126/science.adi8577) · [LabCompass](https://doi.org/10.64898/2026.10.07.756550) · [CellNavi](https://doi.org/10.1038/s41556-025-01755-1) · [PAIRING](https://doi.org/10.1016/j.cels.2025.101405) · [VCDesign](https://github.com/Boom5426/VCDesign-CED) |
-| 📏 **Evaluation & measurement** | **[Systema](https://doi.org/10.1038/s41587-025-02777-8)** · [SCMBench](https://doi.org/10.1038/s41467-026-72570-x) · [PertResolve](https://github.com/Boom5426/PertResolve) · [Signal, Bounds & Baselines](https://doi.org/10.64898/2026.04.20.719650) · [Principled Evaluation](https://doi.org/10.64898/2026.07.23.740433) |
+| 🌐 **World models & cell-state transitions** | **[A world model of the virtual cell](https://doi.org/10.1016/j.cell.2026.08.042)** · [CellOS](https://doi.org/10.64898/2026.06.18.733163) · [Chreode](https://arxiv.org/abs/2605.28111) · [MitoWorld (preprint)](https://arxiv.org/abs/2611.23953) |
+| 🖼️ **Multimodal & spatial** | **[Nicheformer](https://doi.org/10.1038/s41592-025-02814-z)** · [VirTues](https://doi.org/10.1038/s41586-026-10884-y) · [DePass](https://doi.org/10.1038/s41556-026-02067-8) · [UniPert-G2CP](https://doi.org/10.1016/j.cell.2026.06.005) · [Hist2Prot](https://doi.org/10.1038/s43018-026-01270-8) |
+| 🎯 **Intervention design** | **[PDGrapher](https://doi.org/10.1038/s41551-025-01481-x)** · [DrugReflector](https://doi.org/10.1126/science.adi8577) · [LabCompass](https://doi.org/10.64898/2026.10.07.756550) · [CellNavi](https://doi.org/10.1038/s41556-025-01755-1) · [PAIRING](https://doi.org/10.1016/j.cels.2025.101405) · [VCDesign](https://github.com/Boom5426/VCDesign-CED) · [ExPert (preprint)](https://doi.org/10.64898/2026.11.02.762549) |
+| 📏 **Evaluation & measurement** | **[Systema](https://doi.org/10.1038/s41587-025-02777-8)** · [SCMBench](https://doi.org/10.1038/s41467-026-72570-x) · [PertResolve](https://github.com/Boom5426/PertResolve) · [Signal, Bounds & Baselines](https://doi.org/10.64898/2026.04.20.719650) · [Principled Evaluation](https://doi.org/10.64898/2026.07.23.740433) · [scFM baselines (preprint)](https://doi.org/10.64898/2026.11.03.763968) |
 
 <a id="news"></a>
 ## 📰 Latest Updates
@@ -61,9 +61,9 @@ Deadlines for the live competitions first, then a dated log of what changed in t
 
 | Date | What changed |
 | --- | --- |
+| `2026-12-01` | 40 curated papers from the 17 Nov to 1 Dec screens (5 journal, 35 preprints); MVCBench upgraded to *Nature Communications* |
 | `2026-11-26` | Both 2026 challenges closed for submissions; Arc final scores published, Virtual Embryo final ranking expected 12 Dec |
 | `2026-11-26` | KPMP and KPMP Xenium kidney virtual spatial transcriptomics datasets (community PR) |
-| `2026-11-23` | Tahoe-100M vs. SEA-AD drug-scoring notebook added to Related Resources (community PR) |
 
 <a id="research-papers"></a>
 ## 🔬 Research Papers
@@ -72,12 +72,92 @@ Browse the full research collection below; each paper may carry multiple indepen
 
 <!-- GENERATED:RESEARCH-PAPERS:START -->
 
-**578 papers** · [2026 (428)](#2026) · [2025 (123)](#2025) · [2024 (27)](#2024)
+**618 papers** · [2026 (468)](#2026) · [2025 (123)](#2025) · [2024 (27)](#2024)
 
 Papers can have multiple topics. [Search and combine topics](https://boom5426.github.io/Awesome-Virtual-Cell/) · [Tag definitions](docs/taxonomy.md)
 
 <a id="2026"></a>
-### 🗓️ 2026 — 428 papers
+### 🗓️ 2026 — 468 papers
+
+- **[SparseKG-Flow]** `[Perturbation]` `[Virtual Cell]` SparseKG-Flow: A Virtual Cell Generative Architecture Unifying Structural Causal Models and Knowledge Graph Priors for Single-Cell Drug Perturbation Prediction (**Advanced Science 2026**) [[paper](https://doi.org/10.1002/advs.78922)]
+
+- **[Noise Scaling Law]** `[Representation Learning]` `[Evaluation & Measurement]` `[Benchmark]` A measurement noise scaling law for cellular representation learning (**Nature Machine Intelligence 2026**) [[paper](https://doi.org/10.1038/s42256-026-01332-7)] [[preprint](https://arxiv.org/abs/2503.02726)] [[code](https://github.com/g-kl/noise-scaling)] ![GitHub stars](https://img.shields.io/github/stars/g-kl/noise-scaling.svg?logo=github&label=Stars)
+
+- **[CellStressDB]** `[Dataset]` `[Perturbation]` `[Tool]` CellStressDB: an AI-powered database of cellular responses to physical stressors (**Nucleic Acids Research 2026**) [[paper](https://doi.org/10.1093/nar/gkag1193)] [[database](https://cellstressdb.omic.tech)]
+
+- **[scGPL]** `[Gene Regulation]` Bridging graph and pairwise learning for gene regulatory network inference from scRNA-seq data (**Bioinformatics 2026**) [[paper](https://doi.org/10.1093/bioinformatics/btag830)] [[code](https://github.com/talent-hang/scGPL)] ![GitHub stars](https://img.shields.io/github/stars/talent-hang/scGPL.svg?logo=github&label=Stars)
+
+- **[Mechanism-grounded RNA velocity]** `[Review]` `[Dynamics]` `[Gene Regulation]` Mechanism-grounded RNA velocity: from kinetic models to deep learning and foundation models (**Nature Methods 2026**) [[paper](https://doi.org/10.1038/s41592-026-03387-1)]
+
+- **[ReliFlow]** `[Perturbation]` ReliFlow: Reliability-Calibrated Residual Transport for Combinatorial Single-Cell Perturbation Prediction (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2611.23999)]
+
+- **[GNEval]** `[Benchmark]` `[Foundation Model]` `[Gene Regulation]` `[Evaluation & Measurement]` GNEval: A Context-Specific Benchmark for Gene Network Inference with Single-Cell Foundation Models (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.25.769274)] [[code (project)](https://github.com/tianxinghu/GNEval-benchmark)] ![GitHub stars](https://img.shields.io/github/stars/tianxinghu/GNEval-benchmark.svg?logo=github&label=Stars)
+
+- **[KiPERT]** `[Perturbation]` KiPERT predicts responses to single- and double-gene perturbations and transfers perturbation effects across cell lines (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.19.767987)] [[code](https://github.com/qlyu1/KiPERT)] ![GitHub stars](https://img.shields.io/github/stars/qlyu1/KiPERT.svg?logo=github&label=Stars)
+
+- **[GAIN]** `[Perturbation]` Population-level learning of non-additive effects enables accurate and efficient prediction of combinatorial perturbation responses (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.20.768136)] [[code](https://github.com/caokai1073/GAIN)] ![GitHub stars](https://img.shields.io/github/stars/caokai1073/GAIN.svg?logo=github&label=Stars) [[web app](https://www.combo-gain.com)]
+
+- **[CYTAP]** `[Perturbation]` `[Foundation Model]` Task-aligned foundation model representations enable single-cell cytokine response inference (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.26.769597)] [[code](https://github.com/CB-postech/CYTAP)] ![GitHub stars](https://img.shields.io/github/stars/CB-postech/CYTAP.svg?logo=github&label=Stars) [[analysis code](https://github.com/CB-postech/CYTAP-paper)]
+
+- **[scFM value dimensions]** `[Foundation Model]` `[Evaluation & Measurement]` `[Representation Learning]` Do single-cell foundation models need 512 dimensions for one number? (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.24.768376)] [[arXiv](https://arxiv.org/abs/2611.40040)]
+
+- **[CMC-VAE]** `[Gene Regulation]` `[Multimodal]` `[Protein]` `[Perturbation]` Multi-omics causal deep learning reveals regulatory structure while interventions refine perturbation predictions (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.22.768440)] [[code](https://github.com/goodarzilab/CrossModalCausal-VAE)] ![GitHub stars](https://img.shields.io/github/stars/goodarzilab/CrossModalCausal-VAE.svg?logo=github&label=Stars)
+
+- **[BiPert]** `[Perturbation]` `[Evaluation & Measurement]` How Far Can Linear Go? BiPert, a Unified Framework for Single-Cell Perturbation Modelling (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2611.31227)] [[code](https://github.com/bach-zouk/BiPert)] ![GitHub stars](https://img.shields.io/github/stars/bach-zouk/BiPert.svg?logo=github&label=Stars)
+
+- **[RELAY]** `[Perturbation]` `[Evaluation & Measurement]` Transferring Dense Response Contrasts to Distinguish Unseen Perturbations (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2611.37414)]
+
+- **[CIRCE]** `[Perturbation]` Combinatorial perturbation structure enables graded inference of signaling activity by CIRCE (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.19.767979)]
+
+- **[Praxist-RA / VenusCell]** `[Agent]` `[Virtual Cell]` `[Perturbation]` Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2611.37759)] [[code](https://github.com/sapientinc/praxist)] ![GitHub stars](https://img.shields.io/github/stars/sapientinc/praxist.svg?logo=github&label=Stars)
+
+- **[Right Look, Wrong Destination]** `[Perturbation]` `[Evaluation & Measurement]` `[Benchmark]` Right Look, Wrong Destination: What Velocity-Field Models of Perturbation Cannot See Yet (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2611.39907)] [[code](https://github.com/bach-zouk/FlowsToWhere)] ![GitHub stars](https://img.shields.io/github/stars/bach-zouk/FlowsToWhere.svg?logo=github&label=Stars)
+
+- **[CASTER]** `[Perturbation]` `[Evaluation & Measurement]` Transferring CRISPRi knockdown responses to new cell lines requires screening part of each line (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.15.766815)]
+
+- **[TF-RISE]** `[Perturbation]` `[Gene Regulation]` Paired protein and regulatory DNA sequences predict TF perturbation responses shared across cellular contexts (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.29.770097)] [[code](https://github.com/3254c/TF-RISE_code)] ![GitHub stars](https://img.shields.io/github/stars/3254c/TF-RISE_code.svg?logo=github&label=Stars)
+
+- **[CytoCoScientist]** `[Agent]` `[Related]` CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2611.37495)]
+
+- **[scLM Annotation Benchmark]** `[Benchmark]` `[Foundation Model]` `[Evaluation & Measurement]` General-purpose LLMs outperform single-cell language models at cell type annotation when expected types are known (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.27.769702)] [[code](https://github.com/BackofenLab/scLM_annotation_benchmark)] ![GitHub stars](https://img.shields.io/github/stars/BackofenLab/scLM_annotation_benchmark.svg?logo=github&label=Stars)
+
+- **[interpreTFM]** `[Foundation Model]` `[Spatial]` `[Evaluation & Measurement]` `[Tool]` interpreTFM: an interpretable framework for decoding transcriptomic foundation models (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.16.767062)] [[code](https://github.com/maiziezhoulab/interpreTFM)] ![GitHub stars](https://img.shields.io/github/stars/maiziezhoulab/interpreTFM.svg?logo=github&label=Stars)
+
+- **[DRAFT]** `[Gene Regulation]` `[Dynamics]` `[Multimodal]` DRAFT: graph-recurrent learning of dynamic gene regulatory networks along single-cell multi-omics trajectories (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.17.767145)] [[code](https://github.com/velten-group/DRAFT)] ![GitHub stars](https://img.shields.io/github/stars/velten-group/DRAFT.svg?logo=github&label=Stars) [[DRAFT analysis](https://github.com/velten-group/DRAFT-analysis)]
+
+- **[PSD-GRN]** `[Gene Regulation]` `[Dynamics]` PSD-GRN: Pseudotime-Enhanced Signed Directed Graph Learning for Gene Regulatory Network (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2611.40324)] [[code](https://github.com/zbscott/psd-grn)] ![GitHub stars](https://img.shields.io/github/stars/zbscott/psd-grn.svg?logo=github&label=Stars)
+
+- **[IGVF Catalog]** `[Dataset]` `[Gene Regulation]` `[Perturbation]` `[Related]` The IGVF Catalog Knowledge Graph (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.20.768224)] [[code (project)](https://github.com/IGVF-DACC/igvf-catalog)] ![GitHub stars](https://img.shields.io/github/stars/IGVF-DACC/igvf-catalog.svg?logo=github&label=Stars) [[IGVF Catalog portal](https://catalog.igvf.org/)] [[IGVF Catalog MCP server](https://github.com/IGVF-DACC/igvf-catalog-mcp)]
+
+- **[ST-FateFlow]** `[Spatial]` `[Dynamics]` ST-FateFlow: Continuous Gene-Spatial Reconstruction with Differentiation-Potential Learning from Time-Resolved Spatial Transcriptomics (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2611.22256)] [[code (project)](https://github.com/Yuz7/ST-FateFlow)] ![GitHub stars](https://img.shields.io/github/stars/Yuz7/ST-FateFlow.svg?logo=github&label=Stars)
+
+- **[Elysium]** `[Dynamics]` `[Perturbation]` Elysium: Simulation-Free Unbalanced Schrödinger Bridges (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2611.24763)]
+
+- **[HORIZON]** `[Spatial]` `[Dynamics]` Horizontal Flow Matching for Single-Cell Spatiotemporal Dynamics (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2611.24764)]
+
+- **[Niche-FATE]** `[Spatial]` `[Dynamics]` Niche-FATE: niche-aware inference of cell-state transitions from spatiotemporal data (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.24.768868)] [[code](https://github.com/jiang-junyao/Niche-FATE)] ![GitHub stars](https://img.shields.io/github/stars/jiang-junyao/Niche-FATE.svg?logo=github&label=Stars)
+
+- **[BioScore]** `[Benchmark]` `[Evaluation & Measurement]` `[Foundation Model]` `[Morphology]` `[Spatial]` A gene informed benchmark for BioScoring of pathology foundation models (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2611.34930)]
+
+- **[TIGEM]** `[Spatial]` `[Morphology]` `[Multimodal]` `[Evaluation & Measurement]` Spatial Transcriptomics Prediction from Histology via Topology-Informed Graph Attention and Gene-Semantics Conditioning (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2611.33792)] [[code](https://github.com/ZhangLabGT/TIGEM)] ![GitHub stars](https://img.shields.io/github/stars/ZhangLabGT/TIGEM.svg?logo=github&label=Stars)
+
+- **[RSC]** `[Evaluation & Measurement]` `[Benchmark]` `[Spatial]` `[Morphology]` A noise-corrected metric for evaluating spatial transcriptomics predicted from histology (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.24.768840)]
+
+- **[MMDA-BCST]** `[Spatial]` `[Morphology]` `[Multimodal]` `[Agent]` MMDA-BCST: Micro-Scale Searching Multi-Agent Data Augmentation for Biologically Consistent Spatial Transcriptomics Prediction (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2611.39556)]
+
+- **[Loki2]** `[Foundation Model]` `[Morphology]` `[Spatial]` `[Multimodal]` `[Dataset]` A Biologically Interpretable Single-Cell Pathology Foundation Model for Molecular Decoding of H&E Images (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.14.766416)]
+
+- **[VirTues-M2]** `[Foundation Model]` `[Multimodal]` `[Spatial]` `[Protein]` `[Morphology]` A multimodal foundation model for tissue proteomics and morphology in cancer (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2611.31451)] [[code](https://github.com/bunnelab/virtues-m2)] ![GitHub stars](https://img.shields.io/github/stars/bunnelab/virtues-m2.svg?logo=github&label=Stars) [[Model weights](https://huggingface.co/bunnelab/virtues-m2)]
+
+- **[GenVinci]** `[Foundation Model]` `[Spatial]` `[Morphology]` `[Multimodal]` `[Dataset]` GenVinci reconstructs 3D molecular tissue scenes from histology to map senescence across aging and disease (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.17.767412)] [[code](https://github.com/jian-shu-lab/GenVinci)] ![GitHub stars](https://img.shields.io/github/stars/jian-shu-lab/GenVinci.svg?logo=github&label=Stars)
+
+- **[SCOPE]** `[Spatial]` `[Morphology]` `[Protein]` `[Multimodal]` SCOPE: Single-Cell Omics Prediction from Histology via RNA-Protein Prior Enhancement (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2611.24104)]
+
+- **[Carta]** `[Spatial]` `[Morphology]` `[Multimodal]` Reconstructing Gene Expression Fields from Histology (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2611.36376)]
+
+- **[Sudoku]** `[Foundation Model]` `[Spatial]` `[Representation Learning]` `[Virtual Cell]` Sudoku: Understanding Spatial Organization of Tissue by Learning to Generate (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2611.37044)]
+
+- **[3D Cell Reconstruction]** `[Spatial]` `[Representation Learning]` `[Morphology]` Learning spatial cellular state through 3D reconstruction of the cell (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.11.09.765489)]
 
 - **[CoMM / SIS]** `[Foundation Model]` `[Multimodal]` `[Spatial]` `[Evaluation & Measurement]` Multimodal cell foundation models require synergistic integration beyond alignment (**Nature Machine Intelligence 2026**) [[paper](https://doi.org/10.1038/s42256-026-01328-3)] [[code](https://github.com/microsoft/cell_synergy)] ![GitHub stars](https://img.shields.io/github/stars/microsoft/cell_synergy.svg?logo=github&label=Stars)
 

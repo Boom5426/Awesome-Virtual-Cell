@@ -1,6 +1,6 @@
 {
   "review_date": "2026-09-26",
-  "scope": "All 552 Research Papers records; full 275-record audit, ten source-checked 2026-09-26 follow-up additions, 42 source-checked 2026-10-02 literature-sweep additions, two 2026-10-08/10 additions (PIE, LabCompass), 67 independently re-verified 2026-10-13 literature-sweep additions, and 155 source-checked 2026-10-27 literature-sweep additions (9 existing preprints upgraded to their published venues and 1 retitled preprint refreshed in the same pass). On 2026-10-28, 11 records in journals outside the venue allowlist were removed; their receipts are kept under 'removed'. Also on 2026-10-28, 12 NeurIPS 2026 papers were added after re-reading the complete accepted list (the 2026-10-27 sweep had read a feed that held 6,339 of 9,099 titles), and 3 preprints were upgraded to NeurIPS 2026.",
+  "scope": "All 552 Research Papers records; full 275-record audit, ten source-checked 2026-09-26 follow-up additions, 42 source-checked 2026-10-02 literature-sweep additions, two 2026-10-08/10 additions (PIE, LabCompass), 67 independently re-verified 2026-10-13 literature-sweep additions, and 155 source-checked 2026-10-27 literature-sweep additions (9 existing preprints upgraded to their published venues and 1 retitled preprint refreshed in the same pass). On 2026-10-28, 11 records in journals outside the venue allowlist were removed; their receipts are kept under 'removed'. Also on 2026-10-28, 12 NeurIPS 2026 papers were added after re-reading the complete accepted list (the 2026-10-27 sweep had read a feed that held 6,339 of 9,099 titles), and 3 preprints were upgraded to NeurIPS 2026. On 2026-11-22, 26 source-checked additions from the November sweep were recorded. On 2026-12-01, 40 source-checked additions (5 journal articles and 35 preprints) were screened from the weekly digests for 2026-11-17 to 2026-12-01 and verified against their abstracts, with code links checked against repository READMEs.",
   "records": [
     {
       "id": "speciesformer",
@@ -14526,6 +14526,969 @@
       "code_note": "The repository's own README or description identifies the method and matches this paper; paper-level code linkage was not independently confirmed. Repository exists (HTTP 200, checked 2026-11-23); no code was executed.",
       "repository_http_status": 200,
       "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-reliflow",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Predicts transcriptional responses to unseen genetic and drug combinations; no other taxonomy boundary is met.",
+      "sources": [
+        "https://arxiv.org/abs/2611.23999"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "arXiv HTML full text (v1) has no code or repository link; a GitHub search for 'ReliFlow' returned only an unrelated pump-modelling project. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-gneval",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Benchmark",
+        "Foundation Model",
+        "Gene Regulation",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Unified benchmark of foundation-model-derived gene networks; Evaluation & Measurement because GO-based and Perturb-seq-based rankings are nearly uncorrelated (rho = -0.05), a ground-truth validity finding.",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.25.769274"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/tianxinghu/GNEval-benchmark",
+      "code_status": "project_match",
+      "code_sources": [
+        "https://github.com/tianxinghu/GNEval-benchmark"
+      ],
+      "code_note": "bioRxiv full text was not reachable (Cloudflare 403). Repository found by GitHub search: owned by account 'tianxinghu' (matches first author Tianxing Hu), description 'Code for GNEval: Benchmarking Context-Specific Foundation Models for Gene Network Inference' (an earlier title variant), README describes the same benchmark (static/contextual/attention associations, CS-CORE and CellOracle comparators, GO and Perturb-seq DE scoring). README does not name the authors; downgrade to project_match if an exact-title citation is required. Recorded as project_match because the README does not name the paper's authors.",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-sparsekg-flow",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Virtual Cell"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Drug-response prediction for new drugs and new cell types (Perturbation); the abstract explicitly frames the model as a mechanism-aware virtual cell platform (Virtual Cell). Drug prioritization in A549 is a by-product of forward prediction, so Intervention Design is not assigned.",
+      "sources": [
+        "https://doi.org/10.1002/advs.78922"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "release_pending",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13796815",
+        "https://github.com/Kuanzhaipcx/SparseKG-Flow"
+      ],
+      "code_note": "The Data Availability Statement (Europe PMC full text PMC13796815) says model code and evaluation scripts are released at https://github.com/Kuanzhaipcx/SparseKG-Flow. The repository resolves (HTTP 200) but on 2026-12-01 holds only LICENSE and a README that gives the paper title and says 'The relevant code and weight files will be available soon.'",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-kipert",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Forward prediction of single- and double-gene perturbation responses and cross-cell-line transfer; biological similarity kernels are priors, not a separate modality.",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.19.767987"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/qlyu1/KiPERT",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/qlyu1/KiPERT"
+      ],
+      "code_note": "bioRxiv full text was not reachable (Cloudflare 403). Repository found by GitHub search; its README says it 'accompanies the manuscript by Qiantong Liang, Yi Wang and Qing Rex Lyu' and reproduces the paper's figures; owner account is the Lyu lab at Chongqing University.",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-gain",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Predicts pseudobulk responses to genetic and drug combinations and reads out synergy in a CRISPR screen; genetic interaction here is not regulatory-network inference, so Gene Regulation is not assigned.",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.20.768136"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/caokai1073/GAIN",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/caokai1073/GAIN"
+      ],
+      "code_note": "bioRxiv full text was not reachable (Cloudflare 403). Repository caokai1073/GAIN is owned by Kai Cao (Broad Institute, last author); its README Citation section cites 'S. An, Q. Gong and K. Cao. Population-level learning of non-additive effects ... 2026.' The README also links the web app www.combo-gain.com (HTTP 200).",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-cytap",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Foundation Model"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Infers cytokine perturbation responses (Perturbation) by adapting State SE and scFoundation embeddings, and compares the two pretrained models (Foundation Model).",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.26.769597"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/CB-postech/CYTAP",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/CB-postech/CYTAP",
+        "https://github.com/CB-postech/CYTAP-paper"
+      ],
+      "code_note": "bioRxiv full text was not reachable (Cloudflare 403). GitHub search found CB-postech/CYTAP (the cytap package, README links the paper's analysis code) and CB-postech/CYTAP-paper, whose README names the paper title and 'Jeong & Kim, 2026' and lists benchmarking steps against other methods (IREA, huCIRA, NicheNet, Scupa); CB-postech is the POSTECH group of the last author.",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-scfm-value-dimensions",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Foundation Model",
+        "Evaluation & Measurement",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Studies value representations inside single-cell foundation models (Foundation Model, Representation Learning) and shows with matched controls that attribution, attention, dictionary and probe readouts can reflect depth or gene frequency (Evaluation & Measurement: confounding of interpretability readouts).",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.24.768376",
+        "https://arxiv.org/abs/2611.40040"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "release_pending",
+      "code_sources": [
+        "https://arxiv.org/html/2611.40040v1",
+        "https://github.com/zhang-lecheng/scfm-value-dimensions"
+      ],
+      "code_note": "The arXiv version's code availability section links https://github.com/zhang-lecheng/scfm-value-dimensions. The repository resolves (HTTP 200) but on 2026-12-01 contains only README, LICENSE and CITATION.cff; the README names the paper and authors and says 'Coming soon', with releases to be tagged by preprint version.",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-cmc-vae",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Gene Regulation",
+        "Multimodal",
+        "Protein",
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Causal network inference recovering TF regulons (Gene Regulation) from paired RNA and surface-protein measurements (Multimodal, Protein), refined on CRISPR knockout screens (Perturbation).",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.22.768440"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/goodarzilab/CrossModalCausal-VAE",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/goodarzilab/CrossModalCausal-VAE"
+      ],
+      "code_note": "bioRxiv full text was not reachable (Cloudflare 403). Repository goodarzilab/CrossModalCausal-VAE README cites the paper title, all four authors and the bioRxiv DOI, and holds model, training code, weights and reproduction scripts (Zenodo 10.5281/zenodo.24616930).",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-bipert",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Forward and inverse genetic perturbation modelling (Perturbation); the paper's stated result is that simple linear models are strong empirical baselines for both tasks (Evaluation & Measurement). Inverse identification is not target-directed design, so Intervention Design is not assigned.",
+      "sources": [
+        "https://arxiv.org/abs/2611.31227"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/bach-zouk/BiPert",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/html/2611.31227v1",
+        "https://github.com/bach-zouk/BiPert"
+      ],
+      "code_note": "The arXiv full text's Data and code availability section links https://github.com/bach-zouk/BiPert; the repository resolves and its README carries the paper title and reproduction notebooks; owner profile name is Abhishek Sharma (first author).",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-relay",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Predicts DE and direction of change for unseen perturbations (Perturbation); the gene-prior baseline, prompt ablations and error decomposition examine what current predictors and metrics actually capture (Evaluation & Measurement).",
+      "sources": [
+        "https://arxiv.org/abs/2611.37414"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://arxiv.org/abs/2611.37414"
+      ],
+      "code_note": "The abstract and full text give https://github.com/Cyto-System/Cyto.Perturbation, which returned HTTP 404 on 2026-12-01; the Cyto-System account lists only '.github' and a project website with no code link. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": 404,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-circe",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Decodes perturbation (signaling input) identity and strength from combinatorial perturbation screens; pathway activity is not transcription-factor or GRN inference, so Gene Regulation is not assigned. Modality left empty because the abstract does not name the readout assay.",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.19.767979"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "bioRxiv full text was not reachable (Cloudflare 403); GitHub searches for 'CIRCE perturbation' and 'CIRCE signaling' and a web search found no matching repository. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-praxist-ra",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Agent",
+        "Virtual Cell",
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Agent for an autoresearch system that runs and improves experiments; Virtual Cell because the campaign targets the Virtual Cell Challenge; Perturbation because the produced model VenusCell predicts perturbation responses scored by the challenge graders.",
+      "sources": [
+        "https://arxiv.org/abs/2611.37759"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/sapientinc/praxist",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/pdf/2611.37759v1",
+        "https://github.com/sapientinc/praxist"
+      ],
+      "code_note": "The arXiv PDF title page links github.com/sapientinc/praxist (HTTP 200). The README describes the general Praxist autoresearch harness and cites an earlier arXiv paper (2608.25955); it does not mention this campaign, Praxist-RA or VenusCell, so the link covers the harness rather than a campaign-specific release.",
+      "repository_http_status": 200,
+      "repository_readme_status": "generic"
+    },
+    {
+      "id": "dec26-velocity-field-baselines",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Evaluation & Measurement",
+        "Benchmark"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Perturbation for intervention-effect prediction models; Evaluation & Measurement because the question is what these models learn and whether their evaluations have adequate baselines; Benchmark for the systematic comparison of published models against new baselines and diagnostics.",
+      "sources": [
+        "https://arxiv.org/abs/2611.39907"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/bach-zouk/FlowsToWhere",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/pdf/2611.39907v1",
+        "https://github.com/bach-zouk/FlowsToWhere"
+      ],
+      "code_note": "The paper's Data and code availability section links https://github.com/bach-zouk/FlowsToWhere (HTTP 200); its README names the paper and provides notebooks reproducing the CellFlow, ProteinTalks and NAVIGO analyses (CellFlux analysis not included; intermediates marked 'coming soon').",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-caster",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Perturbation for CRISPRi knockdown response prediction across cell lines; Evaluation & Measurement for the noise ceilings, calibrated metrics and the analysis of how much of a response transfers.",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.15.766815"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "bioRxiv full text, JATS XML and PDF returned HTTP 403, so the paper's code statement could not be read; Europe PMC has no full text. GitHub repository searches for CASTER with perturbation/CRISPRi/knockdown terms and a web search found nothing. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-tf-rise",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Gene Regulation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Perturbation for predicting TF perturbation responses; Gene Regulation because the model links TF protein and TSS regulatory DNA and its attributions map to cis-regulatory elements and TF regulatory regions. Protein not added: protein sequence is used only as an input prior.",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.29.770097"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/3254c/TF-RISE_code",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/3254c/TF-RISE_code"
+      ],
+      "code_note": "bioRxiv pages returned HTTP 403, so whether the paper links code could not be read. GitHub search found https://github.com/3254c/TF-RISE_code (HTTP 200, created 2026-11-30); its README is titled TF-RISE and links this exact paper title to the bioRxiv DOI 10.64898/2026.11.29.770097. The README also states CRISPRi perturbations; perturbation_type left empty because the abstract says only 'TF perturbation'.",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-cytocoscientist",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Agent",
+        "Related"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Agent for an autonomous, tool-using research system with self-correcting loops; Related because it targets general bioinformatics algorithm development and inquiry rather than core cell-state modeling (same treatment as Biomni).",
+      "sources": [
+        "https://arxiv.org/abs/2611.37495"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://arxiv.org/pdf/2611.37495v1",
+        "https://github.com/Cyto-System/.github/blob/main/profile/README.md"
+      ],
+      "code_note": "The paper's Code availability names https://github.com/Cyto-System/Cyto.CoScientist and the Cyto-System organization profile lists it, but the repository returned HTTP 404 on 2026-12-01 (the organization has only its .github and website repositories public). Recorded as not_found, following the precedent for paper-linked repositories that return 404 (atlas-temporal-multiomics); this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-noise-scaling-law",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Representation Learning",
+        "Evaluation & Measurement",
+        "Benchmark"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Representation Learning for cellular representation models; Evaluation & Measurement for a new performance metric and measurement-noise limits; Benchmark for the systematic fit of more than 2,000 models and the proposed noise-sensitivity and capacity benchmarking metrics.",
+      "sources": [
+        "https://doi.org/10.1038/s42256-026-01332-7"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/g-kl/noise-scaling",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://www.nature.com/articles/s42256-026-01332-7",
+        "https://github.com/g-kl/noise-scaling"
+      ],
+      "code_note": "The Nature article's Code availability links https://github.com/g-kl/noise-scaling/ (HTTP 200) and Zenodo 10.5281/zenodo.22943757; the README states it reproduces the paper and links the arXiv preprint 2503.02726 (same title, March 2025), recorded as preprint_url. The preprint is not already in the catalog.",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-sclm-annotation-benchmark",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Benchmark",
+        "Foundation Model",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Benchmark for the standardized multi-model annotation comparison; Foundation Model because it specifically evaluates single-cell language models; Evaluation & Measurement because it isolates how provided context (expected-type lists) changes measured performance.",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.27.769702"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/BackofenLab/scLM_annotation_benchmark",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/BackofenLab/scLM_annotation_benchmark"
+      ],
+      "code_note": "bioRxiv pages returned HTTP 403, so whether the paper links code could not be read. GitHub search found https://github.com/BackofenLab/scLM_annotation_benchmark (HTTP 200, created 2026-11-27, Backofen lab = last author); its README states it holds the Nextflow pipeline and analysis code of the paper, naming the exact title.",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-interpretfm",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Foundation Model",
+        "Spatial",
+        "Evaluation & Measurement",
+        "Tool"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Foundation Model because it specifically evaluates what scGPT/Geneformer-type models encode; Spatial for CosMx/Xenium niches and interfaces; Evaluation & Measurement because it tests whether concept labels are valid against held-out genes and re-initialized controls; Tool for the reusable pipeline.",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.16.767062"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/maiziezhoulab/interpreTFM",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/maiziezhoulab/interpreTFM"
+      ],
+      "code_note": "bioRxiv pages returned HTTP 403, so whether the paper links code could not be read. GitHub search found https://github.com/maiziezhoulab/interpreTFM (HTTP 200; lab of last author Xin Maizie Zhou); its README describes interpreTFM, the manuscript's layers and controls with reproduction configs, and cites the software by Yunfei Hu (first author) because the manuscript is not yet published.",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-cellstressdb",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Dataset",
+        "Perturbation",
+        "Tool"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Dataset for the curated single-cell and bulk stress-response collection; Perturbation for cellular responses to physical stressors and Geneformer in silico perturbation; Tool for the reusable annotation and analysis of user-provided data.",
+      "sources": [
+        "https://doi.org/10.1093/nar/gkag1193"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "data_only",
+      "code_sources": [
+        "https://doi.org/10.1093/nar/gkag1193",
+        "https://cellstressdb.omic.tech"
+      ],
+      "code_note": "The abstract names the database https://cellstressdb.omic.tech (HTTP 200), recorded as a data link. The OUP article page returned HTTP 403 and Europe PMC has no full text yet, so the code-availability statement was not read; GitHub and web searches for CellStressDB found no repository. Physical stressors fit none of the perturbation_type values, so that facet is empty.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-draft",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Gene Regulation",
+        "Dynamics",
+        "Multimodal"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Infers time-varying gene regulatory networks (Gene Regulation) along cell-fate trajectories (Dynamics) from joint single-cell multi-omics, RNA plus ATAC per the README (Multimodal).",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.17.767145",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.17.767145",
+        "https://github.com/velten-group/DRAFT"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/velten-group/DRAFT",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/velten-group/DRAFT",
+        "https://raw.githubusercontent.com/velten-group/DRAFT/HEAD/README.md"
+      ],
+      "code_note": "bioRxiv full text was blocked (HTTP 403). velten-group/DRAFT (last author's group) README cites this preprint by title and DOI 10.64898/2026.11.17.767145 and links a DRAFT-analysis reproduction repository; both resolve with HTTP 200.",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-psd-grn",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Gene Regulation",
+        "Dynamics"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Signed directed GRN inference (Gene Regulation) built on pseudotime stages and trajectory-specific regulatory rewiring (Dynamics).",
+      "sources": [
+        "https://arxiv.org/abs/2611.40324"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/zbscott/psd-grn",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/html/2611.40324v1",
+        "https://github.com/zbscott/psd-grn"
+      ],
+      "code_note": "The paper's Code availability statement gives https://github.com/zbscott/psd-grn; the repository resolves (HTTP 200) and its README describes the PSD-GRN model and the manuscript's benchmark and rewiring analyses.",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-scgpl",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Gene Regulation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Supervised TF-target regulatory network inference from scRNA-seq expression (Gene Regulation); evaluation on existing benchmark datasets is routine, so no Benchmark tag.",
+      "sources": [
+        "https://doi.org/10.1093/bioinformatics/btag830"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/talent-hang/scGPL",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://doi.org/10.1093/bioinformatics/btag830",
+        "https://api.crossref.org/works/10.1093/bioinformatics/btag830",
+        "https://github.com/talent-hang/scGPL"
+      ],
+      "code_note": "The abstract's Availability section links https://github.com/talent-hang/scGPL (HTTP 200; README title is the paper title) and a Zenodo archive (10.5281/zenodo.21608485).",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-igvf-catalog",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Dataset",
+        "Gene Regulation",
+        "Perturbation",
+        "Related"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A curated knowledge-graph resource (Dataset) of regulatory elements, enhancer-gene and variant effects (Gene Regulation) built largely from CRISPR and Perturb-seq perturbation screens (Perturbation), aimed at variant-to-function genetics rather than cell-state modeling (Related).",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.20.768224",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.20.768224"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/IGVF-DACC/igvf-catalog",
+      "code_status": "project_match",
+      "code_sources": [
+        "https://github.com/IGVF-DACC/igvf-catalog",
+        "https://github.com/IGVF-DACC/igvf-catalog-mcp",
+        "https://catalog.igvf.org/"
+      ],
+      "code_note": "bioRxiv full text was blocked (HTTP 403). The abstract states open software; IGVF-DACC/igvf-catalog (Catalog API) and IGVF-DACC/igvf-catalog-mcp (MCP server) resolve with HTTP 200 and document the IGVF Catalog, but neither README cites the preprint, so this is a project match. The abstract's portal URL igvf.catalog.org does not resolve; catalog.igvf.org does (HTTP 200).",
+      "repository_http_status": 200,
+      "repository_readme_status": "generic"
+    },
+    {
+      "id": "dec26-mechanism-grounded-rna-velocity",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Review",
+        "Dynamics",
+        "Gene Regulation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A Perspective (Review) on RNA velocity and transcriptional dynamics (Dynamics) that centres the integration of gene regulatory networks into velocity models (Gene Regulation); foundation models are one of four proposed directions, not the subject, so no Foundation Model tag.",
+      "sources": [
+        "https://doi.org/10.1038/s41592-026-03387-1"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-st-fateflow",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Dynamics"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Reconstructs continuous tissue remodeling from time-resolved spatial transcriptomics (Spatial) and learns differentiation potentials and transitions over biological time (Dynamics).",
+      "sources": [
+        "https://arxiv.org/abs/2611.22256"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/Yuz7/ST-FateFlow",
+      "code_status": "project_match",
+      "code_sources": [
+        "https://github.com/Yuz7/ST-FateFlow",
+        "https://github.com/Yuz7"
+      ],
+      "code_note": "The arXiv paper gives no code link. Yuz7/ST-FateFlow (HTTP 200; owner profile name Yu Zhe, matching first author Zhe Yu) documents the STFateFlow flow-matching model on the same datasets (ARTISTA, MOSTA) with baseline scripts, but the README does not cite the paper, so this is a project match.",
+      "repository_http_status": 200,
+      "repository_readme_status": "generic"
+    },
+    {
+      "id": "dec26-elysium",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Dynamics",
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Reconstructs stochastic cellular dynamics with proliferation and apoptosis from time-course snapshots (Dynamics) and captures biphasic drug-response dynamics (Perturbation).",
+      "sources": [
+        "https://arxiv.org/abs/2611.24763",
+        "https://arxiv.org/html/2611.24763v1"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "No matching public implementation established from the sources inspected; this does not mean that no code exists. Checked the arXiv abstract and HTML full text (no repository link) and the GitHub repositories of co-author Zhenyi Zhang.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-horizon",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Dynamics"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Models tissue coordinates and cell abundance from spatial transcriptomics (Spatial) over developmental time with interpolation of held-out stages (Dynamics).",
+      "sources": [
+        "https://arxiv.org/abs/2611.24764"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "No matching public implementation established from the sources inspected; this does not mean that no code exists. Checked the arXiv abstract and HTML full text (no repository link), GitHub repository search, and co-author Zhenyi Zhang's repositories (cytobridge-spatial does not name HORIZON).",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-niche-fate",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Dynamics"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Uses spatial neighbourhoods and cell-cell ligand-receptor signalling (Spatial) to infer cell-state transitions and fates across time points (Dynamics).",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.24.768868",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.768868"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/jiang-junyao/Niche-FATE",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/jiang-junyao/Niche-FATE",
+        "https://raw.githubusercontent.com/jiang-junyao/Niche-FATE/HEAD/README.md"
+      ],
+      "code_note": "bioRxiv full text was blocked (HTTP 403). jiang-junyao/Niche-FATE (HTTP 200) README carries the paper's title phrase, describes the same method and Alzheimer's microglia example, and lists first author Junyao Jiang as contact; it does not give the DOI.",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-bioscore",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Benchmark",
+        "Evaluation & Measurement",
+        "Foundation Model",
+        "Morphology",
+        "Spatial"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Benchmark scoring 11 image encoders on a standardized cell-identity task (Benchmark, Evaluation & Measurement) that specifically evaluates pathology foundation models (Foundation Model) on H&E images (Morphology) against spatial transcriptomics references (Spatial).",
+      "sources": [
+        "https://arxiv.org/abs/2611.34930"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "release_pending",
+      "code_sources": [
+        "https://arxiv.org/html/2611.34930v1"
+      ],
+      "code_note": "The arXiv full text states 'Code and panel will be released upon publication.' No repository link is given; GitHub repository search for BioScore returned nothing relevant.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-tigem",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Morphology",
+        "Multimodal",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Predicts spatial transcriptomics (Spatial) from H&E images (Morphology), mapping image to expression (Multimodal), and introduces the GSC metric because standard metrics under-measure spatial pattern fidelity (Evaluation & Measurement); the abstract explicitly claims strict zero-shot prediction for unseen genes.",
+      "sources": [
+        "https://arxiv.org/abs/2611.33792"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/ZhangLabGT/TIGEM",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/html/2611.33792v1",
+        "https://github.com/ZhangLabGT/TIGEM"
+      ],
+      "code_note": "The arXiv full text states 'The model is open-sourced at https://github.com/ZhangLabGT/TIGEM'. The repository resolves (HTTP 200) and contains model, trainer and gsc_metric.py source files; its README.md is empty (1 byte), so it does not itself name the paper.",
+      "repository_http_status": 200,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-rsc",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Evaluation & Measurement",
+        "Benchmark",
+        "Spatial",
+        "Morphology"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "The paper's question is whether correlation metrics for histology-predicted ST are valid under sampling noise (Evaluation & Measurement) and it compares 15 methods systematically (Benchmark) on spatial transcriptomics (Spatial) predicted from histology (Morphology).",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.24.768840",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.768840"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "No matching public implementation established from the sources inspected; this does not mean that no code exists. The bioRxiv abstract has no repository link; the bioRxiv full-text and JATS pages returned HTTP 403 to scripted requests, so a link in the full text could not be checked, and GitHub repository searches for the metric name returned nothing relevant.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-mmda-bcst",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Morphology",
+        "Multimodal",
+        "Agent"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Targets H&E (Morphology) to spatial gene-expression prediction (Spatial, Multimodal) using coordinated agents that generate, evaluate and biologically verify augmentation candidates through shared memory (Agent); the full text confirms the agents read natural-language constraints and drive an augmentation, training and evaluation tool chain.",
+      "sources": [
+        "https://arxiv.org/abs/2611.39556"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "No matching public implementation established from the sources inspected; this does not mean that no code exists. The arXiv full text gives no repository link or release statement, and GitHub repository search for MMDA-BCST returned no results.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-loki2",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Foundation Model",
+        "Morphology",
+        "Spatial",
+        "Multimodal",
+        "Dataset"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A pretrained single-cell pathology foundation model (Foundation Model) on H&E nuclei (Morphology) that links morphology to transcriptomic profiles (Multimodal) of cells in tissue, with the UniSeg 15M-cell resource (Dataset); Spatial rests on the abstract's in-tissue single-cell molecular decoding and in silico protein staining, and on the lab README stating UniSeg pairs segmentation with transcriptomes from multiple spatial technologies.",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.14.766416",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.14.766416"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "release_pending",
+      "code_sources": [
+        "https://github.com/GuangyuWangLab2021/Loki2"
+      ],
+      "code_note": "https://github.com/GuangyuWangLab2021/Loki2 (HTTP 200, redirects to GuangyuWangLab2021/pathweb) is the lab's Loki2 page; its README describes Loki2 and UniSeg and states the source code and pretrained weights 'will be released on GitHub and Hugging Face after the manuscript is accepted'. The repository currently holds only README.md and docs. The bioRxiv full text returned HTTP 403 to scripted requests.",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-virtues-m2",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Foundation Model",
+        "Multimodal",
+        "Spatial",
+        "Protein",
+        "Morphology"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A pretrained foundation model (Foundation Model) jointly learning H&E (Morphology) and multiplex spatial proteomics (Spatial, Protein) in one architecture (Multimodal); Virtual Cell was not added because this abstract does not frame the model as a virtual cell or tissue.",
+      "sources": [
+        "https://arxiv.org/abs/2611.31451"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/bunnelab/virtues-m2",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/html/2611.31451v2",
+        "https://github.com/bunnelab/virtues-m2"
+      ],
+      "code_note": "The arXiv v2 full text states the source code is available at https://github.com/bunnelab/virtues-m2. The repository resolves (HTTP 200); its README carries the paper title, links arXiv 2611.31451 and the Hugging Face weights (HTTP 200), and contains the virtuesm2 package and notebooks.",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-genvinci",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Foundation Model",
+        "Spatial",
+        "Morphology",
+        "Multimodal",
+        "Dataset"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A multimodal tissue foundation model (Foundation Model, Multimodal) that predicts spatial gene expression (Spatial) from H&E histology (Morphology), built on the newly assembled ImageOmicsNet-300M corpus (Dataset); the abstract explicitly claims zero-shot generalization.",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.17.767412",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.17.767412"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/jian-shu-lab/GenVinci",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/jian-shu-lab/GenVinci"
+      ],
+      "code_note": "https://github.com/jian-shu-lab/GenVinci (HTTP 200) is in the corresponding author's lab organization; its README names GenVinci, cites the paper (title variant 'GenVinci reconstructs 3D tissue scenes from histology to map cellular senescence across aging and disease', Chen et al. 2026) and ships the cell encoder and GenVinci-2DST code; GenVinci-3DST and the full ImageOmicsNet-300M data are stated as forthcoming. The bioRxiv full text returned HTTP 403 to scripted requests, so a paper-side link could not be checked.",
+      "repository_http_status": 200,
+      "repository_readme_status": "mentions paper"
+    },
+    {
+      "id": "dec26-scope",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Morphology",
+        "Protein",
+        "Multimodal"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Predicts cell-resolved spatial RNA and protein (Spatial, Protein) from H&E (Morphology) with shared RNA-protein representations (Multimodal); the abstract explicitly evaluates on two external protein cohorts (Cross-Dataset).",
+      "sources": [
+        "https://arxiv.org/abs/2611.24104"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "No matching public implementation established from the sources inspected; this does not mean that no code exists. The arXiv full text gives no repository link or release statement, and GitHub repository searches for the method name returned nothing relevant.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-carta",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Morphology",
+        "Multimodal"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Infers spatial gene expression over ST coordinates (Spatial) from H&E histology (Morphology), mapping images to transcriptomes (Multimodal).",
+      "sources": [
+        "https://arxiv.org/abs/2611.36376"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://arxiv.org/html/2611.36376v1",
+        "https://github.com/Y-Research-SBU/Carta"
+      ],
+      "code_note": "The arXiv paper header lists https://github.com/Y-Research-SBU/Carta, but that URL returned HTTP 404 on 2026-12-01 and the Y-Research-SBU organization has no public Carta repository yet. Recorded as not_found, following the precedent for paper-linked repositories that return 404 (atlas-temporal-multiomics); this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-sudoku",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Foundation Model",
+        "Spatial",
+        "Representation Learning",
+        "Virtual Cell"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A pretrained spatial foundation model (Foundation Model) over cells at tissue coordinates (Spatial) that unifies representation and generation (Representation Learning), explicitly framed as a step toward a virtual tissue model (Virtual Cell, consistent with the catalog's tagging of the generative virtual tissue model record cifm).",
+      "sources": [
+        "https://arxiv.org/abs/2611.37044"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "No matching public implementation established from the sources inspected; this does not mean that no code exists. The arXiv full text gives no repository link or release statement, and GitHub repository search for the model name returned nothing relevant.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-3d-cell-reconstruction",
+      "reviewed_at": "2026-12-01",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Representation Learning",
+        "Morphology"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Learns transcript and cell-state embeddings (Representation Learning) from subcellular MERFISH/Xenium spatial transcriptomics (Spatial) by reconstructing 3D cell shape (Morphology).",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.09.765489",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.09.765489"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "No matching public implementation established from the sources inspected; this does not mean that no code exists. The bioRxiv abstract has no repository link; the bioRxiv full-text and JATS pages returned HTTP 403 to scripted requests, and GitHub repository searches for the method description and the corresponding author returned nothing relevant.",
+      "repository_http_status": null,
+      "repository_readme_status": null
     }
   ],
   "removed": [

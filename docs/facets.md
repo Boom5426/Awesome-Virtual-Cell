@@ -4,7 +4,7 @@ Topics describe **what a paper is about**. Facets provide orthogonal search dime
 
 ## Evidence rule
 
-Current evidence basis: **524 abstract-reviewed**, **22 project-documentation-reviewed**, and **32 title/metadata-only provisional** records. Abstracts are primary. Provisional records do not receive inferred fine-grained perturbation/generalization facets.
+Current evidence basis: **564 abstract-reviewed**, **22 project-documentation-reviewed**, and **32 title/metadata-only provisional** records. Abstracts are primary. Provisional records do not receive inferred fine-grained perturbation/generalization facets.
 
 | Dimension | Meaning | Controlled values |
 | --- | --- | --- |
@@ -18,49 +18,49 @@ Current evidence basis: **524 abstract-reviewed**, **22 project-documentation-re
 
 ### task
 
-- Perturbation Modeling: 281
-- Representation Learning: 223
-- Benchmarking: 109
-- Evaluation & Measurement: 94
-- Gene Regulation: 78
-- Dynamics: 58
-- Scientific Agent: 57
-- Tooling: 54
+- Perturbation Modeling: 295
+- Representation Learning: 232
+- Benchmarking: 115
+- Evaluation & Measurement: 106
+- Gene Regulation: 86
+- Dynamics: 65
+- Scientific Agent: 60
+- Tooling: 56
 - Intervention Design: 50
-- Data Resource: 34
+- Data Resource: 38
 - World Modeling: 17
 
 ### modality
 
-- Transcriptomics: 275
-- Multimodal: 137
-- Spatial: 97
-- Morphology / Imaging: 96
-- Proteomics: 45
-- Chromatin / Epigenomics: 31
-- Sequence: 26
+- Transcriptomics: 311
+- Multimodal: 146
+- Spatial: 112
+- Morphology / Imaging: 108
+- Proteomics: 49
+- Chromatin / Epigenomics: 32
+- Sequence: 29
 
 ### perturbation_type
 
-- Genetic: 110
-- Chemical / Drug: 87
-- Combination: 22
+- Genetic: 118
+- Chemical / Drug: 93
+- Combination: 26
 
 ### generalization
 
-- Unseen Context: 43
-- Unseen Perturbation: 36
-- Cross-Dataset: 25
-- Zero-Shot: 23
+- Unseen Context: 49
+- Unseen Perturbation: 43
+- Cross-Dataset: 28
+- Zero-Shot: 26
 - Cross-Species: 13
 
 ### paper_type
 
-- Method: 380
-- Benchmark: 110
-- Evaluation: 80
+- Method: 411
+- Benchmark: 114
+- Evaluation: 87
 - Tool: 53
-- Dataset: 33
-- Review: 24
+- Dataset: 37
+- Review: 25
 
 Empty facet arrays mean the reviewed evidence did not support a confident assignment.

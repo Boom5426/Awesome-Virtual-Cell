@@ -53,45 +53,59 @@
 
 <!-- GENERATED:RECENT-PAPERS-CN:START -->
 
-**最近入库：2026-11-22 · 26 篇论文**（正式发表 10 篇；预印本 16 篇；已核实代码 17 项）
+**最近入库：2026-12-01 · 40 篇论文**（正式发表 5 篇；预印本 35 篇；已核实代码 21 项）
 
 以下仅按发表状态区分，不代表质量排名。链接直接读取英文目录使用的论文与代码字段。
 
-### 正式发表（10）
+### 正式发表（5）
 
 | 论文 | 期刊/来源 | 代码与资源 |
 | --- | --- | --- |
-| [CoMM / SIS](https://doi.org/10.1038/s42256-026-01328-3) — Multimodal cell foundation models require synergistic integration beyond alignment | Nature Machine Intelligence 2026 | [GitHub](https://github.com/microsoft/cell_synergy) |
-| [Superb-seq](https://doi.org/10.1038/s41592-026-03319-z) — Joint single-cell capture of Cas9 edits and transcriptomes reveals on- and off-target effects on gene expression | Nature Methods 2026 | [GitHub](https://github.com/BradBalderson/Sheriff) · [Superb-seq analysis](https://github.com/BradBalderson/superb_analysis) |
-| [Space-map](https://doi.org/10.1038/s41592-026-03310-8) — Space-map: 3D single-cell atlas reconstruction from serial sections | Nature Methods 2026 | [GitHub](https://github.com/czhu/space-map) |
-| [PANGEA](https://doi.org/10.1038/s41592-026-03295-4) — PANGEA: an integrated cell atlas across diverse biological contexts enables systematic profiling of multicellular responses in human diseases | Nature Methods 2026 | [GitHub](https://github.com/srkim727/pangeapy) |
-| [Hist2Prot](https://doi.org/10.1038/s43018-026-01270-8) — The deep learning framework Hist2Prot infers single-cell spatial proteomics from histology to predict biomarkers and clinical outcomes | Nature Cancer 2026 | [GitHub](https://github.com/Jsf826/Hist2Prot) |
-| [PIANO](https://doi.org/10.1016/j.crmeth.2026.101661) — PIANO enables generative modeling of gene expression and scales multi-omics integration to 100 million cells | Cell Reports Methods 2026 | [GitHub](https://github.com/NingWang1729/piano) |
-| [Morphological SSL comparison](https://doi.org/10.1038/s41592-026-03270-z) — Advancing morphological profiling with self-supervised learning through comparative insights into representation learning of cellular perturbations | Nature Methods 2026 | [GitHub](https://github.com/johnsonandjohnson/DeepCellMorpho) |
-| [Cas12a DDR screens](https://doi.org/10.1038/s41587-026-03339-2) — Cas12a-based combinatorial knockout screens define the genetic architecture of the DNA damage response | Nature Biotechnology 2026 | 未核实公开代码 |
-| [EpiPack](https://doi.org/10.1038/s41467-026-78924-9) — EpiPack: A computational framework for reference mapping and out-of-reference detection for single-cell ATAC-seq data with heterogeneous peak features | Nature Communications 2026 | [GitHub](https://github.com/ZhangLabGT/EpiPack) |
-| [Deep Lineage](https://doi.org/10.1016/j.cels.2026.101759) — Deep Lineage: Single-cell lineage tracing and fate inference using deep learning | Cell Systems 2026 | [GitHub](https://github.com/garyhlai/deep-lineage) |
+| [SparseKG-Flow](https://doi.org/10.1002/advs.78922) — SparseKG-Flow: A Virtual Cell Generative Architecture Unifying Structural Causal Models and Knowledge Graph Priors for Single-Cell Drug Perturbation Prediction | Advanced Science 2026 | 代码待公开 |
+| [Noise Scaling Law](https://doi.org/10.1038/s42256-026-01332-7) — A measurement noise scaling law for cellular representation learning | Nature Machine Intelligence 2026 | [GitHub](https://github.com/g-kl/noise-scaling) |
+| [CellStressDB](https://doi.org/10.1093/nar/gkag1193) — CellStressDB: an AI-powered database of cellular responses to physical stressors | Nucleic Acids Research 2026 | 数据资源（无代码） · [database](https://cellstressdb.omic.tech) |
+| [scGPL](https://doi.org/10.1093/bioinformatics/btag830) — Bridging graph and pairwise learning for gene regulatory network inference from scRNA-seq data | Bioinformatics 2026 | [GitHub](https://github.com/talent-hang/scGPL) |
+| [Mechanism-grounded RNA velocity](https://doi.org/10.1038/s41592-026-03387-1) — Mechanism-grounded RNA velocity: from kinetic models to deep learning and foundation models | Nature Methods 2026 | 未核实公开代码 |
 
-### 预印本（未经同行评审）（16）
+### 预印本（未经同行评审）（35）
 
 | 论文 | 期刊/来源 | 代码与资源 |
 | --- | --- | --- |
-| [GENESIS](https://doi.org/10.64898/2026.10.30.763081) — Single-cell perturbation prediction near experimental reproducibility with GENESIS | bioRxiv 2026 | [GitHub](https://github.com/rickconci/GENESIS) |
-| [ExPert](https://doi.org/10.64898/2026.11.02.762549) — ExPert infers causal perturbations from cell states across biological and clinical contexts | bioRxiv 2026 | [GitHub](https://github.com/GoyalLab/ExPert) |
-| [MitoWorld](https://arxiv.org/abs/2611.23953) — MitoWorld: A Stochastic World Model of the Single-Cell Cycle under Genetic Perturbation | arXiv 2026 | 未核实公开代码 |
-| [S1Pert](https://arxiv.org/abs/2611.17705) — S1Pert: Scalable Target-Specific Gene Response Prediction with System-One Intelligence | arXiv 2026 | [GitHub](https://github.com/liujiawen-jpg/S1Pert) |
-| [CellCanon](https://arxiv.org/abs/2611.05890) — CellCanon: An Agentic Cellular World Model for Prediction, Explanation, and Observation-Driven Updating | arXiv 2026 | [GitHub](https://github.com/ZhaokangLiang123/CellCanon) |
-| [scAnyOmics](https://arxiv.org/abs/2610.41399) — scAnyOmics: Foundation-Model Distillation for Any-to-Any Completion of Multi-omics Virtual Cells | arXiv 2026 | 未核实公开代码 |
-| [LingoCell](https://doi.org/10.64898/2026.11.08.765157) — LingoCell interprets gene perturbations through natural language and tissue niches | bioRxiv 2026 | 代码待公开 · [project (code on request)](https://lingocell.com/resources.html) |
-| [scDisentangle](https://doi.org/10.64898/2026.11.04.764292) — scDisentangle: sequential disentanglement for single-cell perturbation response prediction | bioRxiv 2026 | 未核实公开代码 |
-| [Graph-guided Flow Matching](https://doi.org/10.64898/2026.11.12.766125) — Graph-guided flow matching enables biologically informed prediction at single-cell resolution | bioRxiv 2026 | [GitHub](https://github.com/TRON-Bioinformatics/GFM) |
-| [scFM baseline benchmark Nov](https://doi.org/10.64898/2026.11.03.763968) — Where single-cell foundation models help: a benchmark of annotation, perturbation and regulatory inference against simple baselines | bioRxiv 2026 | 未核实公开代码 |
-| [GRAFT](https://doi.org/10.64898/2026.10.27.762107) — Cross-modal transfer enables zero-shot prediction of drug responses across cell types | bioRxiv 2026 | 未核实公开代码 |
-| [EMBER](https://doi.org/10.64898/2026.10.28.762655) — EMBER: Contextualized gene representations enable compositional prediction across cellular perturbations | bioRxiv 2026 | [GitHub](https://github.com/ma-compbio-lab/EMBER) · [EMBER dataset](https://huggingface.co/datasets/NickDST/EMBER-data) |
-| [Unified Perturbational Modeling](https://doi.org/10.64898/2026.10.25.761625) — How Much Can AI Virtual Cells Gain from Unified Perturbational Modeling? | bioRxiv 2026 | [GitHub](https://github.com/youlab2025/UPM) |
-| [Dynamic-state Disentangled Perturbation](https://doi.org/10.64898/2026.11.07.765083) — Disentangled generative modeling of single-cell perturbation responses across dynamic cellular states | bioRxiv 2026 | 未核实公开代码 |
-| [BLOOM Virtual Embryo](https://doi.org/10.64898/2026.10.26.761895) — BLOOM: Biologically Informed Flow Matching for Transcriptomic Virtual Embryo Modeling | bioRxiv 2026 | 未核实公开代码 |
-| [Causal Mediator Dynamics](https://doi.org/10.64898/2026.11.05.764481) — Inferring gene regulatory networks from single-cell perturbation data by optimizing causal reach of latent mediator dynamics | bioRxiv 2026 | [GitHub](https://github.com/welch-lab/causalode) |
+| [ReliFlow](https://arxiv.org/abs/2611.23999) — ReliFlow: Reliability-Calibrated Residual Transport for Combinatorial Single-Cell Perturbation Prediction | arXiv 2026 | 未核实公开代码 |
+| [GNEval](https://doi.org/10.64898/2026.11.25.769274) — GNEval: A Context-Specific Benchmark for Gene Network Inference with Single-Cell Foundation Models | bioRxiv 2026 | [GitHub](https://github.com/tianxinghu/GNEval-benchmark) |
+| [KiPERT](https://doi.org/10.64898/2026.11.19.767987) — KiPERT predicts responses to single- and double-gene perturbations and transfers perturbation effects across cell lines | bioRxiv 2026 | [GitHub](https://github.com/qlyu1/KiPERT) |
+| [GAIN](https://doi.org/10.64898/2026.11.20.768136) — Population-level learning of non-additive effects enables accurate and efficient prediction of combinatorial perturbation responses | bioRxiv 2026 | [GitHub](https://github.com/caokai1073/GAIN) · [web app](https://www.combo-gain.com) |
+| [CYTAP](https://doi.org/10.64898/2026.11.26.769597) — Task-aligned foundation model representations enable single-cell cytokine response inference | bioRxiv 2026 | [GitHub](https://github.com/CB-postech/CYTAP) · [analysis code](https://github.com/CB-postech/CYTAP-paper) |
+| [scFM value dimensions](https://doi.org/10.64898/2026.11.24.768376) — Do single-cell foundation models need 512 dimensions for one number? | bioRxiv 2026 | 代码待公开 · [arXiv](https://arxiv.org/abs/2611.40040) |
+| [CMC-VAE](https://doi.org/10.64898/2026.11.22.768440) — Multi-omics causal deep learning reveals regulatory structure while interventions refine perturbation predictions | bioRxiv 2026 | [GitHub](https://github.com/goodarzilab/CrossModalCausal-VAE) |
+| [BiPert](https://arxiv.org/abs/2611.31227) — How Far Can Linear Go? BiPert, a Unified Framework for Single-Cell Perturbation Modelling | arXiv 2026 | [GitHub](https://github.com/bach-zouk/BiPert) |
+| [RELAY](https://arxiv.org/abs/2611.37414) — Transferring Dense Response Contrasts to Distinguish Unseen Perturbations | arXiv 2026 | 未核实公开代码 |
+| [CIRCE](https://doi.org/10.64898/2026.11.19.767979) — Combinatorial perturbation structure enables graded inference of signaling activity by CIRCE | bioRxiv 2026 | 未核实公开代码 |
+| [Praxist-RA / VenusCell](https://arxiv.org/abs/2611.37759) — Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign | arXiv 2026 | [GitHub](https://github.com/sapientinc/praxist) |
+| [Right Look, Wrong Destination](https://arxiv.org/abs/2611.39907) — Right Look, Wrong Destination: What Velocity-Field Models of Perturbation Cannot See Yet | arXiv 2026 | [GitHub](https://github.com/bach-zouk/FlowsToWhere) |
+| [CASTER](https://doi.org/10.64898/2026.11.15.766815) — Transferring CRISPRi knockdown responses to new cell lines requires screening part of each line | bioRxiv 2026 | 未核实公开代码 |
+| [TF-RISE](https://doi.org/10.64898/2026.11.29.770097) — Paired protein and regulatory DNA sequences predict TF perturbation responses shared across cellular contexts | bioRxiv 2026 | [GitHub](https://github.com/3254c/TF-RISE_code) |
+| [CytoCoScientist](https://arxiv.org/abs/2611.37495) — CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research | arXiv 2026 | 未核实公开代码 |
+| [scLM Annotation Benchmark](https://doi.org/10.64898/2026.11.27.769702) — General-purpose LLMs outperform single-cell language models at cell type annotation when expected types are known | bioRxiv 2026 | [GitHub](https://github.com/BackofenLab/scLM_annotation_benchmark) |
+| [interpreTFM](https://doi.org/10.64898/2026.11.16.767062) — interpreTFM: an interpretable framework for decoding transcriptomic foundation models | bioRxiv 2026 | [GitHub](https://github.com/maiziezhoulab/interpreTFM) |
+| [DRAFT](https://doi.org/10.64898/2026.11.17.767145) — DRAFT: graph-recurrent learning of dynamic gene regulatory networks along single-cell multi-omics trajectories | bioRxiv 2026 | [GitHub](https://github.com/velten-group/DRAFT) · [DRAFT analysis](https://github.com/velten-group/DRAFT-analysis) |
+| [PSD-GRN](https://arxiv.org/abs/2611.40324) — PSD-GRN: Pseudotime-Enhanced Signed Directed Graph Learning for Gene Regulatory Network | arXiv 2026 | [GitHub](https://github.com/zbscott/psd-grn) |
+| [IGVF Catalog](https://doi.org/10.64898/2026.11.20.768224) — The IGVF Catalog Knowledge Graph | bioRxiv 2026 | [GitHub](https://github.com/IGVF-DACC/igvf-catalog) · [IGVF Catalog portal](https://catalog.igvf.org/) · [IGVF Catalog MCP server](https://github.com/IGVF-DACC/igvf-catalog-mcp) |
+| [ST-FateFlow](https://arxiv.org/abs/2611.22256) — ST-FateFlow: Continuous Gene-Spatial Reconstruction with Differentiation-Potential Learning from Time-Resolved Spatial Transcriptomics | arXiv 2026 | [GitHub](https://github.com/Yuz7/ST-FateFlow) |
+| [Elysium](https://arxiv.org/abs/2611.24763) — Elysium: Simulation-Free Unbalanced Schrödinger Bridges | arXiv 2026 | 未核实公开代码 |
+| [HORIZON](https://arxiv.org/abs/2611.24764) — Horizontal Flow Matching for Single-Cell Spatiotemporal Dynamics | arXiv 2026 | 未核实公开代码 |
+| [Niche-FATE](https://doi.org/10.64898/2026.11.24.768868) — Niche-FATE: niche-aware inference of cell-state transitions from spatiotemporal data | bioRxiv 2026 | [GitHub](https://github.com/jiang-junyao/Niche-FATE) |
+| [BioScore](https://arxiv.org/abs/2611.34930) — A gene informed benchmark for BioScoring of pathology foundation models | arXiv 2026 | 代码待公开 |
+| [TIGEM](https://arxiv.org/abs/2611.33792) — Spatial Transcriptomics Prediction from Histology via Topology-Informed Graph Attention and Gene-Semantics Conditioning | arXiv 2026 | [GitHub](https://github.com/ZhangLabGT/TIGEM) |
+| [RSC](https://doi.org/10.64898/2026.11.24.768840) — A noise-corrected metric for evaluating spatial transcriptomics predicted from histology | bioRxiv 2026 | 未核实公开代码 |
+| [MMDA-BCST](https://arxiv.org/abs/2611.39556) — MMDA-BCST: Micro-Scale Searching Multi-Agent Data Augmentation for Biologically Consistent Spatial Transcriptomics Prediction | arXiv 2026 | 未核实公开代码 |
+| [Loki2](https://doi.org/10.64898/2026.11.14.766416) — A Biologically Interpretable Single-Cell Pathology Foundation Model for Molecular Decoding of H&E Images | bioRxiv 2026 | 代码待公开 |
+| [VirTues-M2](https://arxiv.org/abs/2611.31451) — A multimodal foundation model for tissue proteomics and morphology in cancer | arXiv 2026 | [GitHub](https://github.com/bunnelab/virtues-m2) · [Model weights](https://huggingface.co/bunnelab/virtues-m2) |
+| [GenVinci](https://doi.org/10.64898/2026.11.17.767412) — GenVinci reconstructs 3D molecular tissue scenes from histology to map senescence across aging and disease | bioRxiv 2026 | [GitHub](https://github.com/jian-shu-lab/GenVinci) |
+| [SCOPE](https://arxiv.org/abs/2611.24104) — SCOPE: Single-Cell Omics Prediction from Histology via RNA-Protein Prior Enhancement | arXiv 2026 | 未核实公开代码 |
+| [Carta](https://arxiv.org/abs/2611.36376) — Reconstructing Gene Expression Fields from Histology | arXiv 2026 | 未核实公开代码 |
+| [Sudoku](https://arxiv.org/abs/2611.37044) — Sudoku: Understanding Spatial Organization of Tissue by Learning to Generate | arXiv 2026 | 未核实公开代码 |
+| [3D Cell Reconstruction](https://doi.org/10.64898/2026.11.09.765489) — Learning spatial cellular state through 3D reconstruction of the cell | bioRxiv 2026 | 未核实公开代码 |
 
 <!-- GENERATED:RECENT-PAPERS-CN:END -->
 

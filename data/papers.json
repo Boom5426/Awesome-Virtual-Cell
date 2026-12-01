@@ -1,8 +1,1860 @@
 {
   "schema_version": 2,
   "description": "Structured source of truth for Awesome Virtual Cell research papers. README, web catalog, CSV, and BibTeX are generated views.",
-  "paper_count": 578,
+  "paper_count": 618,
   "papers": [
+    {
+      "id": "dec26-sparsekg-flow",
+      "label": "SparseKG-Flow",
+      "title": "SparseKG-Flow: A Virtual Cell Generative Architecture Unifying Structural Causal Models and Knowledge Graph Priors for Single-Cell Drug Perturbation Prediction",
+      "year": 2026,
+      "venue": "Advanced Science",
+      "status": "published",
+      "tags": [
+        "Perturbation",
+        "Virtual Cell"
+      ],
+      "doi": "10.1002/advs.78922",
+      "paper_url": "https://doi.org/10.1002/advs.78922",
+      "preprint_url": null,
+      "code_url": null,
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "release_pending",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13796815",
+        "https://github.com/Kuanzhaipcx/SparseKG-Flow"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Perturbation Modeling"
+        ],
+        "modality": [
+          "Transcriptomics"
+        ],
+        "perturbation_type": [
+          "Chemical / Drug"
+        ],
+        "generalization": [
+          "Unseen Perturbation",
+          "Unseen Context",
+          "Cross-Dataset"
+        ],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.1002/advs.78922"
+      ]
+    },
+    {
+      "id": "dec26-noise-scaling-law",
+      "label": "Noise Scaling Law",
+      "title": "A measurement noise scaling law for cellular representation learning",
+      "year": 2026,
+      "venue": "Nature Machine Intelligence",
+      "status": "published",
+      "tags": [
+        "Representation Learning",
+        "Evaluation & Measurement",
+        "Benchmark"
+      ],
+      "doi": "10.1038/s42256-026-01332-7",
+      "paper_url": "https://doi.org/10.1038/s42256-026-01332-7",
+      "preprint_url": "https://arxiv.org/abs/2503.02726",
+      "code_url": "https://github.com/g-kl/noise-scaling",
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://www.nature.com/articles/s42256-026-01332-7",
+        "https://github.com/g-kl/noise-scaling"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Representation Learning",
+          "Evaluation & Measurement",
+          "Benchmarking"
+        ],
+        "modality": [
+          "Transcriptomics",
+          "Sequence",
+          "Morphology / Imaging"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Evaluation"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.1038/s42256-026-01332-7"
+      ]
+    },
+    {
+      "id": "dec26-cellstressdb",
+      "label": "CellStressDB",
+      "title": "CellStressDB: an AI-powered database of cellular responses to physical stressors",
+      "year": 2026,
+      "venue": "Nucleic Acids Research",
+      "status": "published",
+      "tags": [
+        "Dataset",
+        "Perturbation",
+        "Tool"
+      ],
+      "doi": "10.1093/nar/gkag1193",
+      "paper_url": "https://doi.org/10.1093/nar/gkag1193",
+      "preprint_url": null,
+      "code_url": null,
+      "links": [
+        {
+          "label": "database",
+          "url": "https://cellstressdb.omic.tech"
+        }
+      ],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "data_only",
+      "code_sources": [
+        "https://doi.org/10.1093/nar/gkag1193",
+        "https://cellstressdb.omic.tech"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Data Resource",
+          "Perturbation Modeling",
+          "Tooling"
+        ],
+        "modality": [
+          "Transcriptomics"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Dataset"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.1093/nar/gkag1193"
+      ]
+    },
+    {
+      "id": "dec26-scgpl",
+      "label": "scGPL",
+      "title": "Bridging graph and pairwise learning for gene regulatory network inference from scRNA-seq data",
+      "year": 2026,
+      "venue": "Bioinformatics",
+      "status": "published",
+      "tags": [
+        "Gene Regulation"
+      ],
+      "doi": "10.1093/bioinformatics/btag830",
+      "paper_url": "https://doi.org/10.1093/bioinformatics/btag830",
+      "preprint_url": null,
+      "code_url": "https://github.com/talent-hang/scGPL",
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://doi.org/10.1093/bioinformatics/btag830",
+        "https://api.crossref.org/works/10.1093/bioinformatics/btag830",
+        "https://github.com/talent-hang/scGPL"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Gene Regulation"
+        ],
+        "modality": [
+          "Transcriptomics"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.1093/bioinformatics/btag830"
+      ]
+    },
+    {
+      "id": "dec26-mechanism-grounded-rna-velocity",
+      "label": "Mechanism-grounded RNA velocity",
+      "title": "Mechanism-grounded RNA velocity: from kinetic models to deep learning and foundation models",
+      "year": 2026,
+      "venue": "Nature Methods",
+      "status": "published",
+      "tags": [
+        "Review",
+        "Dynamics",
+        "Gene Regulation"
+      ],
+      "doi": "10.1038/s41592-026-03387-1",
+      "paper_url": "https://doi.org/10.1038/s41592-026-03387-1",
+      "preprint_url": null,
+      "code_url": null,
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "not_found",
+      "code_sources": [],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Dynamics",
+          "Gene Regulation"
+        ],
+        "modality": [
+          "Transcriptomics"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Review"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.1038/s41592-026-03387-1"
+      ]
+    },
+    {
+      "id": "dec26-reliflow",
+      "label": "ReliFlow",
+      "title": "ReliFlow: Reliability-Calibrated Residual Transport for Combinatorial Single-Cell Perturbation Prediction",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "tags": [
+        "Perturbation"
+      ],
+      "doi": null,
+      "paper_url": null,
+      "preprint_url": "https://arxiv.org/abs/2611.23999",
+      "code_url": null,
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "not_found",
+      "code_sources": [],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Perturbation Modeling"
+        ],
+        "modality": [
+          "Transcriptomics"
+        ],
+        "perturbation_type": [
+          "Genetic",
+          "Chemical / Drug",
+          "Combination"
+        ],
+        "generalization": [
+          "Unseen Perturbation"
+        ],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://arxiv.org/abs/2611.23999"
+      ]
+    },
+    {
+      "id": "dec26-gneval",
+      "label": "GNEval",
+      "title": "GNEval: A Context-Specific Benchmark for Gene Network Inference with Single-Cell Foundation Models",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Benchmark",
+        "Foundation Model",
+        "Gene Regulation",
+        "Evaluation & Measurement"
+      ],
+      "doi": "10.64898/2026.11.25.769274",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.25.769274",
+      "code_url": "https://github.com/tianxinghu/GNEval-benchmark",
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "project_match",
+      "code_sources": [
+        "https://github.com/tianxinghu/GNEval-benchmark"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Gene Regulation",
+          "Benchmarking",
+          "Evaluation & Measurement"
+        ],
+        "modality": [
+          "Transcriptomics"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Benchmark",
+          "Evaluation"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.25.769274"
+      ]
+    },
+    {
+      "id": "dec26-kipert",
+      "label": "KiPERT",
+      "title": "KiPERT predicts responses to single- and double-gene perturbations and transfers perturbation effects across cell lines",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Perturbation"
+      ],
+      "doi": "10.64898/2026.11.19.767987",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.19.767987",
+      "code_url": "https://github.com/qlyu1/KiPERT",
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/qlyu1/KiPERT"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Perturbation Modeling"
+        ],
+        "modality": [
+          "Transcriptomics"
+        ],
+        "perturbation_type": [
+          "Genetic",
+          "Combination"
+        ],
+        "generalization": [
+          "Unseen Perturbation",
+          "Unseen Context"
+        ],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.19.767987"
+      ]
+    },
+    {
+      "id": "dec26-gain",
+      "label": "GAIN",
+      "title": "Population-level learning of non-additive effects enables accurate and efficient prediction of combinatorial perturbation responses",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Perturbation"
+      ],
+      "doi": "10.64898/2026.11.20.768136",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.20.768136",
+      "code_url": "https://github.com/caokai1073/GAIN",
+      "links": [
+        {
+          "label": "web app",
+          "url": "https://www.combo-gain.com"
+        }
+      ],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/caokai1073/GAIN"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Perturbation Modeling"
+        ],
+        "modality": [
+          "Transcriptomics"
+        ],
+        "perturbation_type": [
+          "Genetic",
+          "Chemical / Drug",
+          "Combination"
+        ],
+        "generalization": [],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.20.768136"
+      ]
+    },
+    {
+      "id": "dec26-cytap",
+      "label": "CYTAP",
+      "title": "Task-aligned foundation model representations enable single-cell cytokine response inference",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Perturbation",
+        "Foundation Model"
+      ],
+      "doi": "10.64898/2026.11.26.769597",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.26.769597",
+      "code_url": "https://github.com/CB-postech/CYTAP",
+      "links": [
+        {
+          "label": "analysis code",
+          "url": "https://github.com/CB-postech/CYTAP-paper"
+        }
+      ],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/CB-postech/CYTAP",
+        "https://github.com/CB-postech/CYTAP-paper"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Perturbation Modeling",
+          "Representation Learning"
+        ],
+        "modality": [
+          "Transcriptomics"
+        ],
+        "perturbation_type": [],
+        "generalization": [
+          "Unseen Context",
+          "Cross-Dataset"
+        ],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.26.769597"
+      ]
+    },
+    {
+      "id": "dec26-scfm-value-dimensions",
+      "label": "scFM value dimensions",
+      "title": "Do single-cell foundation models need 512 dimensions for one number?",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Foundation Model",
+        "Evaluation & Measurement",
+        "Representation Learning"
+      ],
+      "doi": "10.64898/2026.11.24.768376",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.24.768376",
+      "code_url": null,
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40040"
+        }
+      ],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "release_pending",
+      "code_sources": [
+        "https://arxiv.org/html/2611.40040v1",
+        "https://github.com/zhang-lecheng/scfm-value-dimensions"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Representation Learning",
+          "Evaluation & Measurement"
+        ],
+        "modality": [
+          "Transcriptomics"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Evaluation",
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.24.768376",
+        "https://arxiv.org/abs/2611.40040"
+      ]
+    },
+    {
+      "id": "dec26-cmc-vae",
+      "label": "CMC-VAE",
+      "title": "Multi-omics causal deep learning reveals regulatory structure while interventions refine perturbation predictions",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Gene Regulation",
+        "Multimodal",
+        "Protein",
+        "Perturbation"
+      ],
+      "doi": "10.64898/2026.11.22.768440",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.22.768440",
+      "code_url": "https://github.com/goodarzilab/CrossModalCausal-VAE",
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/goodarzilab/CrossModalCausal-VAE"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Gene Regulation",
+          "Perturbation Modeling"
+        ],
+        "modality": [
+          "Transcriptomics",
+          "Proteomics",
+          "Multimodal"
+        ],
+        "perturbation_type": [
+          "Genetic"
+        ],
+        "generalization": [
+          "Unseen Perturbation"
+        ],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.22.768440"
+      ]
+    },
+    {
+      "id": "dec26-bipert",
+      "label": "BiPert",
+      "title": "How Far Can Linear Go? BiPert, a Unified Framework for Single-Cell Perturbation Modelling",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "tags": [
+        "Perturbation",
+        "Evaluation & Measurement"
+      ],
+      "doi": null,
+      "paper_url": null,
+      "preprint_url": "https://arxiv.org/abs/2611.31227",
+      "code_url": "https://github.com/bach-zouk/BiPert",
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/html/2611.31227v1",
+        "https://github.com/bach-zouk/BiPert"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Perturbation Modeling",
+          "Evaluation & Measurement"
+        ],
+        "modality": [
+          "Transcriptomics"
+        ],
+        "perturbation_type": [
+          "Genetic"
+        ],
+        "generalization": [
+          "Unseen Context"
+        ],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://arxiv.org/abs/2611.31227"
+      ]
+    },
+    {
+      "id": "dec26-relay",
+      "label": "RELAY",
+      "title": "Transferring Dense Response Contrasts to Distinguish Unseen Perturbations",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "tags": [
+        "Perturbation",
+        "Evaluation & Measurement"
+      ],
+      "doi": null,
+      "paper_url": null,
+      "preprint_url": "https://arxiv.org/abs/2611.37414",
+      "code_url": null,
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "not_found",
+      "code_sources": [
+        "https://arxiv.org/abs/2611.37414"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Perturbation Modeling",
+          "Evaluation & Measurement"
+        ],
+        "modality": [
+          "Transcriptomics"
+        ],
+        "perturbation_type": [
+          "Chemical / Drug"
+        ],
+        "generalization": [
+          "Unseen Perturbation",
+          "Unseen Context"
+        ],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://arxiv.org/abs/2611.37414"
+      ]
+    },
+    {
+      "id": "dec26-circe",
+      "label": "CIRCE",
+      "title": "Combinatorial perturbation structure enables graded inference of signaling activity by CIRCE",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Perturbation"
+      ],
+      "doi": "10.64898/2026.11.19.767979",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.19.767979",
+      "code_url": null,
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "not_found",
+      "code_sources": [],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Perturbation Modeling"
+        ],
+        "modality": [],
+        "perturbation_type": [
+          "Combination"
+        ],
+        "generalization": [],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.19.767979"
+      ]
+    },
+    {
+      "id": "dec26-praxist-ra",
+      "label": "Praxist-RA / VenusCell",
+      "title": "Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "tags": [
+        "Agent",
+        "Virtual Cell",
+        "Perturbation"
+      ],
+      "doi": null,
+      "paper_url": null,
+      "preprint_url": "https://arxiv.org/abs/2611.37759",
+      "code_url": "https://github.com/sapientinc/praxist",
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/pdf/2611.37759v1",
+        "https://github.com/sapientinc/praxist"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Scientific Agent",
+          "Perturbation Modeling"
+        ],
+        "modality": [],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://arxiv.org/abs/2611.37759"
+      ]
+    },
+    {
+      "id": "dec26-velocity-field-baselines",
+      "label": "Right Look, Wrong Destination",
+      "title": "Right Look, Wrong Destination: What Velocity-Field Models of Perturbation Cannot See Yet",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "tags": [
+        "Perturbation",
+        "Evaluation & Measurement",
+        "Benchmark"
+      ],
+      "doi": null,
+      "paper_url": null,
+      "preprint_url": "https://arxiv.org/abs/2611.39907",
+      "code_url": "https://github.com/bach-zouk/FlowsToWhere",
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/pdf/2611.39907v1",
+        "https://github.com/bach-zouk/FlowsToWhere"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Perturbation Modeling",
+          "Evaluation & Measurement",
+          "Benchmarking"
+        ],
+        "modality": [
+          "Transcriptomics",
+          "Morphology / Imaging",
+          "Proteomics"
+        ],
+        "perturbation_type": [
+          "Genetic",
+          "Chemical / Drug"
+        ],
+        "generalization": [
+          "Unseen Perturbation"
+        ],
+        "paper_type": [
+          "Evaluation"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://arxiv.org/abs/2611.39907"
+      ]
+    },
+    {
+      "id": "dec26-caster",
+      "label": "CASTER",
+      "title": "Transferring CRISPRi knockdown responses to new cell lines requires screening part of each line",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Perturbation",
+        "Evaluation & Measurement"
+      ],
+      "doi": "10.64898/2026.11.15.766815",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.15.766815",
+      "code_url": null,
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "not_found",
+      "code_sources": [],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Perturbation Modeling",
+          "Evaluation & Measurement"
+        ],
+        "modality": [
+          "Transcriptomics"
+        ],
+        "perturbation_type": [
+          "Genetic"
+        ],
+        "generalization": [
+          "Unseen Context"
+        ],
+        "paper_type": [
+          "Evaluation",
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.15.766815"
+      ]
+    },
+    {
+      "id": "dec26-tf-rise",
+      "label": "TF-RISE",
+      "title": "Paired protein and regulatory DNA sequences predict TF perturbation responses shared across cellular contexts",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Perturbation",
+        "Gene Regulation"
+      ],
+      "doi": "10.64898/2026.11.29.770097",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.29.770097",
+      "code_url": "https://github.com/3254c/TF-RISE_code",
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/3254c/TF-RISE_code"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Perturbation Modeling",
+          "Gene Regulation"
+        ],
+        "modality": [
+          "Sequence",
+          "Transcriptomics"
+        ],
+        "perturbation_type": [],
+        "generalization": [
+          "Unseen Perturbation"
+        ],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.29.770097"
+      ]
+    },
+    {
+      "id": "dec26-cytocoscientist",
+      "label": "CytoCoScientist",
+      "title": "CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "tags": [
+        "Agent",
+        "Related"
+      ],
+      "doi": null,
+      "paper_url": null,
+      "preprint_url": "https://arxiv.org/abs/2611.37495",
+      "code_url": null,
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "not_found",
+      "code_sources": [
+        "https://arxiv.org/pdf/2611.37495v1",
+        "https://github.com/Cyto-System/.github/blob/main/profile/README.md"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Scientific Agent"
+        ],
+        "modality": [],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://arxiv.org/abs/2611.37495"
+      ]
+    },
+    {
+      "id": "dec26-sclm-annotation-benchmark",
+      "label": "scLM Annotation Benchmark",
+      "title": "General-purpose LLMs outperform single-cell language models at cell type annotation when expected types are known",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Benchmark",
+        "Foundation Model",
+        "Evaluation & Measurement"
+      ],
+      "doi": "10.64898/2026.11.27.769702",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.27.769702",
+      "code_url": "https://github.com/BackofenLab/scLM_annotation_benchmark",
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/BackofenLab/scLM_annotation_benchmark"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Benchmarking",
+          "Evaluation & Measurement"
+        ],
+        "modality": [
+          "Transcriptomics"
+        ],
+        "perturbation_type": [],
+        "generalization": [
+          "Zero-Shot"
+        ],
+        "paper_type": [
+          "Benchmark"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.27.769702"
+      ]
+    },
+    {
+      "id": "dec26-interpretfm",
+      "label": "interpreTFM",
+      "title": "interpreTFM: an interpretable framework for decoding transcriptomic foundation models",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Foundation Model",
+        "Spatial",
+        "Evaluation & Measurement",
+        "Tool"
+      ],
+      "doi": "10.64898/2026.11.16.767062",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.16.767062",
+      "code_url": "https://github.com/maiziezhoulab/interpreTFM",
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/maiziezhoulab/interpreTFM"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Evaluation & Measurement",
+          "Representation Learning",
+          "Tooling"
+        ],
+        "modality": [
+          "Transcriptomics",
+          "Spatial"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.16.767062"
+      ]
+    },
+    {
+      "id": "dec26-draft",
+      "label": "DRAFT",
+      "title": "DRAFT: graph-recurrent learning of dynamic gene regulatory networks along single-cell multi-omics trajectories",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Gene Regulation",
+        "Dynamics",
+        "Multimodal"
+      ],
+      "doi": "10.64898/2026.11.17.767145",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.17.767145",
+      "code_url": "https://github.com/velten-group/DRAFT",
+      "links": [
+        {
+          "label": "DRAFT analysis",
+          "url": "https://github.com/velten-group/DRAFT-analysis"
+        }
+      ],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/velten-group/DRAFT",
+        "https://raw.githubusercontent.com/velten-group/DRAFT/HEAD/README.md"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Gene Regulation",
+          "Dynamics"
+        ],
+        "modality": [
+          "Transcriptomics",
+          "Chromatin / Epigenomics",
+          "Multimodal"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.17.767145",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.17.767145",
+        "https://github.com/velten-group/DRAFT"
+      ]
+    },
+    {
+      "id": "dec26-psd-grn",
+      "label": "PSD-GRN",
+      "title": "PSD-GRN: Pseudotime-Enhanced Signed Directed Graph Learning for Gene Regulatory Network",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "tags": [
+        "Gene Regulation",
+        "Dynamics"
+      ],
+      "doi": null,
+      "paper_url": null,
+      "preprint_url": "https://arxiv.org/abs/2611.40324",
+      "code_url": "https://github.com/zbscott/psd-grn",
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/html/2611.40324v1",
+        "https://github.com/zbscott/psd-grn"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Gene Regulation",
+          "Dynamics"
+        ],
+        "modality": [
+          "Transcriptomics"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://arxiv.org/abs/2611.40324"
+      ]
+    },
+    {
+      "id": "dec26-igvf-catalog",
+      "label": "IGVF Catalog",
+      "title": "The IGVF Catalog Knowledge Graph",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Dataset",
+        "Gene Regulation",
+        "Perturbation",
+        "Related"
+      ],
+      "doi": "10.64898/2026.11.20.768224",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.20.768224",
+      "code_url": "https://github.com/IGVF-DACC/igvf-catalog",
+      "links": [
+        {
+          "label": "IGVF Catalog portal",
+          "url": "https://catalog.igvf.org/"
+        },
+        {
+          "label": "IGVF Catalog MCP server",
+          "url": "https://github.com/IGVF-DACC/igvf-catalog-mcp"
+        }
+      ],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "project_match",
+      "code_sources": [
+        "https://github.com/IGVF-DACC/igvf-catalog",
+        "https://github.com/IGVF-DACC/igvf-catalog-mcp",
+        "https://catalog.igvf.org/"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Data Resource",
+          "Gene Regulation"
+        ],
+        "modality": [
+          "Sequence",
+          "Transcriptomics"
+        ],
+        "perturbation_type": [
+          "Genetic"
+        ],
+        "generalization": [],
+        "paper_type": [
+          "Dataset"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.20.768224",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.20.768224"
+      ]
+    },
+    {
+      "id": "dec26-st-fateflow",
+      "label": "ST-FateFlow",
+      "title": "ST-FateFlow: Continuous Gene-Spatial Reconstruction with Differentiation-Potential Learning from Time-Resolved Spatial Transcriptomics",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "tags": [
+        "Spatial",
+        "Dynamics"
+      ],
+      "doi": null,
+      "paper_url": null,
+      "preprint_url": "https://arxiv.org/abs/2611.22256",
+      "code_url": "https://github.com/Yuz7/ST-FateFlow",
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "project_match",
+      "code_sources": [
+        "https://github.com/Yuz7/ST-FateFlow",
+        "https://github.com/Yuz7"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Dynamics"
+        ],
+        "modality": [
+          "Spatial",
+          "Transcriptomics"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://arxiv.org/abs/2611.22256"
+      ]
+    },
+    {
+      "id": "dec26-elysium",
+      "label": "Elysium",
+      "title": "Elysium: Simulation-Free Unbalanced Schrödinger Bridges",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "tags": [
+        "Dynamics",
+        "Perturbation"
+      ],
+      "doi": null,
+      "paper_url": null,
+      "preprint_url": "https://arxiv.org/abs/2611.24763",
+      "code_url": null,
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "not_found",
+      "code_sources": [],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Dynamics"
+        ],
+        "modality": [
+          "Transcriptomics"
+        ],
+        "perturbation_type": [
+          "Chemical / Drug"
+        ],
+        "generalization": [],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://arxiv.org/abs/2611.24763",
+        "https://arxiv.org/html/2611.24763v1"
+      ]
+    },
+    {
+      "id": "dec26-horizon",
+      "label": "HORIZON",
+      "title": "Horizontal Flow Matching for Single-Cell Spatiotemporal Dynamics",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "tags": [
+        "Spatial",
+        "Dynamics"
+      ],
+      "doi": null,
+      "paper_url": null,
+      "preprint_url": "https://arxiv.org/abs/2611.24764",
+      "code_url": null,
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "not_found",
+      "code_sources": [],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Dynamics"
+        ],
+        "modality": [
+          "Spatial",
+          "Transcriptomics"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://arxiv.org/abs/2611.24764"
+      ]
+    },
+    {
+      "id": "dec26-niche-fate",
+      "label": "Niche-FATE",
+      "title": "Niche-FATE: niche-aware inference of cell-state transitions from spatiotemporal data",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Spatial",
+        "Dynamics"
+      ],
+      "doi": "10.64898/2026.11.24.768868",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.24.768868",
+      "code_url": "https://github.com/jiang-junyao/Niche-FATE",
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/jiang-junyao/Niche-FATE",
+        "https://raw.githubusercontent.com/jiang-junyao/Niche-FATE/HEAD/README.md"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Dynamics"
+        ],
+        "modality": [
+          "Spatial",
+          "Transcriptomics"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.24.768868",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.768868"
+      ]
+    },
+    {
+      "id": "dec26-bioscore",
+      "label": "BioScore",
+      "title": "A gene informed benchmark for BioScoring of pathology foundation models",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "tags": [
+        "Benchmark",
+        "Evaluation & Measurement",
+        "Foundation Model",
+        "Morphology",
+        "Spatial"
+      ],
+      "doi": null,
+      "paper_url": null,
+      "preprint_url": "https://arxiv.org/abs/2611.34930",
+      "code_url": null,
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "release_pending",
+      "code_sources": [
+        "https://arxiv.org/html/2611.34930v1"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Benchmarking",
+          "Evaluation & Measurement"
+        ],
+        "modality": [
+          "Morphology / Imaging",
+          "Spatial",
+          "Transcriptomics"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Benchmark",
+          "Evaluation"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://arxiv.org/abs/2611.34930"
+      ]
+    },
+    {
+      "id": "dec26-tigem",
+      "label": "TIGEM",
+      "title": "Spatial Transcriptomics Prediction from Histology via Topology-Informed Graph Attention and Gene-Semantics Conditioning",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "tags": [
+        "Spatial",
+        "Morphology",
+        "Multimodal",
+        "Evaluation & Measurement"
+      ],
+      "doi": null,
+      "paper_url": null,
+      "preprint_url": "https://arxiv.org/abs/2611.33792",
+      "code_url": "https://github.com/ZhangLabGT/TIGEM",
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/html/2611.33792v1",
+        "https://github.com/ZhangLabGT/TIGEM"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Evaluation & Measurement"
+        ],
+        "modality": [
+          "Morphology / Imaging",
+          "Spatial",
+          "Transcriptomics",
+          "Multimodal"
+        ],
+        "perturbation_type": [],
+        "generalization": [
+          "Zero-Shot"
+        ],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://arxiv.org/abs/2611.33792"
+      ]
+    },
+    {
+      "id": "dec26-rsc",
+      "label": "RSC",
+      "title": "A noise-corrected metric for evaluating spatial transcriptomics predicted from histology",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Evaluation & Measurement",
+        "Benchmark",
+        "Spatial",
+        "Morphology"
+      ],
+      "doi": "10.64898/2026.11.24.768840",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.24.768840",
+      "code_url": null,
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "not_found",
+      "code_sources": [],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Evaluation & Measurement",
+          "Benchmarking"
+        ],
+        "modality": [
+          "Morphology / Imaging",
+          "Spatial",
+          "Transcriptomics"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Evaluation",
+          "Benchmark"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.24.768840",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.768840"
+      ]
+    },
+    {
+      "id": "dec26-mmda-bcst",
+      "label": "MMDA-BCST",
+      "title": "MMDA-BCST: Micro-Scale Searching Multi-Agent Data Augmentation for Biologically Consistent Spatial Transcriptomics Prediction",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "tags": [
+        "Spatial",
+        "Morphology",
+        "Multimodal",
+        "Agent"
+      ],
+      "doi": null,
+      "paper_url": null,
+      "preprint_url": "https://arxiv.org/abs/2611.39556",
+      "code_url": null,
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "not_found",
+      "code_sources": [],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Scientific Agent"
+        ],
+        "modality": [
+          "Morphology / Imaging",
+          "Spatial",
+          "Transcriptomics",
+          "Multimodal"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://arxiv.org/abs/2611.39556"
+      ]
+    },
+    {
+      "id": "dec26-loki2",
+      "label": "Loki2",
+      "title": "A Biologically Interpretable Single-Cell Pathology Foundation Model for Molecular Decoding of H&E Images",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Foundation Model",
+        "Morphology",
+        "Spatial",
+        "Multimodal",
+        "Dataset"
+      ],
+      "doi": "10.64898/2026.11.14.766416",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.14.766416",
+      "code_url": null,
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "release_pending",
+      "code_sources": [
+        "https://github.com/GuangyuWangLab2021/Loki2"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Representation Learning",
+          "Data Resource"
+        ],
+        "modality": [
+          "Morphology / Imaging",
+          "Transcriptomics",
+          "Spatial",
+          "Multimodal"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Method",
+          "Dataset"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.14.766416",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.14.766416"
+      ]
+    },
+    {
+      "id": "dec26-virtues-m2",
+      "label": "VirTues-M2",
+      "title": "A multimodal foundation model for tissue proteomics and morphology in cancer",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "tags": [
+        "Foundation Model",
+        "Multimodal",
+        "Spatial",
+        "Protein",
+        "Morphology"
+      ],
+      "doi": null,
+      "paper_url": null,
+      "preprint_url": "https://arxiv.org/abs/2611.31451",
+      "code_url": "https://github.com/bunnelab/virtues-m2",
+      "links": [
+        {
+          "label": "Model weights",
+          "url": "https://huggingface.co/bunnelab/virtues-m2"
+        }
+      ],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/html/2611.31451v2",
+        "https://github.com/bunnelab/virtues-m2"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Representation Learning"
+        ],
+        "modality": [
+          "Morphology / Imaging",
+          "Proteomics",
+          "Spatial",
+          "Multimodal"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://arxiv.org/abs/2611.31451"
+      ]
+    },
+    {
+      "id": "dec26-genvinci",
+      "label": "GenVinci",
+      "title": "GenVinci reconstructs 3D molecular tissue scenes from histology to map senescence across aging and disease",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Foundation Model",
+        "Spatial",
+        "Morphology",
+        "Multimodal",
+        "Dataset"
+      ],
+      "doi": "10.64898/2026.11.17.767412",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.17.767412",
+      "code_url": "https://github.com/jian-shu-lab/GenVinci",
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/jian-shu-lab/GenVinci"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Representation Learning",
+          "Data Resource"
+        ],
+        "modality": [
+          "Morphology / Imaging",
+          "Spatial",
+          "Transcriptomics",
+          "Multimodal"
+        ],
+        "perturbation_type": [],
+        "generalization": [
+          "Zero-Shot"
+        ],
+        "paper_type": [
+          "Method",
+          "Dataset"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.17.767412",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.17.767412"
+      ]
+    },
+    {
+      "id": "dec26-scope",
+      "label": "SCOPE",
+      "title": "SCOPE: Single-Cell Omics Prediction from Histology via RNA-Protein Prior Enhancement",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "tags": [
+        "Spatial",
+        "Morphology",
+        "Protein",
+        "Multimodal"
+      ],
+      "doi": null,
+      "paper_url": null,
+      "preprint_url": "https://arxiv.org/abs/2611.24104",
+      "code_url": null,
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "not_found",
+      "code_sources": [],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [],
+        "modality": [
+          "Morphology / Imaging",
+          "Transcriptomics",
+          "Proteomics",
+          "Spatial",
+          "Multimodal"
+        ],
+        "perturbation_type": [],
+        "generalization": [
+          "Cross-Dataset"
+        ],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://arxiv.org/abs/2611.24104"
+      ]
+    },
+    {
+      "id": "dec26-carta",
+      "label": "Carta",
+      "title": "Reconstructing Gene Expression Fields from Histology",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "tags": [
+        "Spatial",
+        "Morphology",
+        "Multimodal"
+      ],
+      "doi": null,
+      "paper_url": null,
+      "preprint_url": "https://arxiv.org/abs/2611.36376",
+      "code_url": null,
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "not_found",
+      "code_sources": [
+        "https://arxiv.org/html/2611.36376v1",
+        "https://github.com/Y-Research-SBU/Carta"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [],
+        "modality": [
+          "Morphology / Imaging",
+          "Spatial",
+          "Transcriptomics",
+          "Multimodal"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://arxiv.org/abs/2611.36376"
+      ]
+    },
+    {
+      "id": "dec26-sudoku",
+      "label": "Sudoku",
+      "title": "Sudoku: Understanding Spatial Organization of Tissue by Learning to Generate",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "tags": [
+        "Foundation Model",
+        "Spatial",
+        "Representation Learning",
+        "Virtual Cell"
+      ],
+      "doi": null,
+      "paper_url": null,
+      "preprint_url": "https://arxiv.org/abs/2611.37044",
+      "code_url": null,
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "not_found",
+      "code_sources": [],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Representation Learning"
+        ],
+        "modality": [
+          "Spatial",
+          "Transcriptomics"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://arxiv.org/abs/2611.37044"
+      ]
+    },
+    {
+      "id": "dec26-3d-cell-reconstruction",
+      "label": "3D Cell Reconstruction",
+      "title": "Learning spatial cellular state through 3D reconstruction of the cell",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "status": "preprint",
+      "tags": [
+        "Spatial",
+        "Representation Learning",
+        "Morphology"
+      ],
+      "doi": "10.64898/2026.11.09.765489",
+      "paper_url": null,
+      "preprint_url": "https://doi.org/10.64898/2026.11.09.765489",
+      "code_url": null,
+      "links": [],
+      "added_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "code_status": "not_found",
+      "code_sources": [],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Representation Learning"
+        ],
+        "modality": [
+          "Spatial",
+          "Transcriptomics",
+          "Morphology / Imaging"
+        ],
+        "perturbation_type": [],
+        "generalization": [],
+        "paper_type": [
+          "Method"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://doi.org/10.64898/2026.11.09.765489",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.09.765489"
+      ]
+    },
     {
       "id": "nov26-comm-sis",
       "label": "CoMM / SIS",
