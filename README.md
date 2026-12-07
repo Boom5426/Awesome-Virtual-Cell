@@ -805,7 +805,7 @@ Papers can have multiple topics. [Search and combine topics](https://boom5426.gi
 
 - **[Stable-Shift]** `[Perturbation]` Stable-Shift: Predicting Transcriptional Responses of Unseen Gene Perturbations Using Graph Neural Networks with Biological Priors (**ACM BCB 2026**) [[paper](https://doi.org/10.1145/3807503.3820871)] [[preprint](https://arxiv.org/abs/2606.24940)] [[code](https://github.com/Sajib-006/PerturbGraph)] ![GitHub stars](https://img.shields.io/github/stars/Sajib-006/PerturbGraph.svg?logo=github&label=Stars)
 
-- **[PertOmni]** `[Perturbation]` `[Multimodal]` `[Morphology]` `[Representation Learning]` Learning Perturbation Effects Through Contrastive Alignment of Multimodal Biological Embeddings (**bioRxiv 2026**) [[preprint](https://doi.org/10.64898/2026.06.23.734145)]
+- **[PertOmni]** `[Perturbation]` `[Multimodal]` `[Morphology]` `[Representation Learning]` Learning Perturbation Effects Through Contrastive Alignment of Multimodal Biological Embeddings (**Bioinformatics 2026**) [[paper](https://doi.org/10.1093/bioinformatics/btag915)] [[preprint](https://doi.org/10.64898/2026.06.23.734145)]
 
 - **[scCycleMol]** `[Perturbation]` Modeling Cell-Cycle-Aware Single-Cell Drug Perturbation Responses (**arXiv 2026**) [[preprint](https://arxiv.org/abs/2606.30695)]
 
