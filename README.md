@@ -61,6 +61,7 @@ Deadlines for the live competitions first, then a dated log of what changed in t
 
 | Date | What changed |
 | --- | --- |
+| `2026-12-08` | CellGemma measurement repository added to Related Resources (community PR) |
 | `2026-12-01` | 40 curated papers from the 17 Nov to 1 Dec screens (5 journal, 35 preprints); MVCBench upgraded to *Nature Communications* |
 | `2026-11-26` | Both 2026 challenges closed for submissions; Arc final scores published, Virtual Embryo final ranking expected 12 Dec |
 | `2026-11-26` | KPMP and KPMP Xenium kidney virtual spatial transcriptomics datasets (community PR) |
@@ -1786,6 +1787,8 @@ Closed competitions that are still useful for their datasets, baselines, and les
 - **[Noetik OCTO-vc]** Technical report and demo for virtual cells in tissue [[report](https://www.noetik.ai/octo-vc)] [[demo](https://celleporter.noetik.ai/)]
 
 - **[Tahoe-100M vs. SEA-AD Notebook]** Worked notebook that reads Tahoe-100M's pseudobulk differential-expression tables for its three glial lines (H4, SW 1088, A-172) and scores all 379 drugs against the SEA-AD astrocyte signature of Alzheimer's progression; it then shows the reversal score mostly tracks one ribosomal-gene growth axis (Spearman -0.89), so a high score is not evidence of efficacy [[repo](https://github.com/Scigantic/tahoe-seaad-alzheimers)]
+
+- **[CellGemma, measured]** CPU-only checks of what Google DeepMind's CellGemma perturbation model outputs depend on: prompt format, the rank and list-length inputs of its expression decoder, and the split-half reproducibility of the data it is scored against; stored runs and scripts included [[repo](https://github.com/alex00010/cellgemma-measured)] [[preprint](https://doi.org/10.5281/zenodo.24943842)]
 
 <a id="scope"></a>
 ## 🎯 Scope
