@@ -1750,10 +1750,13 @@
         "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.64898%2F2026.06.23.734145&resultType=core&format=json"
       ],
       "old_code_url": null,
-      "code_url": null,
-      "code_status": "not_found",
-      "code_sources": [],
-      "code_note": "No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "code_url": "https://github.com/VivLon/PertOmni_codes",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1093/bioinformatics/btag915%22&resultType=core&format=json",
+        "https://github.com/VivLon/PertOmni_codes"
+      ],
+      "code_note": "The Bioinformatics version (10.1093/bioinformatics/btag915) states \"Source code is available at https://github.com/VivLon/PertOmni_codes\". The repository exists (GitHub search API, 1.7 MB) and its description is the paper title. Checked 2026-12-09.",
       "repository_http_status": null,
       "repository_readme_status": null
     },
@@ -15489,6 +15492,3040 @@
       "code_note": "No matching public implementation established from the sources inspected; this does not mean that no code exists. The bioRxiv abstract has no repository link; the bioRxiv full-text and JATS pages returned HTTP 403 to scripted requests, and GitHub repository searches for the method description and the corresponding author returned nothing relevant.",
       "repository_http_status": null,
       "repository_readme_status": null
+    },
+    {
+      "id": "dec26-dogma",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Representation Learning",
+        "Tool"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Prior-guided graph construction pipeline that reshapes raw single-cell transcriptomes into cell graphs using Cell Ontology, divergence-time and Gene Ontology priors for downstream models (Representation Learning) and is offered as a reusable data-centric framework (Tool).",
+      "sources": [
+        "https://arxiv.org/abs/2602.01839"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/starrynight517/DOGMA",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/abs/2602.01839",
+        "https://arxiv.org/html/2602.01839",
+        "https://github.com/starrynight517/DOGMA"
+      ],
+      "code_note": "The arXiv full text (v3) links github.com/starrynight517/DOGMA. The repository exists (GitHub search API: 946 KB, last pushed 2026-12-07), but no README file was found at the default branch (README.md, readme.md, README.rst and other variants returned 404), so the contents could not be inspected beyond the size. Classified as paper_linked because the paper itself links the repository; the repository has no README yet.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-geneflow",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Morphology",
+        "Multimodal"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Flow-matching model that predicts spot-level gene expression for large gene panels from histology (Spatial, Morphology) by fusing histology and gene tokens (Multimodal).",
+      "sources": [
+        "https://openreview.net/forum?id=w1eSNwUusO",
+        "https://arxiv.org/abs/2611.17899"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/ZZhangsm/GeneFlow",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/abs/2611.17899",
+        "https://github.com/ZZhangsm/GeneFlow",
+        "https://raw.githubusercontent.com/ZZhangsm/GeneFlow/HEAD/README.md"
+      ],
+      "code_note": "Paper links github.com/ZZhangsm/GeneFlow; repository exists (search API, 726 KB) and its README describes GeneFlow, cites arXiv:2611.17899 and announces the KDD 2027 acceptance (AI for Sciences track, cycle 1); it also links precomputed features and weights on Hugging Face.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-holotea",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Morphology",
+        "Multimodal"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "3D-aware flow-matching model that imputes spot-level expression on unprofiled serial sections (Spatial) from their H&E images (Morphology) together with measured expression of adjacent sections (Multimodal).",
+      "sources": [
+        "https://arxiv.org/abs/2511.14613"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/Lotfollahi-lab/HoloTea",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/abs/2511.14613",
+        "https://github.com/Lotfollahi-lab/HoloTea",
+        "https://raw.githubusercontent.com/Lotfollahi-lab/HoloTea/HEAD/README.md"
+      ],
+      "code_note": "Paper links github.com/Lotfollahi-lab/HoloTea; repository exists (search API, 10.1 MB) and its README describes HoloTea, labels it MLCB 2026 and cites arXiv:2511.14613.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-ider",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Morphology",
+        "Multimodal",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Histology-to-spatial-expression prediction (Spatial, Morphology, Multimodal) judged and trained by whether predictions preserve differential-expression gene rankings, a new downstream-aware evaluation task and metric set (Evaluation & Measurement).",
+      "sources": [
+        "https://neurips.cc/virtual/2026/poster/151825",
+        "https://arxiv.org/abs/2609.33928"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/Shiku-Kaito/IDER",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/html/2609.33928",
+        "https://github.com/Shiku-Kaito/IDER",
+        "https://raw.githubusercontent.com/Shiku-Kaito/IDER/HEAD/README.md"
+      ],
+      "code_note": "Paper links github.com/Shiku-Kaito/IDER; repository exists (search API, 1.5 MB) and its README is the official implementation of IDER (NeurIPS 2026), with metric and loss tutorials, and links arXiv:2609.33928.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-tntk",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Intervention Design"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Distribution-aware active learning that chooses which experimental conditions to measure next (Intervention Design, as for experiment-selection records such as PerTurboAgent), evaluated on conditional generative models of single-cell perturbation responses (Perturbation).",
+      "sources": [
+        "https://neurips.cc/virtual/2026/poster/151935",
+        "https://arxiv.org/abs/2610.35652"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/biologicalML/transport_ntk",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/abs/2610.35652",
+        "https://github.com/biologicalML/transport_ntk",
+        "https://raw.githubusercontent.com/biologicalML/transport_ntk/HEAD/README.md"
+      ],
+      "code_note": "Paper (arXiv comment and full text) links github.com/biologicalML/transport_ntk; repository exists (search API, 54.5 MB) and its README implements tNTK active learning and cites Ryu et al., NeurIPS 2026.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-entangledsbm",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Dynamics"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Schrödinger-bridge framework for interacting multi-particle trajectories, applied to heterogeneous cell populations under perturbation (Perturbation) and their evolving trajectories (Dynamics); the full text adds Tahoe-100M drug perturbations and beta-cell differentiation against CytoBridge and DeepRUOT.",
+      "sources": [
+        "https://neurips.cc/virtual/2026/poster/150910",
+        "https://arxiv.org/abs/2511.07406"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/sophtang/EntangledSBM",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/html/2511.07406",
+        "https://github.com/sophtang/EntangledSBM",
+        "https://raw.githubusercontent.com/sophtang/EntangledSBM/HEAD/README.md"
+      ],
+      "code_note": "Paper links github.com/sophtang/EntangledSBM; repository exists (search API, 166 MB) and its README presents Entangled Schrödinger Bridge Matching (NeurIPS 2026) with arXiv:2511.07406; weights on Hugging Face (ChatterjeeLab/EntangledSBM).",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-m2m-transformers",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Transformers that learn maps between cell-population measures, motivated by cells evolving as collections and evaluated on predicting patient-derived organoid treatment responses (Perturbation), the setting of Meta Flow Matching.",
+      "sources": [
+        "https://neurips.cc/virtual/2026/poster/153179",
+        "https://arxiv.org/abs/2605.28075"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/Matthew-Vandergrift/m2m-transformers",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://arxiv.org/html/2605.28075",
+        "https://github.com/Matthew-Vandergrift/m2m-transformers",
+        "https://raw.githubusercontent.com/Matthew-Vandergrift/m2m-transformers/HEAD/README.md"
+      ],
+      "code_note": "The arXiv full text gives no repository link; a GitHub search for the title found github.com/Matthew-Vandergrift/m2m-transformers (7.7 MB), whose README states it contains the code for this paper and cites arXiv:2605.28075.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-cross-panel-cytometry",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Foundation Model",
+        "Protein",
+        "Representation Learning",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Encoder pretrained on 89,324 single-cell flow cytometry samples from 112 studies and tested frozen for transfer, including unseen marker panels (Foundation Model, Representation Learning); flow cytometry measures antibody-detected protein markers per cell (Protein); framed as a controlled empirical transfer study with a negative control and scaling analyses (Evaluation & Measurement).",
+      "sources": [
+        "https://neurips.cc/virtual/2026/poster/153804",
+        "https://arxiv.org/abs/2612.01058"
+      ],
+      "old_code_url": null,
+      "code_url": "https://doi.org/10.5281/zenodo.23787478",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/abs/2612.01058",
+        "https://doi.org/10.5281/zenodo.23787478"
+      ],
+      "code_note": "Abstract gives doi:10.5281/zenodo.23787478 for code, corpus information and weights; the Zenodo record (software, 2026-11-03) holds code_release.zip (pretraining and evaluation code, building on github.com/ZoraZhuang/GPCT), corpus manifests and model weights. No separate GitHub repository is named for this paper.",
+      "repository_http_status": 200,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-cellfluent",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Morphology",
+        "Perturbation",
+        "Multimodal"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Mixture-of-transformers model for microscopy question answering, localization and perturbation-conditioned cell-image generation (Morphology, Perturbation), routing generation through text phenotype descriptions (Multimodal); unseen compounds are predicted by retrieving descriptions of similar seen compounds.",
+      "sources": [
+        "https://arxiv.org/abs/2612.05394"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://arxiv.org/html/2612.05394",
+        "https://arxiv.org/pdf/2612.05394"
+      ],
+      "code_note": "arXiv HTML and PDF (v1) contain no code or repository link; a GitHub repository search for 'CellFluent' returned no results. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-fatescore",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Dynamics",
+        "Evaluation & Measurement",
+        "Benchmark"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Tests whether clonal-fate agreement validates dynamics inferred from single-cell snapshots (Dynamics), showing a direction-free random walk matches 18 methods on three lineage-traced datasets (Benchmark) and proposing a gain-over-walk score calibrated by simulation (Evaluation & Measurement).",
+      "sources": [
+        "https://arxiv.org/abs/2611.36326"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/xuanruihuang/fatescore",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/abs/2611.36326",
+        "https://github.com/xuanruihuang/fatescore",
+        "https://raw.githubusercontent.com/xuanruihuang/fatescore/HEAD/README.md"
+      ],
+      "code_note": "Paper (abstract and comment) links github.com/xuanruihuang/fatescore; repository exists (search API, 1.0 MB) and its README provides the scoring tool and analysis code and cites arXiv:2611.36326.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-esfm",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Dynamics"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Unbalanced flow matching that jointly models cell-state transitions and population-abundance changes from single-cell snapshots (Dynamics); no other boundary is met.",
+      "sources": [
+        "https://arxiv.org/abs/2611.36810"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://arxiv.org/html/2611.36810"
+      ],
+      "code_note": "arXiv HTML full text (v1) has no code or repository link; GitHub repository searches for 'ESFM flow matching' and 'Extended Space Flow Matching' found no matching project. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-tessera",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Spatial transcriptomics representation learning with spatially informed gene selection and translation-invariant, direction-preserving neighbor geometry (Spatial, Representation Learning).",
+      "sources": [
+        "https://arxiv.org/abs/2610.28579"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://arxiv.org/html/2610.28579"
+      ],
+      "code_note": "arXiv HTML full text (v1) has no code or repository link; a GitHub repository search for 'Tessera spatial transcriptomics' returned no results. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-he2sc-st",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Morphology",
+        "Multimodal",
+        "Foundation Model"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Adapts and systematically evaluates pathology foundation models (Foundation Model) for predicting single-cell Xenium expression from H&E (Spatial, Morphology, Multimodal).",
+      "sources": [
+        "https://arxiv.org/abs/2611.13649"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://arxiv.org/html/2611.13649",
+        "https://he2sc-st.github.io/",
+        "https://raw.githubusercontent.com/he2sc-st/he2sc-st.github.io/HEAD/index.html"
+      ],
+      "code_note": "The paper links only a project page (he2sc-st.github.io); its source (he2sc-st/he2sc-st.github.io) contains the page and a BibTeX entry but no code link, and no implementation repository was found. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-phenotype-surrogate-audit",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Morphology",
+        "Perturbation",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Leakage- and cytotoxicity-controlled evaluation of whether molecule-morphology pretrained encoders (CLOOME, CellCLIP) predict Cell Painting phenotypic activity of compounds (Morphology, Perturbation, Evaluation & Measurement).",
+      "sources": [
+        "https://arxiv.org/abs/2610.07997"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/cctelio/predicting-phenotypic-activity",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/html/2610.07997",
+        "https://github.com/cctelio/predicting-phenotypic-activity",
+        "https://raw.githubusercontent.com/cctelio/predicting-phenotypic-activity/HEAD/README.md"
+      ],
+      "code_note": "Paper links github.com/cctelio/predicting-phenotypic-activity; repository exists (search API, 4.1 MB) and its README provides the evaluation code for this paper (arXiv:2610.07997, ML4Molecules workshop, NeurIPS 2026).",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-evidence-grounded-agents",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Agent",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Tests whether data-analysis agents' correct answers on single-cell questions follow the supplied evidence, using intact, withdrawn and reversed data versions (Agent, Evaluation & Measurement).",
+      "sources": [
+        "https://arxiv.org/abs/2610.04915"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://arxiv.org/html/2610.04915"
+      ],
+      "code_note": "arXiv HTML full text (v1) has no code or repository link, and no matching repository was found by GitHub search. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-spatialcell-jepa",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Morphology",
+        "Spatial",
+        "JEPA",
+        "Foundation Model",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Trains a JEPA-style predictor (JEPA) of a cell's frozen pathology foundation-model embedding from its spatial neighbors (Spatial, Morphology) and finds the embedding already carries neighborhood context for H&E cell typing (Foundation Model, Evaluation & Measurement).",
+      "sources": [
+        "https://arxiv.org/abs/2612.06501"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/hwanglab/SpatialCell-JEPA",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/html/2612.06501",
+        "https://github.com/hwanglab/SpatialCell-JEPA",
+        "https://raw.githubusercontent.com/hwanglab/SpatialCell-JEPA/HEAD/README.md"
+      ],
+      "code_note": "Paper's code and data availability section links github.com/hwanglab/SpatialCell-JEPA; repository exists (search API, 686 KB) and its README gives code and per-fold results for this paper (arXiv:2612.06501, NeurIPS 2026 workshop).",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-msc-measured-responses",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Evaluation & Measurement",
+        "Foundation Model",
+        "Benchmark",
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Builds a leakage-controlled, laboratory-grouped benchmark of mesenchymal stromal cell cytokine responses across 11 labs (Benchmark) and finds the in-context single-cell foundation model Stack and two other foundation-model embeddings underperform measured responses and a linear baseline (Foundation Model, Evaluation & Measurement); the measured and predicted quantities are cellular cytokine-stimulation responses (Perturbation).",
+      "sources": [
+        "https://doi.org/10.64898/2026.12.04.771302"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://doi.org/10.64898/2026.12.04.771302"
+      ],
+      "code_note": "bioRxiv API abstract has no code link and the full-text HTML returns HTTP 403 to scripts; the paper releases a consensus MSC licensing signature as a data reference but names no repository, and GitHub keyword searches for the MSC/foundation-model benchmark returned no matching project. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-velocity-benchmark-metrics",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Evaluation & Measurement",
+        "Dynamics"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Dissects what the cross-boundary-direction and intra-cluster-coherence proxy metrics used in RNA velocity benchmarks actually respond to, using a panel of nine method entries on identical input plus trajectory-removal controls, and reports measure (not method) behavior and benchmark-validity findings (Evaluation & Measurement); the subject is RNA velocity fields over developmental trajectories (Dynamics).",
+      "sources": [
+        "https://doi.org/10.64898/2026.12.04.771427"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://doi.org/10.64898/2026.12.04.771427"
+      ],
+      "code_note": "bioRxiv API abstract carries no code link and the full-text HTML returns HTTP 403 to scripts; GitHub keyword searches for the RNA-velocity local-coherence benchmark returned no matching repository. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-kqe-fm",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Foundation Model",
+        "Representation Learning",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "KQE-FM is a single-cell foundation model built once from an exact decomposition of ~2.99M cells across 13 atlases and applied unchanged (zero-shot transfer) to new atlases (Foundation Model), producing frozen cell embeddings/encodings used for clustering and label transfer (Representation Learning); the paper's central claim is a reproducibility evaluation showing trained models such as UCE give inconsistent neighbors across runs while KQE-FM is deterministic (Evaluation & Measurement).",
+      "sources": [
+        "https://arxiv.org/abs/2612.08567",
+        "https://github.com/hank08819/QFM"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/hank08819/QFM",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/abs/2612.08567",
+        "https://github.com/hank08819/QFM",
+        "https://github.com/hank08819/scKQE-2"
+      ],
+      "code_note": "The arXiv v1 HTML links github.com/hank08819/QFM and github.com/hank08819/scKQE-2; both repositories exist (search API, 2.6 MB and 8.8 MB). The QFM README is titled 'KQE-FM: a quantum foundation model for single-cell atlases' and describes the build-once/zero-shot method, and scKQE-2 implements the underlying quantum encoding and clustering, referencing the paper.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-xchroma",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Gene Regulation",
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "XChroma predicts cell-type-specific 3D contact maps and enhancer-promoter loops and is used to find functionally important regulatory elements (e.g. at the T/Brachyury locus) (Gene Regulation); it performs in silico mutagenesis, predicting how synthetic DNA insertions, regulatory editing and acute CTCF depletion reshape genome folding (Perturbation).",
+      "sources": [
+        "https://doi.org/10.64898/2026.12.04.771483",
+        "https://github.com/ahansenlab/XChroma"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/ahansenlab/XChroma",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://doi.org/10.64898/2026.12.04.771483",
+        "https://github.com/ahansenlab/XChroma"
+      ],
+      "code_note": "GitHub search finds ahansenlab/XChroma (search API, 4.5 MB; author A. S. Hansen matches the Hansen lab). Its README is titled 'XChroma', links this bioRxiv preprint (10.64898/2026.12.04.771483v1) and the xchroma.ai web server, and describes the sequence+accessibility-to-contact-map method and the xatac in silico mutagenesis component.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-spatialcausal",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Evaluation & Measurement",
+        "Tool"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "SpatialCausal separates neighboring-cell state changes from cell-type replacement in spatial omics neighborhoods (Spatial); its contribution is methodological validity - spatially buffered cross-fitting, block-aware uncertainty, overlap/contamination diagnostics and held-out spatial CRISPR validation that cut clustering- and bleed-induced false positives (Evaluation & Measurement); it ships as an open-source reproducible workflow/package (Tool) for spatial transcriptomics, protein imaging and RNA-protein co-assays.",
+      "sources": [
+        "https://arxiv.org/abs/2612.11625",
+        "https://github.com/AsiaeeLab/spatialcausal"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/AsiaeeLab/spatialcausal",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/abs/2612.11625",
+        "https://github.com/AsiaeeLab/spatialcausal"
+      ],
+      "code_note": "The arXiv v1 HTML links github.com/AsiaeeLab/spatialcausal; the repository exists (search API, 22.8 MB) and its README names the paper 'Disentangling the causal roles of cell state and abundance in spatial omics' and its authors (Asiaee, Ma, Sarkar), is MIT-licensed, and bundles the spatialcausal package, unit tests and derived analysis tables for nine public spatial cohorts.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-zo-1",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Retrieval-and-rescaling model for single-cell responses to unseen genetic and chemical perturbations, cross-context transfer and zero-shot cell lines (Perturbation); it uses no pretraining corpus, so Foundation Model is not assigned.",
+      "sources": [
+        "https://arxiv.org/abs/2612.04139",
+        "https://export.arxiv.org/api/query?id_list=2612.04139",
+        "https://arxiv.org/html/2612.04139"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://arxiv.org/html/2612.04139",
+        "https://huggingface.co/zolabs/zo1"
+      ],
+      "code_note": "The abstract and the arXiv HTML full text (v2) say the model and code are released at https://huggingface.co/zolabs/zo1. huggingface.co is not reachable from this review environment (proxy policy denial), so the repository could not be inspected; GitHub searches for 'zolabs' and 'zo1 perturbation' found no matching repository. Re-check the Hugging Face link before publishing; if it holds the code it qualifies as paper_linked. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-scape",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Evaluation & Measurement",
+        "Virtual Cell"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Normalization of genetic perturbation-effect magnitudes across seven CRISPRi Perturb-seq datasets (Perturbation); identifies cells-per-perturbation sampling as a confounder of effect magnitudes (Evaluation & Measurement); explicitly framed around improving Virtual Cell models, including cross-context prediction (Virtual Cell).",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.30.769898",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.30.769898"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/turbine-ai/SCAPE-public",
+      "code_status": "project_match",
+      "code_sources": [
+        "https://doi.org/10.64898/2026.11.30.769898",
+        "https://github.com/turbine-ai/SCAPE-public"
+      ],
+      "code_note": "bioRxiv full-text and JATS pages returned HTTP 403 to scripted requests and Europe PMC has no full text yet, so the paper's code statement was not read. GitHub search found turbine-ai/SCAPE-public (search API, 521 KB, created 2026-11-30; organisation of Turbine Ltd., the corresponding author's company), described as 'the code related to the Sampling-Calibrated Adjustment of Perturbation Effects (SCAPE) method'; its README documents the pseudobulk DE null-curve correction but does not cite the preprint, so it is recorded as project_match.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-comet",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Dynamics",
+        "Gene Regulation",
+        "Multimodal"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Infers directed cell-state transitions and trajectories (Dynamics) together with motif-constrained cell-specific GRNs (Gene Regulation) by integrating unpaired scRNA-seq and scATAC-seq (Multimodal).",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.30.770306",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.30.770306",
+        "https://raw.githubusercontent.com/azizilab/COMET/HEAD/figures/data/summary.csv"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/azizilab/COMET",
+      "code_status": "project_match",
+      "code_sources": [
+        "https://doi.org/10.64898/2026.11.30.770306",
+        "https://github.com/azizilab/COMET"
+      ],
+      "code_note": "bioRxiv full-text and JATS pages returned HTTP 403 to scripted requests and Europe PMC has no full text yet, so the paper's code statement was not read. GitHub search found azizilab/COMET (search API, 272 MB; organisation of the senior author's lab), whose README describes inferring single-cell GRNs and differentiation trajectories from paired or unpaired RNA and ATAC data and includes the paper's figure data, but does not cite the preprint, so it is recorded as project_match.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-heterost",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Morphology",
+        "Multimodal",
+        "Protein"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Predicts spatial transcriptomics (Spatial) from H&E histology (Morphology) by aligning image and expression modalities (Multimodal), and also generalizes to spatial proteomics targets (Protein).",
+      "sources": [
+        "https://arxiv.org/abs/2612.07070",
+        "https://export.arxiv.org/api/query?id_list=2612.07070",
+        "https://arxiv.org/html/2612.07070"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://arxiv.org/html/2612.07070",
+        "https://anonymous.4open.science/r/HST-5E6D"
+      ],
+      "code_note": "The arXiv HTML full text (v1) links an anonymized review repository, https://anonymous.4open.science/r/HST-5E6D; anonymous.4open.science is not reachable from this review environment, so its contents could not be checked, and a GitHub search for 'HeteroST' returned only unrelated physics projects. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-alphagemini",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Benchmark",
+        "Foundation Model",
+        "Gene Regulation",
+        "Tool"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "RegBench systematically compares genomic foundation models on regulatory genomics tasks (Benchmark, Foundation Model); AlphaGemini is a distilled sequence-to-function model applied to cell-type-resolved GRN inference from scATAC-seq or scRNA-seq (Gene Regulation); RegBench and the s2fgrn workflow are reusable frameworks (Tool).",
+      "sources": [
+        "https://doi.org/10.64898/2026.12.02.770952",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.02.770952"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/regulatory-genomics/s2fgrn",
+      "code_status": "project_match",
+      "code_sources": [
+        "https://doi.org/10.64898/2026.12.02.770952",
+        "https://github.com/regulatory-genomics/s2fgrn",
+        "https://github.com/regulatory-genomics/regbench_data"
+      ],
+      "code_note": "bioRxiv full-text and JATS pages returned HTTP 403 to scripted requests and Europe PMC has no full text yet, so the paper's code statement was not read. GitHub search found regulatory-genomics/s2fgrn (search API, 1.3 MB, created 2026-10-21; README copyright Bocheng Li, matching first author B. Li), whose README describes the s2fgrn TF-enhancer-gene network workflow and ships the AlphaGemini distilled model under the AlphaGenome terms, but does not cite the preprint, so it is recorded as project_match. regulatory-genomics/regbench_data exists but its README is empty, so it was not recorded as the benchmark code.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-tusoai",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Agent",
+        "Perturbation",
+        "Spatial",
+        "Gene Regulation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "An agentic system that autonomously develops computational biology methods (Agent); its applications include unseen gene perturbation prediction (Perturbation), single-cell and spatial genomics tasks (Spatial) and enhancer-gene linking and regulatory variant-effect prediction (Gene Regulation).",
+      "sources": [
+        "https://doi.org/10.64898/2026.12.01.770660",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.01.770660",
+        "https://arxiv.org/abs/2509.23986"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/Alistair-Turcan/TusoAI",
+      "code_status": "project_match",
+      "code_sources": [
+        "https://doi.org/10.64898/2026.12.01.770660",
+        "https://github.com/Alistair-Turcan/TusoAI",
+        "https://github.com/Alistair-Turcan/TusoAI-Paper"
+      ],
+      "code_note": "bioRxiv full-text and JATS pages returned HTTP 403 to scripted requests and Europe PMC has no full text yet, so the paper's code statement was not read. GitHub search found Alistair-Turcan/TusoAI (search API, 3.1 MB; first author's account), whose README describes the TusoAI agent and its Biomni integration as in the abstract but cites the earlier TusoAI paper (arXiv 2509.23986) rather than this preprint, so it is recorded as project_match. Alistair-Turcan/TusoAI-Paper (created 2026-11-28, 315 MB) holds the fourteen methods TusoAI developed and is added as a link.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-step",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Multimodal",
+        "Morphology",
+        "Protein",
+        "Tool"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Integrates histology (Morphology), spatially resolved transcriptomics (Spatial) and single-cell or multi-omics references (Multimodal), mapping protein profiles via CITE-seq and imaging mass cytometry (Protein), as a general computational framework (Tool).",
+      "sources": [
+        "https://doi.org/10.1038/s41588-026-02846-x",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1038/s41588-026-02846-x%22&format=json&resultType=core",
+        "https://api.crossref.org/works/10.1038/s41588-026-02846-x"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/childishHU/STEP",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://api.crossref.org/works/10.1038/s41588-026-02846-x",
+        "https://doi.org/10.5281/zenodo.23182583",
+        "https://github.com/childishHU/STEP"
+      ],
+      "code_note": "nature.com is not reachable from this environment; the Crossref reference list includes the paper's software citation 'Hu, Z. et al. STEP software and source code. Zenodo https://doi.org/10.5281/zenodo.23182583 (2026)'. That Zenodo record (STEP-main.zip, 394 MB) states the code is at childishHU/STEP; the repository exists (search API, 384 MB; owner matches first author Zheqi Hu) and its README describes STEP under the paper's earlier title 'Hyper-modal Integration Maps Whole-tissue Spatial Multi-omics at Single-cell Resolution'.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-cross-study-perturbation-transfer",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Evaluation & Measurement",
+        "Benchmark"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Genetic perturbation-response prediction across studies (Perturbation); quantifies sampling-noise ceilings, strong simple baselines and the value of additional measurements (Evaluation & Measurement); systematic comparison of learned models and baselines under Context-OOD, Target-OOD and Double-OOD holdouts (Benchmark).",
+      "sources": [
+        "https://doi.org/10.64898/2026.12.03.771076",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.03.771076"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://doi.org/10.64898/2026.12.03.771076"
+      ],
+      "code_note": "bioRxiv full-text and JATS pages returned HTTP 403 to scripted requests and Europe PMC has no full text yet, so the paper's code statement was not read. GitHub searches for 'cross-study perturbation transfer', 'Double-OOD perturb-seq' and 'measurement allocation perturbation' found no matching repository. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-synthetic-single-cell-proteomics",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Dynamics",
+        "Protein",
+        "Benchmark",
+        "Dataset",
+        "Tool",
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Generates time-resolved (Dynamics) synthetic single-cell proteomic signaling data (Protein) calibrated against the DREAM experimental dataset as benchmark datasets (Benchmark, Dataset) through a reusable pipeline (Tool), with treatment conditions and unseen-treatment evaluation (Perturbation).",
+      "sources": [
+        "https://doi.org/10.64898/2026.12.02.770530",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.02.770530"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/cristiano-campos/scProteomics-GenerativeModel_app",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://doi.org/10.64898/2026.12.02.770530",
+        "https://github.com/cristiano-campos/scProteomics-GenerativeModel_app/releases/tag/v1.0.0",
+        "https://github.com/cristiano-campos/scProteomics-GenerativeModel_app"
+      ],
+      "code_note": "The abstract links https://github.com/cristiano-campos/scProteomics-GenerativeModel_app/releases/tag/v1.0.0; the repository exists (search API, 354 KB) and its README describes the ODE-based simulation, intervention and dataset-export pipeline.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-crispydrug",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Predicts post-treatment single-cell expression for genetic and chemical interventions (Perturbation) by learning a shared, reusable perturbation representation used for cross-perturbation retrieval (Representation Learning).",
+      "sources": [
+        "https://arxiv.org/abs/2612.06605",
+        "https://export.arxiv.org/api/query?id_list=2612.06605",
+        "https://arxiv.org/html/2612.06605"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://arxiv.org/html/2612.06605",
+        "https://anonymous.4open.science/r/crispydrug_iclr-B11F/"
+      ],
+      "code_note": "The arXiv HTML full text (v1) says 'Code is available via an anonymized Git repository (https://anonymous.4open.science/r/crispydrug_iclr-B11F/). Upon acceptance, we will move the code to a public GitHub.' anonymous.4open.science is not reachable from this review environment, and a GitHub search for 'crispydrug' returned nothing. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-tfuncdb-funcmap",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Dataset",
+        "Agent"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "FuncMap predicts functional effects of genetic perturbations in T cells (Perturbation); TFuncDB is a curated atlas of 1.24 million gene-level screen measurements (Dataset) built with AI curation agents (Agent).",
+      "sources": [
+        "https://doi.org/10.64898/2026.12.02.770971",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.02.770971"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/zou-group/TFuncDB",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://doi.org/10.64898/2026.12.02.770971",
+        "https://github.com/zou-group/TFuncDB"
+      ],
+      "code_note": "bioRxiv full-text and JATS pages returned HTTP 403 to scripted requests and Europe PMC has no full text yet, so the paper's code statement was not read. GitHub search found zou-group/TFuncDB (search API, 80 MB), whose README states it holds the 'Code, data and models of Predicting T Cell Functions Beyond the Transcriptome (Mao et al., 2026)': the curated database, the curator agent and the FuncMap package (weights on Hugging Face, not inspected).",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-perturb-impute",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Imputes transcriptome-wide CRISPR knockdown responses from small gene panels (Perturbation) and quantifies how much response is recoverable per read budget and panel, with per-gene reliability (Evaluation & Measurement).",
+      "sources": [
+        "https://doi.org/10.64898/2026.12.01.770668",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.01.770668"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/huulocmedvnu/perturb-impute",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://doi.org/10.64898/2026.12.01.770668",
+        "https://github.com/huulocmedvnu/perturb-impute"
+      ],
+      "code_note": "bioRxiv full-text and JATS pages returned HTTP 403 to scripted requests and Europe PMC has no full text yet, so the paper's code statement was not read. GitHub search found huulocmedvnu/perturb-impute (search API, 198 MB), whose README describes greedy MMSE panel selection and ridge imputation, states that it holds 'the analysis pipeline of the manuscript \"Imputing transcriptome-wide CRISPR perturbation responses from small gene panels\"' and cites the preprint DOI (under a variant title).",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-past",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Foundation Model",
+        "Morphology",
+        "Spatial",
+        "Multimodal",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Foundation model pretrained on ~20 million paired cell images and transcriptomes (Foundation Model) that jointly encodes H&E cell morphology (Morphology) and spatially resolved gene expression (Spatial, Multimodal) into unified cross-modal representations (Representation Learning).",
+      "sources": [
+        "https://doi.org/10.1016/j.cels.2026.101786",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1016/j.cels.2026.101786%22&format=json&resultType=core",
+        "https://arxiv.org/abs/2507.06418"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/Changchun-Yang/past_sc",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/pdf/2507.06418",
+        "https://github.com/Changchun-Yang/past_sc"
+      ],
+      "code_note": "cell.com returned HTTP 403, so the Cell Systems code statement was not read. The arXiv preprint (2507.06418) Code Availability section links https://github.com/Changchun-Yang/past_sc; the repository exists (search API, 3.7 MB; owner matches first author Changchun Yang), its README carries the Cell Systems title, describes PAST training and inference, and cites the arXiv preprint.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-image-formation-batch-correction",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Morphology",
+        "Foundation Model",
+        "Evaluation & Measurement",
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Reduces plate batch effects in Cell Painting embeddings (Morphology) by fine-tuning Cell-DINO and comparing four frozen foundation models (Foundation Model); analyses why intensity scaling fails and how control normalization compares (Evaluation & Measurement); evaluated on compound mechanism-of-action profiling (Perturbation).",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.30.770129",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.30.770129"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://doi.org/10.64898/2026.11.30.770129"
+      ],
+      "code_note": "bioRxiv full-text and JATS pages returned HTTP 403 to scripted requests and Europe PMC has no full text yet, so the paper's code statement was not read. GitHub searches for 'Cell-DINO LoRA', 'OpenPhenom batch', 'batch effect image formation cell painting' and 'cell painting batch correction foundation' found no matching repository. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-perturbalign",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "LLM-based gene-sequence prediction of transcriptional responses to perturbations on sci-Plex3 and LINCS L1000 (Perturbation); the LLM is a general language model, so Foundation Model is not assigned.",
+      "sources": [
+        "https://arxiv.org/abs/2612.01864",
+        "https://export.arxiv.org/api/query?id_list=2612.01864",
+        "https://arxiv.org/html/2612.01864"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://arxiv.org/html/2612.01864"
+      ],
+      "code_note": "The arXiv HTML full text (v1) has no code or repository link; a GitHub search for 'PerturbAlign' returned only an unrelated perturbation-metadata alignment engine (aaronredzsir-star/perturbalign). No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-rna-atac-pairing-sensitivity",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Evaluation & Measurement",
+        "Gene Regulation",
+        "Multimodal"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Benchmarks how RNA-ATAC partner selection and RNA reuse change SCENIC+ outputs against native-pairing ground truth (Evaluation & Measurement) for enhancer-linked GRN inference (Gene Regulation) from integrated scRNA-seq and scATAC-seq (Multimodal).",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.24.768982",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.768982",
+        "https://api.crossref.org/works/10.64898/2026.11.24.768982"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/czbw/RNA-profile-selection-and-reuse-in-pseudo-multiome-construction-influence-downstream-GRN-inference",
+      "code_status": "project_match",
+      "code_sources": [
+        "https://doi.org/10.64898/2026.11.24.768982",
+        "https://github.com/czbw/RNA-profile-selection-and-reuse-in-pseudo-multiome-construction-influence-downstream-GRN-inference"
+      ],
+      "code_note": "bioRxiv full-text and JATS pages returned HTTP 403 to scripted requests and Europe PMC has no full text yet, so the paper's code statement was not read. GitHub search found czbw/RNA-profile-selection-and-reuse-in-pseudo-multiome-construction-influence-downstream-GRN-inference (search API, 45.6 MB, Python), whose name is the preprint's original title; it has no top-level README, but code/README.md ('AML-GRN') describes 'Code for evaluating RNA-ATAC pairing constructions, comparing inferred gene regulatory networks' with PBMC and BMMC pairing benchmarks. It does not name the paper or authors, so it is recorded as project_match.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-structure-search-inflation",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Evaluation & Measurement",
+        "Perturbation",
+        "Gene Regulation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Shows that searching regulatory-graph structures inflates reported scores relative to held-out evaluation (Evaluation & Measurement) for predicting genetic perturbation responses (Perturbation) with mechanistic models compiled from signed regulatory graphs (Gene Regulation).",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.28.769847",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.28.769847"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://doi.org/10.64898/2026.11.28.769847"
+      ],
+      "code_note": "bioRxiv full-text and JATS pages returned HTTP 403 to scripted requests and Europe PMC has no full text yet, so the paper's code statement was not read. GitHub searches for 'structure search regulatory perturbation', 'signed regulatory graph perturbation' and 'interpretable gene regulatory models perturbation linear' found no matching repository. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-cellgemma-ground-truth-audit",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Evaluation & Measurement",
+        "Perturbation",
+        "Foundation Model"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Audits how the thresholded ground-truth gene list, evaluable gene count and negative controls decide the score of a perturbation model, and proposes reporting rules (Evaluation & Measurement); the predictions are responses to a Sertoli-cell knockout and a PFAS exposure (Perturbation); the audited model is the open cell-perturbation foundation model CellGemma, evaluated outside its training distribution (Foundation Model).",
+      "sources": [
+        "https://doi.org/10.64898/2026.12.04.771352",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.04.771352"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "The bioRxiv abstract (api.biorxiv.org) has no code or data link; bioRxiv full text could not be read from this session and Europe PMC (PPR1386021) has no full text. GitHub repository searches for CellGemma with Sertoli/PFAS terms and for the audit topic found only unrelated CellGemma wrappers and experiments. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-sequence-to-function-benchmark",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Benchmark",
+        "Gene Regulation",
+        "Evaluation & Measurement",
+        "Related"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Systematic comparison of six sequence-to-function models (Benchmark) on chromatin accessibility, histone marks, TF motif recognition, regulatory grammar and variant effects (Gene Regulation), with an analysis of where and why models fail (Evaluation & Measurement); DNA-sequence models are adjacent to core cell-state modeling (Related). Foundation Model not added: the abstract does not frame the models as such.",
+      "sources": [
+        "https://doi.org/10.64898/2026.12.02.770709",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.02.770709"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "The bioRxiv abstract has no code or data link; the full text could not be read from this session and Europe PMC (PPR1383964) has no full text. GitHub repository searches for the benchmark (sequence-to-function, the six model names) found nothing. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-scdori",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Gene Regulation",
+        "Multimodal",
+        "Dynamics",
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "scDORI is a deep-learning framework that infers enhancer-driven gene-regulatory networks at single-cell resolution (Gene Regulation) from joint single-nucleus RNA and chromatin multiome profiles (Multimodal); it maps a hierarchical, predictable cell-state transition landscape and plasticity trajectories (Dynamics) and is integrated with systematic perturbation screens, including MYT1L perturbation experiments (Perturbation).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41586-026-11177-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1038/s41586-026-11177-0%22&format=json&resultType=core",
+        "https://api.biorxiv.org/details/biorxiv/10.1101/2025.05.13.653733",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PPR1019142/fullTextXML"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/bioFAM/scDORI",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://europepmc.org/article/PPR/PPR1019142",
+        "https://github.com/bioFAM/scDORI"
+      ],
+      "code_note": "The bioRxiv version (Europe PMC full text PPR1019142, Code availability) links github.com/bioFAM/scDORI; the repository exists (search API, ~66 MB) and its README describes the eGRN model and cites Saraswat et al., Nature 2026 (this DOI). The journal full text was not accessible (nature.com blocked); bioRxiv API lists this Nature DOI as the published version of the preprint.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-coral",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Multimodal",
+        "Protein",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "CORAL integrates spatial transcriptomic, proteomic, metabolomic and epigenomic data across spatial scales (Spatial, Multimodal), including spatial proteomics measurements (Protein), into unified high-resolution cell representations (Representation Learning).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41588-026-02821-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1038/s41588-026-02821-6%22&format=json&resultType=core",
+        "https://api.biorxiv.org/details/biorxiv/10.1101/2025.02.01.636038",
+        "https://raw.githubusercontent.com/zou-group/CORAL/HEAD/README.md"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/zou-group/CORAL",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/zou-group/CORAL",
+        "https://raw.githubusercontent.com/zou-group/CORAL/HEAD/README.md"
+      ],
+      "code_note": "No journal full text was accessible (nature.com blocked; no Europe PMC full text). A GitHub search found zou-group/CORAL (search API, ~207 MB; last author James Zou); its README describes the multi-scale, multi-modal spatial-omics deep generative model and cites the bioRxiv preprint He et al. 2025 (10.1101/2025.02.01.636038) of this paper.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-tcri",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Dynamics",
+        "Multimodal"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "TCRi jointly models paired single-cell transcriptomes and TCR clonotypes (Multimodal) with a VAE plus hierarchical Bayesian model to quantify clonal T cell dynamics, including phenotypic flux, in patients treated with checkpoint blockade (Dynamics).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41588-026-02781-x",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1038/s41588-026-02781-x%22&format=json&resultType=core",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13754571/fullTextXML",
+        "https://api.biorxiv.org/details/biorxiv/10.1101/2022.10.01.510457"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/nceglia/tcri",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://europepmc.org/article/PMC/PMC13754571",
+        "https://github.com/nceglia/tcri"
+      ],
+      "code_note": "Europe PMC full text (PMC13754571, Code availability) links github.com/nceglia/tcri; the repository exists (search API, ~12.6 MB) and its README describes the hierarchical Bayesian clonotype-phenotype model and cites this Nature Genetics paper. The README also links the 2022 bioRxiv preprint 'TCRi: Information theoretic metrics for single cell RNA and TCR sequencing in cancer', used here as preprint_url.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-dynamo-protocol",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Dynamics",
+        "Gene Regulation",
+        "Perturbation",
+        "Intervention Design",
+        "Tool"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "The protocol applies Dynamo's learned vector fields of gene-expression dynamics (Dynamics) to infer gene regulatory networks (Gene Regulation), simulate in silico genetic perturbations and predict fate diversions (Perturbation), and predict optimal paths and transcription-factor cocktails for reprogramming (Intervention Design), as a reusable step-by-step workflow (Tool).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41596-026-01458-3",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1038/s41596-026-01458-3%22&format=json&resultType=core",
+        "https://raw.githubusercontent.com/aristoteleo/dynamo-release/HEAD/README.md"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/aristoteleo/dynamo-release",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/aristoteleo/dynamo-release",
+        "https://raw.githubusercontent.com/aristoteleo/dynamo-release/HEAD/README.md"
+      ],
+      "code_note": "No journal full text was accessible. The Dynamo repository aristoteleo/dynamo-release exists (search API, ~28 MB) and its README announces and cites this Nature Protocols paper (DOI 10.1038/s41596-026-01458-3) alongside the 2022 Cell paper.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-multichat",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Multimodal",
+        "Gene Regulation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "MultiChat infers spatially resolved intercellular and intracellular signalling (Spatial) from paired and unpaired single-cell and spatial multiomics via heterogeneous graph modelling of multimodal features (Multimodal), linking signalling to transcriptional regulatory potential and target-gene regulation (Gene Regulation).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41556-026-02127-z",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1038/s41556-026-02127-z%22&format=json&resultType=core"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "No journal full text was accessible (nature.com blocked; no Europe PMC full text). GitHub repository searches for 'MultiChat' (with and without spatial/multiomics terms) returned only unrelated chat applications. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-scpmmi",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Foundation Model",
+        "Multimodal",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "scPMMI is a pre-trained multimodal model adapted by transfer learning to many downstream tasks (Foundation Model) that jointly models transcriptomic, epigenomic and proteomic single-cell modalities (Multimodal) and learns reusable cell representations (Representation Learning).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41467-026-78933-8",
+        "https://raw.githubusercontent.com/23AIBox/scPMMI/HEAD/README.md"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/23AIBox/scPMMI",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/23AIBox/scPMMI",
+        "https://raw.githubusercontent.com/23AIBox/scPMMI/HEAD/README.md"
+      ],
+      "code_note": "No journal full text was accessible. A GitHub search found 23AIBox/scPMMI (search API, ~9 MB); its README is titled 'the official codebase for Building a pre-trained model for single-cell multi-omics analysis beyond highly variable feature selection' and describes the model; whether the paper links it was not verified.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-velotest",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Evaluation & Measurement",
+        "Dynamics",
+        "Tool"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "velotest is a cell-level statistical test of how faithfully two-dimensional RNA-velocity embeddings represent high-dimensional velocities (Evaluation & Measurement) for inferring cell-state transitions (Dynamics), provided as a validation tool (Tool).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41467-026-78669-5",
+        "https://api.biorxiv.org/details/biorxiv/10.1101/2025.10.26.683064"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "No journal or preprint full text was accessible (nature.com blocked; bioRxiv HTML 403; no Europe PMC full text). GitHub searches for 'velotest' returned only unrelated repositories (bicycle and web projects). No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-aster",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "ASTER models spatial transcriptomics as a continuous gene-expression field over tissue coordinates (Spatial) using low-rank tensor factorization and coordinate-based neural representations (Representation Learning).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41467-026-80099-2"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "No journal full text was accessible (nature.com blocked; no Europe PMC record yet). GitHub searches for 'ASTER spatial transcriptomics', 'Adaptive Spatial Tensor Expression' and 'ASTER tensor' returned no matching repository. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-scmomer",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Foundation Model",
+        "Multimodal",
+        "Representation Learning",
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Abstract read from the bioRxiv version (same four authors; the journal abstract is not yet in Crossref, Europe PMC or Semantic Scholar). scMomer is a three-stage pretraining framework transferred to many downstream tasks (Foundation Model) that learns joint RNA and ATAC representations and distils them to RNA-only input (Multimodal, Representation Learning); perturbation prediction is among its evaluated tasks (Perturbation).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41467-026-78811-3",
+        "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s41467-026-78811-3",
+        "https://api.biorxiv.org/details/biorxiv/10.1101/2025.08.04.668374",
+        "https://raw.githubusercontent.com/nobody927/scMomer/HEAD/README.md"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/nobody927/scMomer",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/nobody927/scMomer",
+        "https://raw.githubusercontent.com/nobody927/scMomer/HEAD/README.md"
+      ],
+      "code_note": "No journal full text was accessible. A GitHub search found nobody927/scMomer (search API, ~6 MB); its README carries the journal title 'scMomer: A pretraining framework for inferring robust cellular representations from single-cell transcriptomes' and describes the three-stage pretraining and distillation; whether the paper links it was not verified.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-gastric-perturb-seq",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Dataset",
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A direct-capture Perturb-seq compendium of >200 gastric-cancer genes crossed with four epigenetic therapies in 625,866 cells, released as a community resource (Dataset) of combined genetic and drug perturbation responses (Perturbation).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41467-026-79125-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1038/s41467-026-79125-0%22&format=json&resultType=core",
+        "https://api.biorxiv.org/details/biorxiv/10.1101/2025.04.16.649236"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "No journal full text was accessible (nature.com blocked; Europe PMC record has no full text). GitHub searches for 'dcPerturb-seq' and 'gastric Perturb-seq' found no matching repository; data accessions could not be checked. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-hubmap-portal",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Dataset",
+        "Spatial",
+        "Tool"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "The portal hosts 9,316 uniformly processed multimodal spatial and single-cell datasets of healthy human tissues (Dataset, Spatial) with browser-based search, visualization and compute workspaces (Tool).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41467-026-77835-z",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1038/s41467-026-77835-z%22&format=json&resultType=core",
+        "https://raw.githubusercontent.com/hubmapconsortium/portal-ui/HEAD/README.md"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/hubmapconsortium/portal-ui",
+      "code_status": "project_match",
+      "code_sources": [
+        "https://portal.hubmapconsortium.org/",
+        "https://github.com/hubmapconsortium/portal-ui",
+        "https://raw.githubusercontent.com/hubmapconsortium/portal-ui/HEAD/README.md"
+      ],
+      "code_note": "No journal full text was accessible. The portal URL is given in the abstract. The repository hubmapconsortium/portal-ui exists (search API, ~70 MB) and its README describes it as the HuBMAP Data Portal front end deployed at portal.hubmapconsortium.org; it does not cite the paper.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-vaetracer",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Dynamics"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Abstract read from the bioRxiv version (same three authors; the journal abstract is not yet indexed). VAETracer reconstructs cell lineages and generation indices from 3' UTR somatic mutations in scRNA-seq and predicts ancestral and future cell states (Dynamics).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41467-026-78962-3",
+        "https://europepmc.org/article/PPR/PPR1225603",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.01.19.700238",
+        "https://raw.githubusercontent.com/Kaiyu-W/VAETracer/HEAD/README.md"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/Kaiyu-W/VAETracer",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.01.19.700238",
+        "https://github.com/Kaiyu-W/VAETracer",
+        "https://raw.githubusercontent.com/Kaiyu-W/VAETracer/HEAD/README.md"
+      ],
+      "code_note": "The bioRxiv abstract links github.com/Kaiyu-W/VAETracer; the repository exists (search API, ~9.6 MB) and its README describes the preprocess, scMut and MutTracer modules and cites both the bioRxiv preprint and this Nature Communications DOI.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-landscape-potency",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Dynamics",
+        "Related"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Introduces an information-theoretic potency measure for landscape models of developmental cell-state transitions, applied to epiblast-like cell differentiation and vulval patterning (Dynamics); a theoretical analysis rather than a data-driven cell model (Related).",
+      "sources": [
+        "https://api.crossref.org/works/10.1073/pnas.2604964123"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "No full text was inspected (pnas.org not accessed; no Europe PMC full text) and no repository was searched for, because the work is theoretical. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-persister-continuum",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Dynamics",
+        "Perturbation",
+        "Intervention Design",
+        "Related"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A phenomenological model of drug-induced phenotypic plasticity in cancer cells (Dynamics) that describes persister responses to targeted therapy (Perturbation) and predicts an optimal drug concentration and drug-holiday schedule (Intervention Design); theoretical rather than data-driven (Related).",
+      "sources": [
+        "https://api.crossref.org/works/10.1073/pnas.2617783123"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "No full text was inspected (pnas.org not accessed; no Europe PMC full text) and no repository was searched for, because the work is theoretical. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-scslide",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Representation Learning",
+        "Dynamics",
+        "Tool"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Learns sample-level embeddings from each sample's single-cell density profile (Representation Learning), reconstructs disease trajectories and embryonic pseudostages across time points (Dynamics), and ships as part of Seurat v6 (Tool).",
+      "sources": [
+        "https://doi.org/10.1016/j.cell.2026.10.018",
+        "https://api.crossref.org/works/10.1016/j.cell.2026.10.018",
+        "https://europepmc.org/articles/PMC13776122"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/satijalab/seurat",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13776122",
+        "https://github.com/satijalab/seurat"
+      ],
+      "code_note": "Full text (Europe PMC PMC13776122) states that scSLIDE is implemented in Seurat v6 and links github.com/satijalab/seurat; the repository exists (search API, 96.6 MB) and its README describes the Seurat toolkit. Preprint matched by identical title and authors in Europe PMC.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-profet",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Dynamics",
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Reconstructs continuous single-cell expression trajectories from scRNA-seq time series (Dynamics) and applies them to palbociclib treatment-response trajectories and resistant subpopulations (Perturbation).",
+      "sources": [
+        "https://doi.org/10.1016/j.cels.2026.101710",
+        "https://api.crossref.org/works/10.1016/j.cels.2026.101710",
+        "https://europepmc.org/articles/PMC13528695",
+        "https://api.biorxiv.org/details/biorxiv/10.1101/2025.06.27.662030"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/HyeminGu/PROFET",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13528695",
+        "https://github.com/HyeminGu/PROFET"
+      ],
+      "code_note": "Full text (Europe PMC PMC13528695) links github.com/HyeminGu/PROFET; the repository exists (search API, about 153 MB) and its README describes PROFET. bioRxiv lists the Cell Systems DOI as the published version of the preprint.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-vivae",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Representation Learning",
+        "Evaluation & Measurement",
+        "Tool"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Introduces the ViVAE embedding model for scRNA-seq (Representation Learning) and the ViScore framework that improves embedding quality metrics (Evaluation & Measurement), both released as reusable tools (Tool).",
+      "sources": [
+        "https://doi.org/10.1016/j.cels.2026.101760",
+        "https://api.crossref.org/works/10.1016/j.cels.2026.101760"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/saeyslab/ViVAE",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/saeyslab/ViVAE",
+        "https://github.com/saeyslab/ViScore"
+      ],
+      "code_note": "No open full text was reachable (Cell Press pages blocked; not in PMC). github.com/saeyslab/ViVAE (search API, 82.6 MB) and github.com/saeyslab/ViScore (8.4 MB) exist; the ViVAE README describes the model and points to the bioRxiv paper of the same title (10.1101/2023.11.23.568428).",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-cell-potency-review",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Review",
+        "Dynamics"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Formally published review that categorizes 16 scRNA-seq cell-potency methods (Review), framed as inference of differentiation potential alongside pseudotime and RNA velocity (Dynamics).",
+      "sources": [
+        "https://doi.org/10.1016/j.cels.2026.101762",
+        "https://api.crossref.org/works/10.1016/j.cels.2026.101762",
+        "https://europepmc.org/articles/PMC13787598"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "data_only",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13787598",
+        "https://doi.org/10.5281/zenodo.22785227"
+      ],
+      "code_note": "The Data and code availability section (Europe PMC PMC13787598) deposits the analysis data and code at Zenodo 10.5281/zenodo.22785227 (a dataset record with result, data and code archives). As a review it has no method implementation of its own.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-multivib",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Multimodal",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Variational information bottleneck plus contrastive learning for horizontal, vertical and mosaic integration of nine molecular modalities (Multimodal) into shared cell embeddings, including cross-species integration (Representation Learning).",
+      "sources": [
+        "https://doi.org/10.1016/j.crmeth.2026.101664",
+        "https://api.crossref.org/works/10.1016/j.crmeth.2026.101664"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://api.crossref.org/works/10.1016/j.crmeth.2026.101664",
+        "https://api.biorxiv.org/details/biorxiv/10.1101/2025.11.29.691308"
+      ],
+      "code_note": "No open full text was reachable (Cell Press pages blocked; not in PMC); neither the Crossref record nor the bioRxiv preprint abstract (same title and authors) gives a repository, and a GitHub search for 'multiVIB' returned only unrelated projects. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-scstruc",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Gene Regulation",
+        "Evaluation & Measurement",
+        "Tool"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "An R package for Bayesian-network GRN structure learning from single-cell transcriptomes (Gene Regulation, Tool) that evaluates networks by the causal relationships they represent without reference networks (Evaluation & Measurement).",
+      "sources": [
+        "https://doi.org/10.1016/j.crmeth.2026.101580",
+        "https://api.crossref.org/works/10.1016/j.crmeth.2026.101580",
+        "https://europepmc.org/articles/PMC13810525"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/noriakis/scstruc",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13810525",
+        "https://github.com/noriakis/scstruc"
+      ],
+      "code_note": "Full text (Europe PMC PMC13810525) links github.com/noriakis/scstruc; the repository exists (search API, 7.7 MB) and its README describes the scstruc R package.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-hspc-sccrispr-screen",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Dataset",
+        "Gene Regulation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A single-cell CRISPR screen of 322 epigenetic regulators across 172,382 perturbed primary human HSPCs (Perturbation, Dataset) that maps regulators to the gene programs shaping cell fate (Gene Regulation).",
+      "sources": [
+        "https://doi.org/10.1016/j.stem.2026.09.005",
+        "https://api.crossref.org/works/10.1016/j.stem.2026.09.005"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://api.crossref.org/works/10.1016/j.stem.2026.09.005"
+      ],
+      "code_note": "No open full text was reachable (Cell Press pages blocked; not in PMC) and the Crossref record gives no repository link. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-cellpatch",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Foundation Model",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A lightweight single-cell foundation model pretrained with cross-attention and gene patching and adapted to diverse downstream tasks (Foundation Model, Representation Learning).",
+      "sources": [
+        "https://doi.org/10.1186/s13059-026-04329-y",
+        "https://api.crossref.org/works/10.1186/s13059-026-04329-y"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/HanwenZhu98/CellPatch",
+      "code_status": "project_match",
+      "code_sources": [
+        "https://api.crossref.org/works/10.1186/s13059-026-04329-y",
+        "https://github.com/HanwenZhu98/CellPatch"
+      ],
+      "code_note": "No open full text was reachable (Springer pages blocked; Crossref gives no code link). github.com/HanwenZhu98/CellPatch exists (search API, 36.5 MB); its README describes the CellPatch model, pretraining and fine-tuning but does not cite the paper. The account name matches the first author.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-alias",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Representation Learning",
+        "Multimodal"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Fine-tunes small biomedical language models to learn a shared, literature-enriched representation of scRNA-seq data (Representation Learning) that aligns expression with biomedical text (Multimodal).",
+      "sources": [
+        "https://doi.org/10.1186/s13059-026-04353-y",
+        "https://api.crossref.org/works/10.1186/s13059-026-04353-y",
+        "https://europepmc.org/articles/PMC13821888"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/MariaKrissmer/alias",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13821888",
+        "https://github.com/MariaKrissmer/alias"
+      ],
+      "code_note": "Full text (Europe PMC PMC13821888) links github.com/MariaKrissmer/alias; the repository exists (search API, 26.6 MB) and its README describes the ALIAS package and cites the bioRxiv preprint.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-pllm-homology-mapping",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Representation Learning",
+        "Benchmark"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Uses protein language model representations to build one-to-one gene homology maps for cross-species single-cell integration (Representation Learning), evaluated in a curated benchmark of nine datasets across 11 species (Benchmark).",
+      "sources": [
+        "https://doi.org/10.1101/gr.281566.125",
+        "https://api.crossref.org/works/10.1101/gr.281566.125",
+        "https://api.biorxiv.org/details/biorxiv/10.1101/2025.10.17.683009"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://api.crossref.org/works/10.1101/gr.281566.125",
+        "https://api.biorxiv.org/details/biorxiv/10.1101/2025.10.17.683009"
+      ],
+      "code_note": "The Genome Research full text was not reachable; neither the Crossref record nor the bioRxiv preprint abstract (v3) gives a repository, and a GitHub search found no matching project. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-scphylogrn",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Gene Regulation",
+        "Dynamics"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Infers directed TF-target regulatory edges from single-cell expression (Gene Regulation) guided by cellular phylogenies from developmental lineage data (Dynamics).",
+      "sources": [
+        "https://doi.org/10.1093/bioinformatics/btag807",
+        "https://api.crossref.org/works/10.1093/bioinformatics/btag807"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/Maria0852/scPhyloGRN",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://doi.org/10.1093/bioinformatics/btag807",
+        "https://github.com/Maria0852/scPhyloGRN"
+      ],
+      "code_note": "The abstract links github.com/Maria0852/scPhyloGRN and Zenodo 10.5281/zenodo.22793831; the repository exists (search API, 63.5 MB) and its README describes scPhyloGRN.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-scpriordiff",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Multimodal",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A network-prior-guided latent diffusion model that translates between gene expression and chromatin accessibility (Multimodal) using GNN-learned, biologically informed modality representations (Representation Learning).",
+      "sources": [
+        "https://doi.org/10.1093/bioinformatics/btag865",
+        "https://api.crossref.org/works/10.1093/bioinformatics/btag865"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://doi.org/10.1093/bioinformatics/btag865",
+        "https://github.com/ChrisOliver2345/scPriorDiff",
+        "https://doi.org/10.5281/zenodo.23408383"
+      ],
+      "code_note": "The abstract links github.com/ChrisOliver2345/scPriorDiff, but the GitHub search API returns no such repository (HTTP 422) and its README returns 404. A Zenodo software record (10.5281/zenodo.23408383, 'scPriorDiff v0.0.1') exists, but its files could not be listed (HTTP 403). No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-proret",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Intervention Design",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Projects drug-induced perturbation and disease signatures into context-dependent transcriptional program spaces (Representation Learning, Perturbation) and ranks compounds by signature reversal for repurposing (Intervention Design).",
+      "sources": [
+        "https://doi.org/10.1093/bioinformatics/btag866",
+        "https://api.crossref.org/works/10.1093/bioinformatics/btag866"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/jiazhiren201988/ProReT",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://doi.org/10.1093/bioinformatics/btag866",
+        "https://github.com/jiazhiren201988/ProReT"
+      ],
+      "code_note": "The abstract links github.com/jiazhiren201988/ProReT (plus Zenodo 10.5281/zenodo.21943239); the repository exists (search API, 65.4 MB) and its README describes the ProReT R package.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-savi",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Gene Regulation",
+        "Spatial",
+        "Multimodal",
+        "Dynamics"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Infers gene-enhancer interactions (Gene Regulation) from spatial data that jointly profile expression and chromatin accessibility (Spatial, Multimodal), letting interactions vary with latent cellular progression (Dynamics).",
+      "sources": [
+        "https://doi.org/10.1093/bioinformatics/btag867",
+        "https://api.crossref.org/works/10.1093/bioinformatics/btag867"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/Shuyang12138/SAVI",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://doi.org/10.1093/bioinformatics/btag867",
+        "https://github.com/Shuyang12138/SAVI"
+      ],
+      "code_note": "The abstract links github.com/Shuyang12138/SAVI; the repository exists (search API, 1.4 MB) and its README describes SAVI.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-scsaga",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Multimodal",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Scalable sampled Gromov-Wasserstein alignment that integrates paired and unpaired scRNA-seq and scATAC-seq (Multimodal) into a joint cell embedding (Representation Learning).",
+      "sources": [
+        "https://doi.org/10.1093/bioinformatics/btag883",
+        "https://api.crossref.org/works/10.1093/bioinformatics/btag883"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/AluruLab/scSAGA",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://doi.org/10.1093/bioinformatics/btag883",
+        "https://github.com/AluruLab/scSAGA"
+      ],
+      "code_note": "The abstract links github.com/AluruLab/scSAGA and Zenodo 10.5281/zenodo.22903413. The repository is small (search API, 20 KB) but holds a pyproject.toml, an environment file and the scmint package with a command-line entry point; its README documents installation and usage of scSAGA.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-digex-curve",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Predicts drug-induced gene expression profiles for arbitrary drug, cell line and concentration combinations through a continuous dose-response formulation (Perturbation).",
+      "sources": [
+        "https://doi.org/10.1093/bioinformatics/btag897",
+        "https://api.crossref.org/works/10.1093/bioinformatics/btag897"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/GIST-CSBL/DIGEX-Curve",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://doi.org/10.1093/bioinformatics/btag897",
+        "https://github.com/GIST-CSBL/DIGEX-Curve"
+      ],
+      "code_note": "The abstract links github.com/GIST-CSBL/DIGEX-Curve; the repository exists (search API, about 772 MB) and its README describes DIGEX-Curve.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-trace",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Morphology",
+        "Multimodal"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Predicts spatial gene expression (Spatial) from histology images (Morphology) with a structured histology-to-expression decoder (Multimodal).",
+      "sources": [
+        "https://doi.org/10.1093/bioinformatics/btag907",
+        "https://api.crossref.org/works/10.1093/bioinformatics/btag907"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/ShineHealing/TRACE",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://doi.org/10.1093/bioinformatics/btag907",
+        "https://github.com/ShineHealing/TRACE"
+      ],
+      "code_note": "The abstract links github.com/ShineHealing/TRACE; the repository exists (search API, 1.5 MB) and its README describes TRACE.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-tl-igenecombo",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Intervention Design"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Transfer learning predicts synthetic lethality and combinatorial double-knockout effects in a target cancer cell from other cells' screens (Perturbation) and was used to design gene pairs for a follow-up screen (Intervention Design).",
+      "sources": [
+        "https://doi.org/10.1093/bioinformatics/btag760",
+        "https://api.crossref.org/works/10.1093/bioinformatics/btag760",
+        "https://europepmc.org/articles/PMC13744699"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/BirkanGokbag/TL-iGeneCombo",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://doi.org/10.1093/bioinformatics/btag760",
+        "https://europepmc.org/articles/PMC13744699",
+        "https://github.com/BirkanGokbag/TL-iGeneCombo"
+      ],
+      "code_note": "The abstract and full text (Europe PMC PMC13744699) link github.com/BirkanGokbag/TL-iGeneCombo; the repository exists (search API, 3.7 MB) and its README describes the TL-iGeneCombo transfer-learning approaches, with data and the initial code release on Zenodo (10.5281/zenodo.22889898).",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-ecoli-wcm-ko-benchmark",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Evaluates an E. coli whole-cell model on simulated single-gene knockouts (Perturbation) against experimental growth data, showing how medium, temperature and generation alignment change the comparison (Evaluation & Measurement).",
+      "sources": [
+        "https://doi.org/10.1093/bib/bbag344",
+        "https://api.crossref.org/works/10.1093/bib/bbag344",
+        "https://europepmc.org/articles/PMC13712503"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13712503"
+      ],
+      "code_note": "Full text (Europe PMC PMC13712503) states that data are available upon reasonable request and gives no repository. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-scdrp",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Disentangles perturbation-induced from invariant latent factors (Representation Learning) to predict counterfactual single-cell responses and individual treatment effects (Perturbation).",
+      "sources": [
+        "https://doi.org/10.1093/bib/bbag482",
+        "https://api.crossref.org/works/10.1093/bib/bbag482",
+        "https://europepmc.org/articles/PMC13704780"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/sjl-sjtu/scDRP",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13704780",
+        "https://github.com/sjl-sjtu/scDRP"
+      ],
+      "code_note": "Full text (Europe PMC PMC13704780) links github.com/sjl-sjtu/scDRP; the repository exists (search API, 7.7 MB) and its README cites this Briefings in Bioinformatics paper.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-mitolode",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Dynamics",
+        "Perturbation",
+        "Intervention Design",
+        "Virtual Cell"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A dual-trajectory neural ODE on a real temporal axis for disease and control (Dynamics) with gradient-guided virtual perturbations (Perturbation) that propose intervention targets (Intervention Design); it is explicitly framed as a virtual-mitochondrion paradigm that extends virtual-cell methods (Virtual Cell).",
+      "sources": [
+        "https://doi.org/10.1093/bib/bbag536",
+        "https://api.crossref.org/works/10.1093/bib/bbag536",
+        "https://europepmc.org/articles/PMC13794126"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/wenhanSong101/MitoLODE",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13794126",
+        "https://github.com/wenhanSong101/MitoLODE"
+      ],
+      "code_note": "Full text (Europe PMC PMC13794126) links github.com/wenhanSong101/MitoLODE; the repository exists (search API, 1.3 MB) and its README describes the reference implementation (model, training and perturbation code); processed datasets are still being added.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-bionsbm",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Multimodal",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A graph-based topic model over multipartite cell-feature graphs that jointly models paired RNA, chromatin and surface-protein data (Multimodal) into interpretable cell topics (Representation Learning).",
+      "sources": [
+        "https://doi.org/10.1093/bib/bbag608",
+        "https://api.crossref.org/works/10.1093/bib/bbag608",
+        "https://europepmc.org/articles/PMC13770250"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/gmalagol10/bionsbm",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13770250",
+        "https://github.com/gmalagol10/bionsbm"
+      ],
+      "code_note": "Full text (Europe PMC PMC13770250) links github.com/gmalagol10/bionsbm; the repository exists (search API, 47.1 MB) and its README describes bionSBM and cites this paper.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-glalign",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Multimodal",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Learns a shared latent space for unpaired single-cell multi-omics (Multimodal, Representation Learning) by combining global manifold alignment with marker-gene-guided local contrastive alignment.",
+      "sources": [
+        "https://doi.org/10.1093/bib/bbag633",
+        "https://api.crossref.org/works/10.1093/bib/bbag633",
+        "https://europepmc.org/articles/PMC13760017"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/Bateer-Bio/GLAlign",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://doi.org/10.1093/bib/bbag633",
+        "https://europepmc.org/articles/PMC13760017",
+        "https://github.com/Bateer-Bio/GLAlign"
+      ],
+      "code_note": "The abstract and full text (Europe PMC PMC13760017) link github.com/Bateer-Bio/GLAlign; the repository exists (search API, 28.6 MB) and its README describes GLAlign.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-fev-agentic-bioinformatics",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Review",
+        "Agent",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A published evidence-map review of 319 agentic bioinformatics systems and 35 benchmarks (Review, Agent) that introduces the Functionality-Evidence-Validation framework for judging how agent workflows are validated (Evaluation & Measurement).",
+      "sources": [
+        "https://doi.org/10.1093/bib/bbag650",
+        "https://api.crossref.org/works/10.1093/bib/bbag650",
+        "https://europepmc.org/articles/PMC13801337"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/HySonLab/BioAgent-FEV",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13801337",
+        "https://github.com/HySonLab/BioAgent-FEV"
+      ],
+      "code_note": "Full text (Europe PMC PMC13801337) links github.com/HySonLab/BioAgent-FEV; the repository exists (search API, 51.1 MB) and its README describes the literature-retrieval and screening pipeline used to build the paper's evidence map.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-grasp",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Gene Regulation",
+        "Multimodal"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Infers TF-regulatory element-target gene networks (Gene Regulation) from joint single-cell expression and chromatin accessibility through shared chromatin representations (Multimodal).",
+      "sources": [
+        "https://doi.org/10.1093/bib/bbag661",
+        "https://api.crossref.org/works/10.1093/bib/bbag661",
+        "https://europepmc.org/articles/PMC13817876"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/EdwardCurry/GRaSP",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13817876",
+        "https://github.com/EdwardCurry/GRaSP"
+      ],
+      "code_note": "Full text (Europe PMC PMC13817876) links github.com/EdwardCurry/GRaSP and Zenodo 10.5281/zenodo.20353444; the repository exists (search API, 150 KB) and its README describes the GRaSP framework and lists its source modules.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-ivcbench",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Virtual Cell",
+        "Benchmark",
+        "Perturbation",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "An immune-specific benchmark of 16 perturbation-prediction models across five tasks (Benchmark, Perturbation), explicitly framed as progress toward immune virtual cells (Virtual Cell), that compares models with simple baselines and reports uncertainty (Evaluation & Measurement).",
+      "sources": [
+        "https://doi.org/10.1093/bib/bbag664",
+        "https://api.crossref.org/works/10.1093/bib/bbag664",
+        "https://europepmc.org/articles/PMC13820953"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/Chan-Hee/ivcbench",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13820953",
+        "https://github.com/Chan-Hee/ivcbench"
+      ],
+      "code_note": "Full text (Europe PMC PMC13820953) links github.com/Chan-Hee/ivcbench and Zenodo 10.5281/zenodo.20756042; the repository exists (search API, about 365 MB) and its README names this paper and documents the benchmark package.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-nird",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Gene Regulation",
+        "Dynamics"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Reconstructs gene regulatory networks from sparse scRNA-seq through matrix factorization and tree-ensemble regression (Gene Regulation), with an RNA-velocity variant for directional inference (Dynamics).",
+      "sources": [
+        "https://doi.org/10.1093/bib/bbag673",
+        "https://api.crossref.org/works/10.1093/bib/bbag673",
+        "https://europepmc.org/articles/PMC13833721"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/reggenlab/NIRD",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13833721",
+        "https://github.com/reggenlab/NIRD"
+      ],
+      "code_note": "Full text (Europe PMC PMC13833721) links github.com/reggenlab/NIRD (and Zenodo 10.5281/zenodo.18442826); the repository exists (search API, 11.9 MB) and its README describes NIRD.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-prm-drug-response-utility",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Shows that reconstruction metrics understate the usefulness of perturbation response models and proposes downstream drug-response prediction as a complementary evaluation (Perturbation, Evaluation & Measurement).",
+      "sources": [
+        "https://doi.org/10.1093/bib/bbag676",
+        "https://api.crossref.org/works/10.1093/bib/bbag676"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/NiekBrouwer98/drug-response-prediction-with-PRMs-paper",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/NiekBrouwer98/drug-response-prediction-with-PRMs-paper"
+      ],
+      "code_note": "No open full text was reachable (not in PMC; OUP pages blocked). A GitHub search found github.com/NiekBrouwer98/drug-response-prediction-with-PRMs-paper (search API, 100.7 MB); its README names this Briefings in Bioinformatics paper and holds the analysis code.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-trafikk",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Simulates drug perturbations in cell-line-specific signalling network models to predict and explain synergistic drug combinations (Perturbation).",
+      "sources": [
+        "https://doi.org/10.1371/journal.pcbi.1014307",
+        "https://api.crossref.org/works/10.1371/journal.pcbi.1014307",
+        "https://europepmc.org/articles/PMC13828075"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/druglogics/trafikk",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://doi.org/10.1371/journal.pcbi.1014307",
+        "https://github.com/druglogics/trafikk"
+      ],
+      "code_note": "The abstract links github.com/druglogics/trafikk; the repository exists (search API, 21.3 MB) and its README describes the Trafikk pipeline.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-morphic",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Dataset",
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "The consortium portal for uniformly processed gene-inactivation data, including Perturb-seq, for more than 300 genes in human iPSC systems (Dataset, Perturbation).",
+      "sources": [
+        "https://doi.org/10.1093/nar/gkag1238",
+        "https://api.crossref.org/works/10.1093/nar/gkag1238"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "data_only",
+      "code_sources": [
+        "https://doi.org/10.1093/nar/gkag1238",
+        "https://morphic.bio/data"
+      ],
+      "code_note": "The abstract points to the MorPhiC Data Portal (morphic.bio/data); no software repository is described for the resource.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-bayescnet",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Gene Regulation",
+        "Multimodal"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A Bayesian hierarchical model that infers cell-type-specific enhancer-gene regulatory networks (Gene Regulation) from joint single-cell chromatin accessibility and expression (Multimodal).",
+      "sources": [
+        "https://doi.org/10.1093/nar/gkag1310",
+        "https://api.crossref.org/works/10.1093/nar/gkag1310",
+        "https://europepmc.org/articles/PMC13824930"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/lichen-lab/BayesCNet",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13824930",
+        "https://github.com/lichen-lab/BayesCNet"
+      ],
+      "code_note": "Full text (Europe PMC PMC13824930) links github.com/lichen-lab/BayesCNet; the repository exists (search API, about 7.7 MB) and its README describes BayesCNet. The bioRxiv preprint was matched by title and author list.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-snackkss",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Dataset",
+        "Intervention Design"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Automatically curates gene-disruption and drug-treatment RNA-seq signatures from GEO (Dataset, Perturbation) and uses them to predict drug-gene regulatory relationships that prioritize compounds (Intervention Design).",
+      "sources": [
+        "https://doi.org/10.1093/nar/gkag1188",
+        "https://api.crossref.org/works/10.1093/nar/gkag1188",
+        "https://europepmc.org/articles/PMC13778626"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/coledeisseroth/SNACKKSS",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13778626",
+        "https://github.com/coledeisseroth/SNACKKSS"
+      ],
+      "code_note": "Full text (Europe PMC PMC13778626) links github.com/coledeisseroth/SNACKKSS (with companion repositories SNACKKSS_Eval and SNACKKSS_NLP); the main repository exists (search API, 53 KB) and its README describes the pipeline.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-igpsc-db",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Dataset",
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A database of inferred links between 178,114 genetic perturbation events and 9.2 million tumour single cells, with tools for single and combined perturbation effects (Dataset, Perturbation).",
+      "sources": [
+        "https://doi.org/10.1093/nar/gkag1079",
+        "https://api.crossref.org/works/10.1093/nar/gkag1079"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "data_only",
+      "code_sources": [
+        "https://doi.org/10.1093/nar/gkag1079",
+        "https://bio-bigdata.hrbmu.edu.cn/iGPSC-DB"
+      ],
+      "code_note": "The abstract points to the web database (bio-bigdata.hrbmu.edu.cn/iGPSC-DB); no software repository is described.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-spatialmusc",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Multimodal",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Integrates spatial multi-omics layers (Spatial, Multimodal) through spatial graph-conditioned latent diffusion refinement and fusion consistency, learning joint spot representations (Representation Learning).",
+      "sources": [
+        "https://doi.org/10.1093/bioinformatics/btag851",
+        "https://api.crossref.org/works/10.1093/bioinformatics/btag851"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/CSUBioGroup/SpatialMuSC",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://api.crossref.org/works/10.1093/bioinformatics/btag851",
+        "https://github.com/CSUBioGroup/SpatialMuSC"
+      ],
+      "code_note": "The paper's Crossref abstract links github.com/CSUBioGroup/SpatialMuSC; the repository exists (search API, about 220 MB) and its README describes the SpatialMuSC pipeline.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-spamo",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Multimodal",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Fuses modality-specific graph representations of spatial multi-omics with neighborhood-constrained cross-modal attention (Spatial, Multimodal) into a joint embedding (Representation Learning).",
+      "sources": [
+        "https://doi.org/10.1093/bioinformatics/btag871",
+        "https://api.crossref.org/works/10.1093/bioinformatics/btag871"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/ai4nucleome/SPAMO",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://doi.org/10.1093/bioinformatics/btag871",
+        "https://github.com/ai4nucleome/SPAMO"
+      ],
+      "code_note": "The abstract links github.com/ai4nucleome/SPAMO and Zenodo 10.5281/zenodo.23411574; the repository exists (search API, 99 KB) and its README describes SPAMO integration of RNA, ADT and ATAC modalities.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-spamedm",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Multimodal",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A graph representation learning framework that integrates spatial multi-omics modalities (Spatial, Multimodal) with masked reconstruction and latent noise-prediction regularization, producing integrated embeddings (Representation Learning).",
+      "sources": [
+        "https://doi.org/10.1093/bib/bbag520",
+        "https://api.crossref.org/works/10.1093/bib/bbag520",
+        "https://europepmc.org/articles/PMC13738239"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/Zhouc02/SpaMEDM",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://europepmc.org/articles/PMC13738239",
+        "https://github.com/Zhouc02/SpaMEDM"
+      ],
+      "code_note": "Full text (Europe PMC PMC13738239) links github.com/Zhouc02/SpaMEDM; the repository exists (search API, 81.5 MB; description 'The official code for SpaMEDM') and its README documents the datasets and usage.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-crosp",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Morphology",
+        "Multimodal",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "A multi-view graph autoencoder that jointly embeds gene expression, spatial location and histology features (Spatial, Morphology, Multimodal) into a low-dimensional latent representation (Representation Learning).",
+      "sources": [
+        "https://doi.org/10.1093/bioinformatics/btag829",
+        "https://api.crossref.org/works/10.1093/bioinformatics/btag829"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/Biowust/CroSP",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://doi.org/10.1093/bioinformatics/btag829",
+        "https://github.com/Biowust/CroSP"
+      ],
+      "code_note": "The abstract links github.com/Biowust/CroSP and Zenodo 10.5281/zenodo.22675113; the repository exists (search API, 20.7 MB) and its README describes CroSP.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-e2gscore",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Benchmark",
+        "Gene Regulation",
+        "Evaluation & Measurement",
+        "Dataset"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Compares seven sequence-to-function models and three established enhancer-gene predictors against CRISPR interference screens in K562 cells and astrocytes (Benchmark, Genetic perturbation readout) for enhancer-gene regulatory links (Gene Regulation); shows that scoring protocol and benchmark composition, not only the model, drive measured performance (Evaluation & Measurement); releases E2GMap, 14.7 billion enhancer-gene scores across 454 biosamples (Dataset).",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.24.769033",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.769033"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/cthe4801/e2gscore",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.769033",
+        "https://github.com/cthe4801/e2gscore"
+      ],
+      "code_note": "The bioRxiv abstract names only the e2gscore.com map. GitHub search finds cthe4801/e2gscore (search API, about 650 MB); its README cites this preprint by title and DOI and holds the code, configurations, CRISPRi benchmark tables and per-pair scores, plus a PyPI package. e2gscore.com was not reachable from this environment.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-virtual-yeast",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Review",
+        "Virtual Cell",
+        "Agent",
+        "Multimodal"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Perspective (Europe PMC type Review) proposing a virtual yeast (Virtual Cell): an AI-driven agent in which eight function-centred modules are domain-specific AI tools coordinated by an LLM orchestration layer that designs and runs experiments in a closed loop (Agent), built on multimodal data pillars (mechanistic knowledge, subcellular architecture, dynamic states; Multimodal). World Modeling as a facet because the system simulates cellular behaviour.",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41586-026-10574-9",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1038/s41586-026-10574-9%22&resultType=core&format=json"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "Perspective; the abstract names no released software. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-virtual-immune-cells",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Review",
+        "Virtual Cell"
+      ],
+      "tag_basis": "title_and_metadata",
+      "tag_rationale": "Comment (Review) on developing mechanistically grounded virtual immune cell models (Virtual Cell). No abstract in Crossref or Europe PMC; the Semantic Scholar record gives the standfirst (\"This Comment outlines molecular and technical considerations for developing mechanistically grounded virtual immune cell models\") and the reference list starts with the AIVC perspective (Bunne et al., Cell 2024) and the Virtual Cell Challenge (Roohani et al., Cell 2025).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41587-026-03139-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1038/s41587-026-03139-8%22&resultType=core&format=json",
+        "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s41587-026-03139-8?fields=title,abstract,tldr,publicationTypes,venue,externalIds"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "Comment; no software associated. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-cellpert",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Representation Learning"
+      ],
+      "tag_basis": "title_and_metadata",
+      "tag_rationale": "Graph-based variational model with biological priors that predicts perturbation responses across datasets (Perturbation, Representation Learning). No abstract in Crossref, Europe PMC or Semantic Scholar, and cell.com could not be read; tags rest on the title and the Crossref reference list (Perturb-seq, scGen, GEARS, chemCPA, scGPT, scFoundation and the linear-baseline and foundation-model perturbation benchmarks).",
+      "sources": [
+        "https://api.crossref.org/works/10.1016/j.patter.2026.101726",
+        "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.patter.2026.101726?fields=title,abstract,tldr,publicationTypes,venue,externalIds,publicationDate"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "No repository was found: the Crossref reference list names no software, and GitHub search for CellPert returns only unrelated projects (a master thesis and a 2023 meta-learning repository). No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-scgenelens",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Foundation Model",
+        "Evaluation & Measurement"
+      ],
+      "tag_basis": "title_and_metadata",
+      "tag_rationale": "Interpretability study that probes the attention of single-cell foundation models to compare how each model represents cell states (Foundation Model, Evaluation & Measurement). No abstract in Crossref, Europe PMC or Semantic Scholar; tags rest on the title, the reference list (scGPT, scFoundation, zero-shot scFM evaluation, HEIMDALL) and the Zenodo software and model records the paper cites.",
+      "sources": [
+        "https://api.crossref.org/works/10.1016/j.patter.2026.101716",
+        "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.patter.2026.101716?fields=title,abstract,tldr,publicationTypes,venue,externalIds,publicationDate"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/waliwaliwaa/scGeneLens",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://api.crossref.org/works/10.1016/j.patter.2026.101716",
+        "https://zenodo.org/api/records/23138182",
+        "https://github.com/waliwaliwaa/scGeneLens"
+      ],
+      "code_note": "The paper's reference list cites the software record Zenodo 10.5281/zenodo.23138182 (\"scGeneLens\", described as the official code of this paper), which points to github.com/waliwaliwaa/scGeneLens (tag v0.1.0). The repository exists (GitHub search API, 1.4 MB).",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-method-of-the-year-2026",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Review",
+        "Perturbation"
+      ],
+      "tag_basis": "title_and_metadata",
+      "tag_rationale": "Editorial announcing genome-scale cell perturbation as the Nature Methods Method of the Year 2026 (Review). No abstract or standfirst could be retrieved (Crossref, Europe PMC and PubMed records carry none; www.nature.com is blocked here), so tags rest on the title and metadata; its references (Perturb-seq, CROP-seq, genome-scale Perturb-seq, imaging-based pooled screens, Cell Painting) are consistent with the genome-scale perturbation topic (Perturbation).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41592-026-03414-1",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03414-1&format=json&resultType=core",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43139861&retmode=xml"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "Editorial; no software associated. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-mps-causal-perturbation",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Review",
+        "Perturbation"
+      ],
+      "tag_basis": "title_and_metadata",
+      "tag_rationale": "Commentary in the Method of the Year 2026 package (Review) on widening causal perturbation experiments to human 3D microphysiological systems (Perturbation). No abstract or standfirst could be retrieved (Crossref, Europe PMC and PubMed records carry none; www.nature.com is blocked here); tags rest on the title, and its references (Perturb-seq, organoids, organ-on-chip) are consistent.",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41592-026-03334-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03334-0&format=json&resultType=core",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43139851&retmode=xml"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "Commentary; no software associated. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-dynamic-cell-perturbations",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Review",
+        "Perturbation",
+        "Dynamics"
+      ],
+      "tag_basis": "title_and_metadata",
+      "tag_rationale": "Commentary in the Method of the Year 2026 package (Review) on switchable, temporally controlled cell perturbations (Perturbation) for studying dynamic processes in living cells (Dynamics). No abstract or standfirst could be retrieved (Crossref, Europe PMC and PubMed records carry none; www.nature.com is blocked here); tags rest on the title, the Semantic Scholar summary (\"optogenetic tools ... allow us to study dynamic processes in living cells\") and an optogenetics-heavy reference list.",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41592-026-03339-9",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03339-9&format=json&resultType=core",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43139852&retmode=xml",
+        "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s41592-026-03339-9?fields=title,tldr,publicationTypes"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "Commentary; no software associated. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-causal-data-worlds",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Review",
+        "Virtual Cell",
+        "Perturbation"
+      ],
+      "tag_basis": "title_and_metadata",
+      "tag_rationale": "Commentary in the Method of the Year 2026 package (Review) arguing that virtual cells (Virtual Cell) need coherent perturbation datasets with shared controls across contexts and readouts (Perturbation). No abstract or standfirst could be retrieved (Crossref, Europe PMC and PubMed records carry none; www.nature.com is blocked here); tags rest on the title, the Semantic Scholar summary and references (Perturb-seq, Tahoe-100M, STATE, Virtual Cell Challenge).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41592-026-03356-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03356-8&format=json&resultType=core",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43139854&retmode=xml",
+        "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s41592-026-03356-8?fields=title,tldr,publicationTypes"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "Commentary; no software associated. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-simulating-the-cell",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Review",
+        "Virtual Cell",
+        "World Model",
+        "Perturbation",
+        "Intervention Design"
+      ],
+      "tag_basis": "title_and_metadata",
+      "tag_rationale": "Commentary in the Method of the Year 2026 package (Review) on AI virtual cells (Virtual Cell) that simulate cell state and predict responses to successive interventions (Perturbation, World Model) to plan them (Intervention Design). No abstract or standfirst could be retrieved (Crossref, Europe PMC and PubMed records carry none; www.nature.com is blocked here); tags rest on the title (\"from prediction to planning\"), the Semantic Scholar summary and references (AlphaZero, a driving simulator, scGen, CellOT, STATE, the AIVC perspective).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41592-026-03359-5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03359-5&format=json&resultType=core",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43139857&retmode=xml",
+        "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s41592-026-03359-5?fields=title,tldr,publicationTypes"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "Commentary; no software associated. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-cell-circuit-breakers",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Review",
+        "Perturbation"
+      ],
+      "tag_basis": "title_and_metadata",
+      "tag_rationale": "Technology feature in the Method of the Year 2026 package (Review) on genome-scale cell perturbation technologies (Perturbation). No abstract or standfirst could be retrieved (Crossref, Europe PMC and PubMed records carry none; www.nature.com is blocked here); the title is figurative, so the tag rests on the package context and the reference list (Perturb-seq, genome-scale Perturb-seq, CRISPRi enhancer screens, optical pooled screens, Cell Painting).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41592-026-03367-5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03367-5&format=json&resultType=core",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43139855&retmode=xml"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "Technology feature; no software associated. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-high-content-crispr-screening",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Review",
+        "Perturbation"
+      ],
+      "tag_basis": "title_and_metadata",
+      "tag_rationale": "Commentary in the Method of the Year 2026 package (Review) on high-content CRISPR screens as causal perturbation experiments at scale (Perturbation). No abstract or standfirst could be retrieved (Crossref, Europe PMC and PubMed records carry none; www.nature.com is blocked here); tags rest on the title, the Semantic Scholar summary (functional genome annotation, target discovery, AI model training and validation) and references.",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41592-026-03371-9",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03371-9&format=json&resultType=core",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43139860&retmode=xml",
+        "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s41592-026-03371-9?fields=title,tldr,publicationTypes"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "Commentary; no software associated. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-three-axes-functional-genomics",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Review",
+        "Perturbation"
+      ],
+      "tag_basis": "title_and_metadata",
+      "tag_rationale": "Commentary in the Method of the Year 2026 package (Review) on scaling pooled high-content genetic screens along experimental scale, physiological relevance and phenotype depth (Perturbation). No abstract or standfirst could be retrieved (Crossref, Europe PMC and PubMed records carry none; www.nature.com is blocked here); tags rest on the title, the Semantic Scholar summary and references (Perturb-seq, optical pooled and in vivo screens).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41592-026-03374-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03374-6&format=json&resultType=core",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43139856&retmode=xml",
+        "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s41592-026-03374-6?fields=title,tldr,publicationTypes"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "Commentary; no software associated. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-luna",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Generative model that reconstructs tissue architecture (cell coordinates) from dissociated scRNA-seq profiles using spatial priors learned from spatial transcriptomics (Spatial); no other boundary is met.",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41592-026-03332-2",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03332-2&format=json&resultType=core",
+        "https://api.biorxiv.org/details/biorxiv/10.1101/2025.02.13.638045"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/mlbio-epfl/LUNA",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/mlbio-epfl/LUNA",
+        "https://raw.githubusercontent.com/mlbio-epfl/LUNA/HEAD/README.md"
+      ],
+      "code_note": "The journal abstract (Crossref, Europe PMC) carries no code link and the full text was not accessible. github.com/mlbio-epfl/LUNA exists (search API, 2.6 MB, \"Tissue reassembly with generative AI\"); its README describes LUNA (PyTorch training/inference) and cites the bioRxiv preprint with the same authors.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-dirac",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Multimodal",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Geometric deep learning model for vertical (cross-modality) and horizontal (cross-study) integration of spatial multi-omic data (Spatial, Multimodal) into a shared domain-invariant embedding used for label transfer (Representation Learning).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41592-026-03282-9",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03282-9&format=json&resultType=core"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/boxiangliulab/DIRAC",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/boxiangliulab/DIRAC",
+        "https://raw.githubusercontent.com/boxiangliulab/DIRAC/HEAD/README.md"
+      ],
+      "code_note": "The journal abstract carries no code link and the full text was not accessible. github.com/boxiangliulab/DIRAC exists (search API, 114 MB); its README describes the DIRAC graph neural network package and cites the Nature Methods paper (doi:10.1038/s41592-026-03282-9).",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-genespot",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Dynamics",
+        "Multimodal"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Gene-centric optimal-transport framework for spatial relationships among genes in spatial omics (Spatial) and their reorganization during embryonic development and ageing (Dynamics); it also integrates paired and unpaired spatial multi-omics (Multimodal).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41592-026-03308-2",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03308-2&format=json&resultType=core",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.09.24.753111"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/qizou97/GeneSPOT",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/qizou97/GeneSPOT",
+        "https://raw.githubusercontent.com/qizou97/GeneSPOT/HEAD/README.md"
+      ],
+      "code_note": "The journal abstract carries no code link and the full text was not accessible. github.com/qizou97/GeneSPOT exists (search API, 27 MB); its README is the official implementation (optimal transport plus graph representation learning, reproduction notebooks) and cites the Nature Methods paper (doi:10.1038/s41592-026-03308-2).",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-ccc-methods-review",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Review",
+        "Spatial"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Review that curates and classifies 161 computational cell-cell communication methods for single-cell and spatial omics (Review, Spatial); no other boundary is met.",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41592-026-03287-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03287-4&format=json&resultType=core"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "Review; the abstract names no software or resource repository. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-opendvp",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Tool",
+        "Spatial",
+        "Protein",
+        "Morphology",
+        "Multimodal"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Open-source experimental and computational workflow for deep visual proteomics (Tool) that combines image analysis and segmentation (Morphology) with cell-type-specific, spatially resolved proteomics (Spatial, Protein) and integrates spatial single-cell phenotypes with proteomic measurements in scverse formats (Multimodal).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41592-026-03262-z",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03262-z&format=json&resultType=core",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13736673/fullTextXML"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/CosciaLab/openDVP",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://europepmc.org/article/PMC/PMC13736673",
+        "https://github.com/CosciaLab/openDVP",
+        "https://raw.githubusercontent.com/CosciaLab/openDVP/HEAD/README.md"
+      ],
+      "code_note": "The Code availability section (PMC13736673 full text) links github.com/CosciaLab/openDVP and its documentation; the repository exists (search API, 326 MB) and its README describes the openDVP package and cites the Nature Methods paper.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-sted-fm",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Foundation Model",
+        "Morphology",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Vision transformer pretrained by masked autoencoding on ~1 million STED microscopy images and transferred to many downstream tasks (Foundation Model, Morphology), learning reusable latent representations used for phenotype discovery (Representation Learning).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41592-026-03358-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03358-6&format=json&resultType=core",
+        "https://api.biorxiv.org/details/biorxiv/10.1101/2025.06.06.656993"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/FLClab/STED-FM",
+      "code_status": "repository_linked",
+      "code_sources": [
+        "https://github.com/FLClab/STED-FM",
+        "https://raw.githubusercontent.com/FLClab/STED-FM/HEAD/README.md"
+      ],
+      "code_note": "The journal abstract carries no code link and the full text was not accessible. github.com/FLClab/STED-FM exists (search API, 243 MB); its README states it is the repository for this paper, links doi:10.1038/s41592-026-03358-6 and cites the bioRxiv preprint.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-copilotj",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Agent",
+        "Morphology",
+        "Tool"
+      ],
+      "tag_basis": "project_documentation",
+      "tag_rationale": "Conversational multi-agent LLM system that turns natural-language requests into executable bioimage analysis workflows (Agent) across Fiji/ImageJ, Python and deep-learning models for microscopy images (Morphology), delivered as a reusable web/Fiji-plugin tool (Tool). The Nature Methods item is a Correspondence without an abstract, so tags rest on the repository README.",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41592-026-03290-9",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03290-9&format=json&resultType=core",
+        "https://raw.githubusercontent.com/neurogeom/CopilotJ/HEAD/README.md"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/neurogeom/CopilotJ",
+      "code_status": "project_match",
+      "code_sources": [
+        "https://github.com/neurogeom/CopilotJ",
+        "https://raw.githubusercontent.com/neurogeom/CopilotJ/HEAD/README.md"
+      ],
+      "code_note": "The Correspondence text was not accessible (no abstract; nature.com blocked). github.com/neurogeom/CopilotJ exists (search API, 148 MB) with the same title as the paper; its README describes the multi-agent system, web frontend and Fiji bridge but does not cite the paper or list its authors.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-biological-foundation-models",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Review",
+        "Foundation Model",
+        "Related"
+      ],
+      "tag_basis": "title_and_metadata",
+      "tag_rationale": "Short explainer on biological foundation models (Review, Foundation Model) in the Nature Methods AI explainer series; it spans protein language models, imaging and medical AI as well as single-cell models (Related). No abstract or standfirst could be retrieved (Crossref, Europe PMC and PubMed records carry none; www.nature.com is blocked here); tags rest on the title and the reference list (ESM, micro-SAM, two single-cell foundation-model evaluations, generalist medical AI).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41592-026-03269-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03269-6&format=json&resultType=core",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42988901&retmode=xml"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "Explainer; no software associated. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-ai-agents-for-biology",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Review",
+        "Agent",
+        "Related"
+      ],
+      "tag_basis": "title_and_metadata",
+      "tag_rationale": "Short explainer on AI agents for biology research (Review, Agent), covering general biomedical agents as well as single-cell analysis agents (Related). No abstract or standfirst could be retrieved (Crossref, Europe PMC and PubMed records carry none; www.nature.com is blocked here); tags rest on the title and the reference list (Model Context Protocol, Virtual Lab, Biomni, CellVoyager, self-driving laboratories).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s41592-026-03418-x",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03418-x&format=json&resultType=core",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43149760&retmode=xml"
+      ],
+      "old_code_url": null,
+      "code_url": null,
+      "code_status": "not_found",
+      "code_sources": [],
+      "code_note": "Explainer; no software associated. No matching public implementation established from the sources inspected; this does not mean that no code exists.",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-cellgemma",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Foundation Model",
+        "Intervention Design"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Autoregressive language model that predicts transcriptional responses to small-molecule, genetic, cytokine and clinical perturbations (Perturbation); pretrained on more than 564 million single-cell profiles and fine-tuned on 10 perturbation datasets (Foundation Model); runs virtual genome-wide knockdown and 15,000-compound screens to prioritize modulators that raise GPNMB antigen expression, tested prospectively (Intervention Design).",
+      "sources": [
+        "https://doi.org/10.64898/2026.12.02.770332",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.02.770332",
+        "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf"
+      ],
+      "old_code_url": null,
+      "code_url": "https://huggingface.co/google/cellgemma-e4b",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+        "https://huggingface.co/google/cellgemma-e4b",
+        "https://github.com/google-gemma/docs/blob/main/docs/notebooks/cellgemma-inference.ipynb"
+      ],
+      "code_note": "The Code availability section of the Google DeepMind technical report (identical title and authors to the bioRxiv preprint) names https://huggingface.co/google/cellgemma-e4b for the inference code, model weights, gene-native tokenizer and expression decoders under Apache 2.0. huggingface.co could not be fetched from this environment; the repository's existence is established by Google's official inference notebook (google-gemma/docs, Apache 2.0, fetched via raw.githubusercontent.com), which loads the model, tokenizer, decoders and helper files from google/cellgemma-e4b, and by independent repositories that pin revision 6212145e. No official GitHub repository was found (GitHub search in the google, google-deepmind and google-research orgs returned none).",
+      "repository_http_status": null,
+      "repository_readme_status": null
+    },
+    {
+      "id": "dec26-vcc2026-metrics",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Benchmark",
+        "Evaluation & Measurement",
+        "Perturbation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Defines and validates the six scoring metrics of the Virtual Cell Challenge 2026 (Benchmark); metrics are calibrated on a repeat of the experiment and tested against shortcut solutions that inflated 2025 scores (Evaluation & Measurement); the task is zero-shot prediction of CRISPRi knockdown responses in six cell lines (Perturbation).",
+      "sources": [
+        "https://doi.org/10.64898/2026.11.17.767214",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.17.767214"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/ArcInstitute/cell-eval2",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://github.com/ArcInstitute/cell-eval2",
+        "https://raw.githubusercontent.com/ArcInstitute/cell-eval2/HEAD/README.md"
+      ],
+      "code_note": "Abstract states the metrics 'are implemented in cell-eval2, an open-source Python package'; ArcInstitute/cell-eval2 exists (GitHub search API, 4.1 MB, MIT, last push 2026-11-07) and its README describes the package and links the vcc2026 metric specification. The README does not cite the preprint and the bioRxiv full text could not be read here (403), so the URL itself was not seen in the paper.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-metachat",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Spatial",
+        "Multimodal",
+        "Tool"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Flow optimal transport model of metabolite transport and metabolite-sensor competition that infers metabolic cell-cell communication from spatial transcriptomics plus metabolomics (Spatial, Multimodal), packaged with the MetaChatDB database and downstream analysis tools (Tool).",
+      "sources": [
+        "https://api.crossref.org/works/10.1038/s44320-026-00259-w",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1038/s44320-026-00259-w%22&resultType=core&format=json"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/SonghaoLuo/MetaChat",
+      "code_status": "project_match",
+      "code_sources": [
+        "https://github.com/SonghaoLuo/MetaChat"
+      ],
+      "code_note": "github.com/SonghaoLuo/MetaChat (first author Songhao Luo; GitHub search API, 184 MB) has a README describing MetaChat as \"a Python package to screen metabolic cell communication (MCC) from spatial multi-omics data of transcriptomics and metabolomics\". The README does not cite the paper, so the match rests on the method name, description and first author's account (project_match).",
+      "repository_http_status": null,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-mirccc",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Gene Regulation",
+        "Representation Learning"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Infers microRNA-mediated cell-cell communication from scRNA-seq through repression of validated miRNA targets (Gene Regulation) and learns miRNA-resolved communication graphs with a self-supervised graph transformer (Representation Learning).",
+      "sources": [
+        "https://api.crossref.org/works/10.1371/journal.pcbi.1014494",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1371/journal.pcbi.1014494%22&resultType=core&format=json"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/yfchen801/mirCCC",
+      "code_status": "project_match",
+      "code_sources": [
+        "https://github.com/yfchen801/mirCCC"
+      ],
+      "code_note": "github.com/yfchen801/mirCCC (GitHub search API, 27.5 MB) has a README describing mirCCC as a framework that \"infers extracellular vesicle (EV)-derived miRNA-mediated cell-cell communication from standard scRNA-seq data\". The README does not cite the paper, so the match rests on the method name, description and first author's account (project_match).",
+      "repository_http_status": null,
+      "repository_readme_status": 200
+    },
+    {
+      "id": "dec26-xenocomm",
+      "reviewed_at": "2026-12-09",
+      "old_tags": [],
+      "tags": [
+        "Gene Regulation"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Probabilistic model of ligand abundance, receptor activation and downstream target genes that infers human-to-mouse signalling in patient-derived xenograft scRNA-seq (Gene Regulation: receptor-to-target signalling programs).",
+      "sources": [
+        "https://api.crossref.org/works/10.1186/s13059-026-04381-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1186/s13059-026-04381-8%22&resultType=core&format=json"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/bwalker1/xenocomm",
+      "code_status": "project_match",
+      "code_sources": [
+        "https://github.com/bwalker1/xenocomm"
+      ],
+      "code_note": "github.com/bwalker1/xenocomm (first author Walker; GitHub search API, 1.2 MB) has a README stating that XenoComm \"identifies human-to-mouse signaling in xenograft single-cell RNA-seq data using a Bayesian model of ligand abundance, receptor expression, and downstream target programs\", with a CellChat/LIANA comparison setup. The README does not cite the paper, so the match rests on the method name, description and first author's account (project_match).",
+      "repository_http_status": null,
+      "repository_readme_status": 200
     }
   ],
   "removed": [
