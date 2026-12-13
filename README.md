@@ -61,9 +61,9 @@ Deadlines for the live competitions first, then a dated log of what changed in t
 
 | Date | What changed |
 | --- | --- |
+| `2026-12-13` | Added SAVE (ICLR 2026) with official code, PyPI package, project page, and demo (community PR) |
 | `2026-12-09` | 118 curated papers from the 1 to 9 Dec screens and journal and conference sweeps (77 journal, 8 conference, 33 preprints), including the *Nature Methods* Method of the Year 2026 package and CellGemma; PertOmni upgraded to *Bioinformatics* |
 | `2026-12-01` | 40 curated papers from the 17 Nov to 1 Dec screens (5 journal, 35 preprints); MVCBench upgraded to *Nature Communications* |
-| `2026-11-26` | Both 2026 challenges closed for submissions; Arc final scores published, Virtual Embryo final ranking expected 12 Dec |
 
 <a id="research-papers"></a>
 ## 🔬 Research Papers
@@ -72,7 +72,7 @@ Browse the full research collection below; each paper may carry multiple indepen
 
 <!-- GENERATED:RESEARCH-PAPERS:START -->
 
-**736 papers** · [2027 (2)](#2027) · [2026 (584)](#2026) · [2025 (123)](#2025) · [2024 (27)](#2024)
+**737 papers** · [2027 (2)](#2027) · [2026 (585)](#2026) · [2025 (123)](#2025) · [2024 (27)](#2024)
 
 Papers can have multiple topics. [Search and combine topics](https://boom5426.github.io/Awesome-Virtual-Cell/) · [Tag definitions](docs/taxonomy.md)
 
@@ -84,7 +84,9 @@ Papers can have multiple topics. [Search and combine topics](https://boom5426.gi
 - **[GeneFlow]** `[Spatial]` `[Morphology]` `[Multimodal]` More Genes, Faster Inference: Efficient Large-Panel Spatial Transcriptomics Prediction from Histology (**KDD 2027**) [[paper](https://openreview.net/forum?id=w1eSNwUusO)] [[preprint](https://arxiv.org/abs/2611.17899)] [[code](https://github.com/ZZhangsm/GeneFlow)] ![GitHub stars](https://img.shields.io/github/stars/ZZhangsm/GeneFlow.svg?logo=github&label=Stars) [[models](https://huggingface.co/curlszhang/GeneFlow)]
 
 <a id="2026"></a>
-### 🗓️ 2026 — 584 papers
+### 🗓️ 2026 — 585 papers
+
+- **[SAVE]** `[Perturbation]` `[Representation Learning]` `[Tool]` SAVE: A Generalizable Framework for Multi-Condition Single-Cell Generation with Gene Block Attention (**ICLR 2026**) [[paper](https://openreview.net/forum?id=l7QEoK4uDP)] [[preprint](https://arxiv.org/abs/2604.16776)] [[code](https://github.com/fdu-wangfeilab/sc-save)] ![GitHub stars](https://img.shields.io/github/stars/fdu-wangfeilab/sc-save.svg?logo=github&label=Stars) [[project](https://save.argonx.dev)] [[PyPI](https://pypi.org/project/sc-save/)] [[demo](https://huggingface.co/spaces/ArGoN1/sc-save-demo)]
 
 - **[MetaChat]** `[Spatial]` `[Multimodal]` `[Tool]` Screening spatial metabolic communication of cells from spatial multi-omics with MetaChat (**Molecular Systems Biology 2026**) [[paper](https://doi.org/10.1038/s44320-026-00259-w)] [[code (project)](https://github.com/SonghaoLuo/MetaChat)] ![GitHub stars](https://img.shields.io/github/stars/SonghaoLuo/MetaChat.svg?logo=github&label=Stars)
 
