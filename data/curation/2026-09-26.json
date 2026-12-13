@@ -18526,6 +18526,34 @@
       "code_note": "github.com/bwalker1/xenocomm (first author Walker; GitHub search API, 1.2 MB) has a README stating that XenoComm \"identifies human-to-mouse signaling in xenograft single-cell RNA-seq data using a Bayesian model of ligand abundance, receptor expression, and downstream target programs\", with a CellChat/LIANA comparison setup. The README does not cite the paper, so the match rests on the method name, description and first author's account (project_match).",
       "repository_http_status": null,
       "repository_readme_status": 200
+    },
+    {
+      "id": "save",
+      "reviewed_at": "2026-12-13",
+      "old_tags": [],
+      "tags": [
+        "Perturbation",
+        "Representation Learning",
+        "Tool"
+      ],
+      "tag_basis": "abstract",
+      "tag_rationale": "Multi-condition single-cell RNA-seq generative framework pairing LLM-guided Optimal Transport Gene Blocks with a Gene-Block Attention VAE (Representation Learning) and latent DiT Optimal-Transport Flow Matching for unseen multi-covariate cell generation, zero-shot batch effect correction, and leave-one-cell-type-out IFN-beta perturbation response prediction (Perturbation); released as an AnnData/Scanpy-native Python package and CLI on PyPI (`sc-save`, Tool).",
+      "sources": [
+        "https://openreview.net/forum?id=l7QEoK4uDP",
+        "https://arxiv.org/abs/2604.16776",
+        "https://github.com/fdu-wangfeilab/sc-save"
+      ],
+      "old_code_url": null,
+      "code_url": "https://github.com/fdu-wangfeilab/sc-save",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/abs/2604.16776",
+        "https://github.com/fdu-wangfeilab/sc-save",
+        "https://raw.githubusercontent.com/fdu-wangfeilab/sc-save/HEAD/README.md"
+      ],
+      "code_note": "Official repository fdu-wangfeilab/sc-save (MIT license, PyPI package `sc-save`) explicitly cites the ICLR 2026 OpenReview forum (l7QEoK4uDP) and arXiv:2604.16776.",
+      "repository_http_status": 200,
+      "repository_readme_status": 200
     }
   ],
   "removed": [
