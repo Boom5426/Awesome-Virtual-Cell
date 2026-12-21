@@ -322,3 +322,10 @@ Benchmark、挑战赛与社区评测见：
   <a href="https://boom5426.github.io/Awesome-Virtual-Cell/">在线论文目录</a> ·
   <a href="https://boom5426.github.io/Awesome-Virtual-Cell/landscape.html">研究版图</a>
 </p>
+
+
+---
+
+## MITNC-1.0 许可范围
+
+本仓库中由 Bo Li（GitHub: `Boom5426`）创作、且由其拥有相应版权并有权授权的原创内容，适用 [MITNC-1.0](LICENSE)。此许可不覆盖上游或第三方代码、论文、数据集、图表、图片、社区贡献及共同作者拥有的内容；这些材料继续遵循各自适用的许可和版权声明。
