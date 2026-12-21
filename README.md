@@ -2084,3 +2084,10 @@ If you want to suggest a paper, dataset, benchmark, blog, or project, open an Is
   </a>
 </p>
 
+
+
+---
+
+## MITNC-1.0 Scope
+
+Original material in this repository authored by Bo Li (GitHub: `Boom5426`) and owned by him is licensed under [MITNC-1.0](LICENSE). This grant is limited to material for which Bo Li holds the relevant copyright and authority to license it. It does not relicense upstream or third-party code, papers, datasets, figures, images, community contributions, or coauthor-owned material. Existing license files, notices, and third-party terms remain applicable to their respective materials; previously granted licenses are not revoked. See the linked license file for the repository-specific scope.
