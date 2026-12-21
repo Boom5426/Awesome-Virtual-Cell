@@ -61,9 +61,9 @@ Deadlines for the live competitions first, then a dated log of what changed in t
 
 | Date | What changed |
 | --- | --- |
+| `2026-12-21` | Vitiligo Initiative CellGemma and EmbeddingGemma primary human skin audits added to Related Resources (community PR) |
 | `2026-12-13` | Added SAVE (ICLR 2026) with official code, PyPI package, project page, and demo (community PR) |
 | `2026-12-09` | 118 curated papers from the 1 to 9 Dec screens and journal and conference sweeps (77 journal, 8 conference, 33 preprints), including the *Nature Methods* Method of the Year 2026 package and CellGemma; PertOmni upgraded to *Bioinformatics* |
-| `2026-12-01` | 40 curated papers from the 17 Nov to 1 Dec screens (5 journal, 35 preprints); MVCBench upgraded to *Nature Communications* |
 
 <a id="research-papers"></a>
 ## 🔬 Research Papers
@@ -2041,6 +2041,8 @@ Closed competitions that are still useful for their datasets, baselines, and les
 - **[Tahoe-100M vs. SEA-AD Notebook]** Worked notebook that reads Tahoe-100M's pseudobulk differential-expression tables for its three glial lines (H4, SW 1088, A-172) and scores all 379 drugs against the SEA-AD astrocyte signature of Alzheimer's progression; it then shows the reversal score mostly tracks one ribosomal-gene growth axis (Spearman -0.89), so a high score is not evidence of efficacy [[repo](https://github.com/Scigantic/tahoe-seaad-alzheimers)]
 
 - **[CellGemma, measured]** Independent, CPU-only checks of what Google DeepMind's CellGemma (`google/cellgemma-e4b`) outputs depend on: a gene's rank in the emitted list moves the decoded expression change 17–23 times more than the cell's baseline expression, the length of the list can flip its sign, and in a human iPSC-neuron CRISPRi evaluation set two halves of the same cells barely agree (median r = +0.002); scripts and stored runs are included so each number can be rechecked without a GPU; not peer reviewed [[repo](https://github.com/alex00010/cellgemma-measured)] [[preprint (Zenodo)](https://doi.org/10.5281/zenodo.24943842)]
+
+- **[Vitiligo Initiative — CellGemma & EmbeddingGemma Primary Human Skin Audits]** Pre-registered (SHA-256) evaluations of Google DeepMind's CellGemma (`google/cellgemma-e4b`, 8 of 13 decoders) and EmbeddingGemma for Biomedicine (`google/embeddinggemma-biomed`) on primary human vitiligo skin and PBMCs (`GSE272551`, `GSE231794`, `GSE203262`, `GSE298871`): both PBMC cytokine decoders (`parse`, `dong`) reach AUROC 1.000, while 0/12 cancer-line small-molecule decoder runs beat `mean_delta_global` on 3D human pigmented skin despite split-half DEG ceilings of `r_SB = 0.93–0.97`, and frozen `embeddinggemma-biomed` holds 0.8695 AUROC across whole-skin to suction-blister depth shift where PCA-50 drops to 0.6083; scripts, stored outputs, and Zenodo snapshot included; not peer reviewed [[repo](https://github.com/recepsirin/vitiligo-initiative)] [[CellGemma dataset](https://huggingface.co/datasets/re-cep/vitiligo-cellgemma-benchmark)] [[Zenodo](https://doi.org/10.5281/zenodo.25452855)]
 
 <a id="scope"></a>
 ## 🎯 Scope
