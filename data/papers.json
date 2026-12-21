@@ -1,8 +1,72 @@
 {
   "schema_version": 2,
   "description": "Structured source of truth for Awesome Virtual Cell research papers. README, web catalog, CSV, and BibTeX are generated views.",
-  "paper_count": 736,
+  "paper_count": 737,
   "papers": [
+    {
+      "id": "save",
+      "label": "SAVE",
+      "title": "SAVE: A Generalizable Framework for Multi-Condition Single-Cell Generation with Gene Block Attention",
+      "year": 2026,
+      "venue": "ICLR",
+      "status": "published",
+      "tags": [
+        "Perturbation",
+        "Representation Learning",
+        "Tool"
+      ],
+      "doi": null,
+      "paper_url": "https://openreview.net/forum?id=l7QEoK4uDP",
+      "preprint_url": "https://arxiv.org/abs/2604.16776",
+      "code_url": "https://github.com/fdu-wangfeilab/sc-save",
+      "links": [
+        {
+          "label": "project",
+          "url": "https://save.argonx.dev"
+        },
+        {
+          "label": "PyPI",
+          "url": "https://pypi.org/project/sc-save/"
+        },
+        {
+          "label": "demo",
+          "url": "https://huggingface.co/spaces/ArGoN1/sc-save-demo"
+        }
+      ],
+      "added_at": "2026-12-13",
+      "updated_at": "2026-12-13",
+      "code_status": "paper_linked",
+      "code_sources": [
+        "https://arxiv.org/abs/2604.16776",
+        "https://github.com/fdu-wangfeilab/sc-save",
+        "https://raw.githubusercontent.com/fdu-wangfeilab/sc-save/HEAD/README.md"
+      ],
+      "tag_review_basis": "abstract",
+      "facets": {
+        "task": [
+          "Perturbation Modeling",
+          "Representation Learning",
+          "Tooling"
+        ],
+        "modality": [
+          "Transcriptomics"
+        ],
+        "perturbation_type": [],
+        "generalization": [
+          "Unseen Context",
+          "Zero-Shot"
+        ],
+        "paper_type": [
+          "Method",
+          "Tool"
+        ]
+      },
+      "facet_review_basis": "abstract",
+      "facet_sources": [
+        "https://openreview.net/forum?id=l7QEoK4uDP",
+        "https://arxiv.org/abs/2604.16776"
+      ]
+    },
     {
       "id": "dec26-metachat",
       "label": "MetaChat",
